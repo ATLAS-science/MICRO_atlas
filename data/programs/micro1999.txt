@@ -1,0 +1,32 @@
+# MICRO 1999
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote New Microarchitecture Challenges in the Coming Generations of CMOS Process Technologies | Fred J. Pollack {Fred J. Pollack Dblpjcxedad}
+Control Independence in Trace Processors | Eric Rotenberg {Eric Rotenberg Dblpihxgadg}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Fetch Directed Instruction Prefetching | Glenn Reinman {Glenn Reinman Dblpjcxeahb}; Brad Calder {Brad Calder Dblpcxbradcalder}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Improving Branch Predictors by Correlating on Data Values | Timothy H. Heil {Timothy H. Heil Dblpeixjci}; Zak Smith {Zak Smith Dblpiixgcgg}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Instruction Fetch Mechanisms for Multipath Execution Processors | Artur Klauser {Artur Klauser Dblpfbxgcbc}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}
+A Superscalar 3D Graphics Engine | Andrew Wolfe {Andrew Wolfe Dblpaexcef}; Derek B. Noonburg {Derek B. Noonburg Dblpdhxgggj}
+Dynamic 3D Graphics Workload Characterization and the Architectural Implications | Tulika Mitra {Tulika Mitra Dblpccxfjif}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+Exploiting a New Level of DLP in Multimedia Applications | Jesús Corbal {Jesús Corbal Dblpjexcib}; Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+Compiler-Driven Cached Code Compression Schemes for Embedded ILP Processors | Sergei Y. Larin {Sergei Y. Larin Dblpgcxfgid}; Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}
+Evaluation of a High Performance Code Compression Method | Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}; Eva Piccininni {Eva Piccininni Dblpbcxbbhf}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Low-Cost Branch Folding for Embedded Applications with Small Tight Loops | Lea Hwang Lee {Lea Hwang Lee Dblpiaxggjb}; Jeff Scott {Jeff Scott Dblphcxggdb}; Bill Moyer {Bill Moyer Dblpfixfcai}; John Arends {John Arends Dblpdhxghed}
+Automatic and Efficient Evaluation of Memory Hierarchies for Embedded Systems | Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Hardware Identification of Cache Conflict Misses | Jamison D. Collins {Jamison D. Collins Dblpicxehei}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Access Region Locality for High-Bandwidth Processor Memory System Design | Sangyeun Cho {Sangyeun Cho Dblpaexhaab}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Gyungho Lee {Gyungho Lee Dblpgdxgadg}
+Code Transformations to Improve Memory Parallelism | Vijay S. Pai {Vijay S. Pai Dblpafxefba}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+Compiler-Directed Dynamic Computation Reuse: Rationale and Initial Results | Daniel A. Connors {Daniel A. Connors Dblpcxdanielaconnors}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Dynamic Memory Disambiguation in the Presence of Out-of-Order Store Issuing | Soner Önder {Soner Önder Dblphjxgddd}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Read-After-Read Memory Dependence Prediction | Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Delaying Physical Register Allocation through Virtual-Physical Registers | Teresa Monreal {Teresa Monreal Dblphexecji}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; José González {José González Dblpbcxbfaiyc}; Víctor Viñals {Víctor Viñals Dblpfcxfbc}
+@keynote Core Technologies in Hardware and Software | Bruce D. Shriver {Bruce D. Shriver Dblpdaxbcag}
+DIVA: A Reliable Substrate for Deep Submicron Microarchitecture Design | Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Exploiting ILP in Page-based Intelligent Memory | Mark Oskin {Mark Oskin Dblpoxmarkoskin}; Justin Hensley {Justin Hensley Dblphexgghf}; Diana Keen {Diana Franklin Dblpfxdianafranklin}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Aneet Chopra {Aneet Chopra Dblpbcxciai}
+The Use of Multithreading for Exception Handling | Craig B. Zilles {Craig B. Zilles Dblpzxcraigbzilles}; Joel S. Emer {Joel S. Emer Dblphdxccdb}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Value Prediction for Speculative Multithreaded Architectures | Pedro Marcuello {Pedro Marcuello Dblpifxbceh}; Jordi Tubella {Jordi Tubella Dblpbaxbaia}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Predicting the Usefulness of a Block Result: A Micro-Architectural Technique for High-Performance Low-Power Processors | Enric Musoll {Enric Musoll Dblpjhxfdja}
+Selective Cache Ways: On-Demand Cache Resource Allocation | David H. Albonesi {David H. Albonesi Dblpeexbgej}
+Wavefront Scheduling: Path based Data Representation and Scheduling of Subgraphs | Jay Bharadwaj {Jay Bharadwaj Dblpecxcbei}; Kishore N. Menezes {Kishore N. Menezes Dblphexfibb}; Chris McKinsey {Chris McKinsey Dblpgixbjcc}
+Balance Scheduling: Weighting Branch Tradeoffs in Superblocks | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Waleed Meleis {Waleed Meleis Dblpmxwaleedmeleis}
+Optimizations and Oracle Parallelism with Dynamic Translation | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}; Erik R. Altman {Erik R. Altman Dblphfxfhbe}; Sumedh W. Sathaye {Sumedh W. Sathaye Dblpidxeeed}; Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}

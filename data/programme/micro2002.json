@@ -1,0 +1,390 @@
+{
+ "year": 2002,
+ "source": "https://www.microarch.org/micro35/advance_program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Systems Trends and their Impact on Future Microprocessor Design",
+     "authors": [
+      "Tilak Agerwala {Tilak Agerwala Dblpaxtilakagerwala}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Right Hand Turn for Power Efficient Computing",
+     "authors": [
+      "Justin R. Rattner {Justin R. Rattner Dblpcaxbigh}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Role of NSF in Computer Architecture Research",
+     "authors": [
+      "A. Yavuz Oruc {A. Yavuz Oruç Dblpgjxdebb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Superscalar Design",
+   "chairs": [
+    "Ronny Ronen {Ronny Ronen Dblpacxecji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cherry: checkpointed early resource recycling in out-of-order microprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing and predicting value degree of use",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Scheduling Windows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Three extensions to register integration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Multithreading I",
+   "chairs": [
+    "Yale Patt {Yale N. Patt Dblppxyalenpatt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Instruction fetch deferral using static slack",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pointer cache assisted prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microarchitectural support for precomputation microthreads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Master/slave speculative parallelization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Compiler Scheduling",
+   "chairs": [
+    "Brad Calder {Brad Calder Dblpcxbradcalder}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reduced code size modulo scheduling in the absence of hardware support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Convergent scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective instruction scheduling techniques for an interleaved cache clustered VLIW processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler managed micro-cache bypassing for high performance EPIC processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Register File and Memory System Design",
+   "chairs": [
+    "Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Three-dimensional memory vectorization for high bandwidth media memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic addressing memory arrays with physical locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing register ports for higher speed and lower energy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Energy Efficient Memory Systems",
+   "chairs": [
+    "Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generating physical addresses directly for saving instruction TLB energy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy efficient frequent value data cache design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler-directed instruction cache leakage optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Drowsy instruction caches: leakage power reduction using dynamic voltage scaling and cache sub-bank prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Compilation and Run-time Systems",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Vacuum packing: extracting hardware-detected program phases for post-link optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A faster optimal register allocator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DELI: a new run-time control point",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Simulation and Architecture Evaluation",
+   "chairs": [
+    "Antonio Gonzalez {Antonio González Dblpgxantoniogonzalezb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Microarchitectural exploration with Liberty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vector vs. superscalar and VLIW architectures for embedded multimedia benchmarks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Orion: a power-performance simulator for interconnection networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using modern graphics architectures for general-purpose computing: a framework and analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Energy Aware Design",
+   "chairs": [
+    "Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Managing static leakage energy in microprocessor functional units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing pipelines for power and performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power protocol: reducing power dissipation on off-chip data buses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic frequency and voltage control for a multiple clock domain microarchitecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Superscalar Microarchitecture",
+   "chairs": [
+    "Sanjay Patel {Sanjay Patel Dblpffxbici}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fetching instruction streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Register write specialization register read specialization: a path to complexity-effective wide-issue superscalar processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting data-width locality to increase superscalar execution bandwidth",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Multithreading II",
+   "chairs": [
+    "Matt Farrens {Matthew K. Farrens Dblpebxeijj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Microarchitectural denial of service: insuring microarchitectural fairness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling for instruction cache performance on a multithreaded architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quantitative framework for automated pre-execution thread selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Asynchronous Microprocessor Design (tutorial)",
+     "authors": [
+      "Alain J. Martin {Alain J. Martin Dblpicxdbhf}",
+      "Mika Nystroem {Mika Nyström Dblphdxejjc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Partially Asynchronous Microprocessors (tutorial)",
+     "authors": [
+      "Diana Marculescu {Diana Marculescu Dblpfjxchbf}",
+      "David Albonesi {David H. Albonesi Dblpeexbgej}",
+      "Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}",
+      "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "From Molecules to Computers (tutorial)",
+     "authors": [
+      "Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Thermal Management Issues for Microprocessors (tutorial)",
+     "authors": [
+      "Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}",
+      "Mircea Stan {Mircea Stan Dblpsxmircearstan}",
+      "David Brooks {David M. Brooks Dblpdaxbdf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "An Introduction to Network Processor Research and Design (tutorial)",
+     "authors": [
+      "Patrick Crowley {Patrick Crowley Dblpjcxgjdj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Open Research Compiler (ORC) 2.0 and Tuning Performance on Itanium (tutorial)",
+     "authors": [
+      "Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}",
+      "Sun Chan {Sun Chan Dblphjxdihc}",
+      "Chengyong Wu {Chengyong Wu Dblpehxdic}",
+      "Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}",
+      "Tao Huang"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Simics Microarchitect's Toolset (tutorial)",
+     "authors": [
+      "Peter Magnusson {Peter Magnusson Dblpgdxgifb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxtilakagerwala": "a/TilakAgerwala",
+  "Dblpcaxbigh": "20/1867",
+  "Dblpgjxdebb": "69/3411",
+  "Dblpacxecji": "02/4298",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpcxbradcalder": "c/BradCalder",
+  "Dblpjxroydzchingju": "j/RoyDzChingJu",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblpicxigg": "82/866",
+  "Dblpgxantoniogonzalezb": "g/AntonioGonzalez1",
+  "Dblpbixfddf": "18/5335",
+  "Dblpffxbici": "55/1828",
+  "Dblpebxeijj": "41/4899",
+  "Dblpicxdbhf": "82/3175",
+  "Dblphdxejjc": "73/4992",
+  "Dblpfjxchbf": "59/2715",
+  "Dblpeexbgej": "44/1649",
+  "Dblpbixcigd": "18/2863",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpgxscgoldstein": "g/SCGoldstein",
+  "Dblpsxkevinskadron": "s/KevinSkadron",
+  "Dblpsxmircearstan": "s/MirceaRStan",
+  "Dblpdaxbdf": "30/135",
+  "Dblpjcxgjdj": "92/6939",
+  "Dblphjxdihc": "79/3872",
+  "Dblpehxdic": "47/382",
+  "Dblpjdxccgh": "93/2267",
+  "Dblpgdxgifb": "63/6851"
+ }
+}

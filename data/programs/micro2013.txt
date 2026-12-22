@@ -1,0 +1,62 @@
+# MICRO 2013
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.microarch.org/micro46/files/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 39 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Christos Kozyrakis {Christoforos E. Kozyrakis Dblpkxchristoforosekozyrakis}
+@keynote Keynote | Bryan Black {Bryan Black Dblpfgxefgd}
+@session Keynote 2 | Matthew Farrens {Matthew K. Farrens Dblpebxeijj}
+@keynote Keynote | Vidya Rajagopalan {Vidya Rajagopalan Dblpfjxcibh}
+@session Bob Rau Award | Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+@invited Bob Rau Award talk | Kemal Ebcioğlu {Kemal Ebcioglu Dblpgfxgjad}
+@session Session 1A: Approximate Computing | Boris Grot {Boris Grot Dblphixfa}
+Quality programmable vector processors for approximate computing | Swagath Venkataramani {Swagath Venkataramani Dblpeixbbegi}; Vinay K. Chippa {Vinay K. Chippa Dblpfgxidbe}; Srimat T. Chakradhar {Srimat T. Chakradhar Dblpcixdhjj}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}
+SAGE: self-tuning approximation for graphics engines | Mehrzad Samadi {Mehrzad Samadi Dblpeexjcfg}; Janghaeng Lee {Janghaeng Lee Dblpfbxfehh}; Davoud Anoushe Jamshidi {Davoud Anoushe Jamshidi Dblpbdixebid}; Amir Hormati {Amir Hormati Dblpegxbh}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Approximate storage in solid-state memories | Adrian Sampson {Adrian Sampson Dblpcfxebgb}; Jacob Nelson {Jacob Nelson Dblpdfxjcfgyb}; Karin Strauss {Karin Strauss Dblpgaxehcj}; Luis Ceze {Luis Ceze Dblpjfxfcgd}
+@session Session 1B: Energy Optimizations | Pradip Bose {Pradip Bose Dblpcbxegbc}
+MLP-aware dynamic instruction window resizing for adaptively exploiting both ILP and MLP | Yuya Kora {Yuya Kora Dblpajxbafaf}; Kyohei Yamaguchi {Kyohei Yamaguchi Dblpeexdffd}; Hideki Ando {Hideki Ando Dblpdhxddha}
+TLC: a tag-less cache for reducing dynamic first level cache energy | Andreas Sembrant {Andreas Sembrant Dblpbbfxeigg}; Erik Hagersten {Erik Hagersten Dblphxerikhagersten}; David Black-Schaffer {David Black-Schaffer Dblpfixghib}
+Decoupled compressed cache: exploiting spatial locality for energy-optimized compressed caching | Somayeh Sardashti {Somayeh Sardashti Dblpbbxcfef}; David A. Wood {David A. Wood Dblpwxdavidawood}
+@session Session 2A: Power-Efficient GPUs | Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}
+Exploiting GPU peak-power and performance tradeoffs through reduced effective pipeline latency | Syed Zohaib Gilani {Syed Zohaib Gilani Dblpfdxjadc}; Nam Sung Kim {Nam Sung Kim Dblpbixbeac}; Michael J. Schulte {Michael J. Schulte Dblpsxmichaeljschulte}
+A locality-aware memory hierarchy for energy-efficient GPU architectures | Minsoo Rhu {Minsoo Rhu Dblpacxibaf}; Michael B. Sullivan {Michael B. Sullivan Dblpicxjgdf}; Jingwen Leng {Jingwen Leng Dblpbdbxfbdb}; Mattan Erez {Mattan Erez Dblpjfxcaei}
+Divergence-aware warp scheduling | Timothy G. Rogers {Timothy G. Rogers Dblpffxbbcib}; Mike O'Connor {Mike O'Connor Dblpbdxede}; Tor M. Aamodt {Tor M. Aamodt Dblpaxtormaamodt}
+Warped gates: gating aware scheduling and power gating for GPGPUs | Mohammad Abdel-Majeed {Mohammad Abdel-Majeed Dblpiexbbceb}; Daniel Wong {Daniel Wong Dblpdaxejfeyb}; Murali Annavaram {Murali Annavaram Dblpacxfibc}
+@session Session 2B: Resilience | Milos Prvulovic {Milos Prvulovic Dblphhxebif}
+Virtually-aged sampling DMR: unifying circuit failure prediction and circuit failure detection | Raghuraman Balasubramanian {Raghuraman Balasubramanian Dblpbdixebfg}; Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}
+Use it or lose it: wear-out and lifetime in future chip multiprocessors | Hyungjun Kim {Hyungjun Kim Dblpegxhjdj}; Arseniy Vitkovskiy {Arseniy Vitkovskiy Dblpcexjgdj}; Paul V. Gratz {Paul V. Gratz Dblpbixeadi}; Vassos Soteriou {Vassos Soteriou Dblpdcxchfh}
+uDIREC: unified diagnosis and reconfiguration for frugal bypass of NoC faults | Ritesh Parikh {Ritesh Parikh Dblpagxhgij}; Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+Implicit-storing and redundant-encoding-of-attribute information in error-correction-codes | Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; Emre Özer {Emre Ozer Dblpdfxegdhyb}; Danny Kershaw {Danny Kershaw Dblpdgxbgdh}; Panagiota Nikolaou {Panagiota Nikolaou Dblpbcjxhgji}; Marios Kleanthous {Marios Kleanthous Dblpgexgfba}; Jaume Abella {Jaume Abella Dblpjhxffee}
+@session Session 3A: Main Memory | Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}
+Linearly compressed pages: a low-complexity, low-latency main memory compression framework | Gennady Pekhimenko {Gennady Pekhimenko Dblpbbixijhj}; Vivek Seshadri {Vivek Seshadri Dblpbbhxafgb}; Yoongu Kim {Yoongu Kim Dblphaxecih}; Hongyi Xin {Hongyi Xin Dblpcgxbbada}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Michael A. Kozuch {Michael A. Kozuch Dblpfjxfaaa}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}
+RowClone: fast and energy-efficient in-DRAM bulk data copy and initialization | Vivek Seshadri {Vivek Seshadri Dblpbbhxafgb}; Yoongu Kim {Yoongu Kim Dblphaxecih}; Chris Fallin {Chris Fallin Dblpfgxjccg}; Donghyuk Lee {Donghyuk Lee Dblpaaxbacfd}; Rachata Ausavarungnirun {Rachata Ausavarungnirun Dblpbbhxafhd}; Gennady Pekhimenko {Gennady Pekhimenko Dblpbbixijhj}; Yixin Luo {Yixin Luo Dblpehxbbacj}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Michael A. Kozuch {Michael A. Kozuch Dblpfjxfaaa}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}
+Quantifying the relationship between the power delivery network and architectural policies in a 3D-stacked memory device | Manjunath Shevgoor {Manjunath Shevgoor Dblpigxbbajh}; Jung-Sik Kim {Jung-Sik Kim Dblpacxbacfa}; Niladrish Chatterjee {Niladrish Chatterjee Dblpfbxhjde}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}; Al Davis {Al Davis Dblpdxaldavis}; Aniruddha N. Udipi {Aniruddha N. Udipi Dblpbhxbcga}
+@session Session 3B: Power Management & Interconnects | Karu Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}
+Crank it up or dial it down: coordinated multiprocessor frequency and folding control | Augusto Vega {Augusto Vega Dblpfixihfg}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Heather Hanson {Heather Hanson Dblpfexeih}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Srinivasan Ramani {Srinivasan Ramani Dblpgaxdadc}
+Wavelength stealing: an opportunistic approach to channel sharing in multi-chip photonic interconnects | Arslan Zulfiqar {Arslan Zulfiqar Dblpbdixebgd}; Pranay Koka {Pranay Koka Dblpgbxichh}; Herb Schwetman {Herb Schwetman Dblpbfxfej}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}; Xuezhe Zheng {Xuezhe Zheng Dblpeexgaea}; Ashok V. Krishnamoorthy {Ashok V. Krishnamoorthy Dblpdfxbhjb}
+DESC: energy-efficient data exchange using synchronized counters | Mahdi Nazm Bojnordi {Mahdi Nazm Bojnordi Dblpdhxeihb}; Engin Ipek {Engin Ipek Dblpixenginipek}
+@session Session 4A: Prefetching | Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}
+Linearizing irregular memory accesses for improved correlated prefetching | Akanksha Jain {Akanksha Jain Dblpbdixebih}; Calvin Lin {Calvin Lin Dblpgfxbacg}
+RDIP: return-address-stack directed instruction prefetching | Aasheesh Kolli {Aasheesh Kolli Dblpbdixebeg}; Ali G. Saidi {Ali G. Saidi Dblpfexhae}; Thomas F. Wenisch {Thomas F. Wenisch Dblpabxbcic}
+SHIFT: shared history instruction fetch for lean-core server processors | Cansu Kaynak {Cansu Kaynak Dblpcdxbajhj}; Boris Grot {Boris Grot Dblphixfa}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+@session Session 4B: Cache Management | Daniel Sanchez {Daniel Sánchez Dblpghxcadayd}
+Insertion and promotion for tree-based PseudoLRU last-level caches | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Imbalanced cache partitioning for balanced data-parallel programs | Abhisek Pan {Abhisek Pan Dblpbfxfech}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}
+The reuse cache: downsizing the shared last-level cache | Jorge Albericio {Jorge Albericio Dblpaaxbaigb}; Pablo Ibáñez {Pablo Ibáñez Dblpccxghc}; Víctor Viñals {Víctor Viñals Dblpfcxfbc}; José M. Llabería {José M. Llabería Dblplxjmllaberia}
+@session Session 5A: Programming, Compilation, and Provisioning | Jason Mars {Jason Mars Dblpeixghjg}
+Enabling datacenter servers to scale out economically and sustainably | Chao Li {Chao Li Dblpggxbjayj}; Yang Hu {Yang Hu Dblpedxegifyb}; Ruijin Zhou {Ruijin Zhou Dblpbcjxcigi}; Ming Liu {Ming Liu Dblpcaxcadjyg}; Longjun Liu {Longjun Liu Dblpifxbhja}; Jingling Yuan {Jingling Yuan Dblpejxcgid}; Tao Li {Tao Li Dblphfxegabyg}
+Efficient multiprogramming for multicores with SCAF | Timothy Creech {Timothy Creech Dblpbdixebfh}; Aparna Kotha {Aparna Kotha Dblpdgxjadd}; Rajeev Barua {Rajeev Barua Dblpbxrajeevbarua}
+Allocating rotating registers by scheduling | Hongbo Rong {Hongbo Rong Dblpccxdbeb}; Hyunchul Park {Hyunchul Park Dblpgaxhhg}; Cheng Wang {Cheng Wang Dblpfexcagcyaabd}; Youfeng Wu {Youfeng Wu Dblpbexdbi}
+@session Session 5B: Coherence & Memory Management | Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}
+Multi-grain coherence directories | Jason Zebchuk {Jason Zebchuk Dblpbgxcdji}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+BulkCommit: scalable and fast commit of atomic blocks in a lazy multiprocessor environment | Xuehai Qian {Xuehai Qian Dblpecxfbij}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}; Benjamín Sahelices {Benjamín Sahelices Dblpbixbbajg}; Depei Qian {Depei Qian Dblpaixeaac}
+Large-reach memory management unit caches | Abhishek Bhattacharjee {Abhishek Bhattacharjee Dblphixeehi}
+@session Session 6A: GPU Memory Management | Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}
+Efficient management of last-level caches in graphics processors for 3D scene rendering workloads | Jayesh Gaur {Jayesh Gaur Dblpegxgbda}; Raghuram Srinivasan {Raghuram Srinivasan Dblphbxgbih}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}; Mainak Chaudhuri {Mainak Chaudhuri Dblpdexdahb}
+Energy efficient GPU transactional memory via space-time optimizations | Wilson W. L. Fung {Wilson W. L. Fung Dblpdbxgaag}; Tor M. Aamodt {Tor M. Aamodt Dblpaxtormaamodt}
+@session Session 6B: Storage Optimizations | Engin Ipek {Engin Ipek Dblpixenginipek}
+Kiln: closing the performance gap between systems with and without persistence support | Jishen Zhao {Jishen Zhao Dblpggxidbe}; Sheng Li {Sheng Li Dblpcdxdedjyh}; Doe Hyun Yoon {Doe Hyun Yoon Dblpefxhbbd}; Yuan Xie {Yuan Xie Dblpxxyuanxie}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}
+Aegis: partitioning data block for efficient recovery of stuck-at-faults in phase change memory | Jie Fan {Jie Fan Dblpgdxedgeye}; Song Jiang {Song Jiang Dblpaixcdhyb}; Jiwu Shu {Jiwu Shu Dblpgaxdgja}; Youhui Zhang {Youhui Zhang Dblpaaxfjjfyb}; Weimin Zhen {Weimin Zhen Dblpbdixebee}
+@session Session 7: Heterogeneous Computing | Ben Lee {Ben Lee Dblpgcxeahg}
+Trace based phase prediction for tightly-coupled heterogeneous cores | Shruti Padmanabha {Shruti Padmanabha Dblpbchxjadf}; Andrew Lukefahr {Andrew Lukefahr Dblpbchxjaec}; Reetuparna Das {Reetuparna Das Dblpebxbcdb}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Heterogeneous system coherence for integrated CPU-GPU systems | Jason Power {Jason Power Dblpbdixebgg}; Arkaprava Basu {Arkaprava Basu Dblpbcxgaeb}; Junli Gu {Junli Gu Dblpbixjgbd}; Sooraj Puthoor {Sooraj Puthoor Dblpbdixebje}; Bradford M. Beckmann {Bradford M. Beckmann Dblphjxebd}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Steven K. Reinhardt {Steven K. Reinhardt Dblprxstevenkreinhardt}; David A. Wood {David A. Wood Dblpwxdavidawood}
+Meet the walkers: accelerating index traversals for in-memory databases | Yusuf Onur Koçberber {Yusuf Onur Koçberber Dblpdjxcgbb}; Boris Grot {Boris Grot Dblphixfa}; Javier Picorel {Javier Picorel Dblpbbhxafhj}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Kevin T. Lim {Kevin T. Lim Dblpbfxdaed}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}

@@ -1,0 +1,19 @@
+# MICRO 1975
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+On balancing hardware-firmware for designing a fault-tolerant computers' series | Bernard Courtois {Bernard Courtois Dblpajxgedb}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+A network of dynamically microprogrammable machines | Scott Davidson {Scott Davidson Dblpffxgdjgyb}
+A Control Word Model for detecting conflicts between microprograms | David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+Some classical mathematical results related to the problems of the firmware/hardware interface | T. C. Wesselkamper {T. C. Wesselkamper Dblpagxbaeh}
+The design of a system for the synthesis of correct microprograms | David A. Patterson {David A. Patterson Dblppxdapatterson}
+An algorithm for control memory minimization | Masahiro Tsuchiya {Masahiro Tsuchiya Dblpjbxcafd}; T. Jacobson {T. Jacobson Dblpcjixgadh}
+Design of a microprogrammed lexical microprocessor | Yaohan Chu {Yaohan Chu Dblpcxyaohanchu}
+Bell Labs microcode for the IBM 360/67 | S. M. Bauer {S. M. Bauer Dblpcjixgfac}
+@panel Significance, benefits and pitfalls of microprogramming (Panel Session) | Bruce D. Shriver {Bruce D. Shriver Dblpdaxbcag}; John Ellenby {John Ellenby Dblpcjixgcje}; Gideon Frieder {Gideon Frieder Dblpbgxghea}; Robert F. Rosin {Robert F. Rosin Dblpghxgee}; Wayne T. Wilner {Wayne T. Wilner Dblpiexfaaf}
+Placement of microinstructions in a two-dimensional address space | John F. Wakerly {John F. Wakerly Dblpcixbfb}; Clifford R. Hollander {Clifford R. Hollander Dblphhxfjcd}; Daniel Davies {Daniel Davies Dblpbgxcheh}
+A versatile microprogram sequencer | Vernon Coleman {Vernon Coleman Dblphbxbjhg}; Krishna Rallapalli {Krishna Rallapalli Dblpgaxbiah}
+Am2900 Bipolar Microprocessor family | John R. Mick {John R. Mick Dblpbebxfijb}
+A powerful microprogram control unit - the 6700 | Clive Ghest {Clive Ghest Dblpcjixgijh}
+A microinstruction sequencer and language package for structured microprogramming | David R. Hawk {David R. Hawk Dblpcjixgfbb}
+A control strategy for small computer systems | Harold W. Lawson Jr. {Harold W. Lawson Jr. Dblpahxchfg}
+Fitting processors to the needs of a General Purpose Array (EGPA) | Wolfgang Händler {Wolfgang Händler Dblpgbxffbh}; Rainer Klar {Rainer Klar Dblpifxddgh}

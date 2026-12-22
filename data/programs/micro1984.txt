@@ -1,0 +1,37 @@
+# MICRO 1984
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Mapping HLL constructs into microcode for improved execution speed | Veljko Milutinovic {Veljko Milutinovic Dblphhxbad}; D. Roberts {D. Roberts Dblpeixdhcc}; Kai Hwang {Kai Hwang Dblpifxchgyb}
+A microcoded multiprocessor crossbar network communications controller | Clifford L. Hall {Clifford L. Hall Dblpbfbxbgfh}
+MASCO: An academic exercise in computer design using microprogramming | Jack N. Fenner {Jack N. Fenner Dblpgjxgccd}; Jeffery A. Schmidt {Jeffery A. Schmidt Dblpbfbxbgab}; Houssam A. Halabi {Houssam A. Halabi Dblpdcxfjjh}; Dharma P. Agrawal {Dharma P. Agrawal Dblpaxdharmapagrawal}
+Architecture of a VLSI multiple ISA emulator | J. L. Wilkes {J. L. Wilkes Dblpbfbxbiag}
+Applications of pipelining to firmware | David M. Proulx {David M. Proulx Dblpbfbxbiga}
+A chip set microarchitecture for a high-performance VAX implementation | John F. Brown III {John F. Brown III Dblpaixjbi}; Richard L. Sites {Richard L. Sites Dblpcgxegjc}
+Software tools used in the development of a VLSI VAX Microcomputer | Robert Gries {Robert Gries Dblpbfbxbfjj}; James A. Woodward {James A. Woodward Dblpbchxghbh}
+Design verification of a VLSI VAX microcomputer | Sridhar Samudrala {Sridhar Samudrala Dblpdixbbagb}; Charles Lo {Charles Lo Dblpcaxhaca}; John F. Brown III {John F. Brown III Dblpaixjbi}; Richard E. Calcagni {Richard E. Calcagni Dblpbfbxbhab}
+A prototype engineering tester for microcode and hardware debugging | Will Sherwood {Will Sherwood Dblpbhxbajhb}
+Patchable control store for reduced microcode risk in a VLSI VAX microcomputer | Richard E. Calcagni {Richard E. Calcagni Dblpbfbxbhab}; Will Sherwood {Will Sherwood Dblpbhxbajhb}
+An improvement of trace scheduling for global microcode compaction | Bogong Su {Bogong Su Dblpgexdijh}; Shiyuan Ding {Shiyuan Ding Dblpdjxgiab}; Lan Jin {Lan Jin Dblpeaxecci}
+Microassembly and area reduction techniques for PLA microcode | Christos A. Papachriston {Christos A. Papachriston Dblpbfbxbgef}; James M. Reuter {James M. Reuter Dblpbfbxbhfd}
+Compaction of two-level microprograms for a multiprocessor computer | Takanobu Baba {Takanobu Baba Dblphhxdcga}; Mitsuru Ikeda {Mitsuru Ikeda Dblpjgxcfb}; Katsuhiro Yamazaki {Katsuhiro Yamazaki Dblpegxiig}; Kenzo Okuda {Kenzo Okuda Dblpbdxdffd}
+Improved instruction formation in the exhaustive local microcode compaction algorithm | Richard P. Atkins {Richard P. Atkins Dblpbfbxbgbd}
+The generation of simulator-based systems for microcode development | Colin C. Charlton {Colin C. Charlton Dblphgxcidi}; D. Jackson {D. Jackson Dblpbjxeaai}; Paul H. Leng {Paul H. Leng Dblplxpaulhleng}
+TDL: A hardware/microcode test language interpreter | Gary Staas {Gary Staas Dblpbfbxbidd}
+A "metasimulator" for microcoded processors | J. Eldridge {J. Eldridge Dblpbfbxbfib}
+An algorithm for selection of migration candidates | Bernhard Holtkamp {Bernhard Holtkamp Dblpjaxcdhe}; P. Wagner {P. Wagner Dblphdxgehd}
+Migration implementation by integrating microprogramming and HLL programming | Juha-Matti Heimonen {Juha-Matti Heimonen Dblpbfbxbjib}; Juha Heinänen {Juha Heinänen Dblpcdxcabc}
+An automatic migration scheme based on modular microcode and structured firmware sequencing | Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Venkata R. Immaneni {Venkata R. Immaneni Dblpbcxhce}; D. B. Sarma {D. B. Sarma Dblpbfbxbhae}
+Transparent microprogramming in support of abstract type oriented dynamic vertical migration | Edward M. Carter {Edward M. Carter Dblpjdxbcdj}; Robert I. Winner {Robert I. Winner Dblpihxcej}
+The implementation of the attributed recursive descent architecture in VAX-11/780 microcode | C. D. Ardoin {C. D. Ardoin Dblpbixdbji}; J. L. Linn {J. L. Linn Dblpghxejb}; B. W. Reynolds {B. W. Reynolds Dblpbfbxbgac}
+Alternative proposals for implementing Prolog concurrently and implications regarding their respective microarchitectures | Carl Ponder {Carl Ponder Dblpfhxcdfd}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Sequential Prolog machine: Image and host architectures | Evan Tick {Evan Tick Dblpgfxbjfb}
+Design decisions influencing the microarchitecture for a Prolog machine | Tep P. Dobry {Tep P. Dobry Dblpccxbdjc}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+Microcode verification using SDVS-the method and a case study | Beth Levy {Beth Levy Dblphdxgcjb}
+SDVS: A system for verifying microcode correctness | Leo Marcus {Leo Marcus Dblpagxbibf}; Stephen D. Crocker {Stephen D. Crocker Dblpjgxgeia}; Jaisook Landauer {Jaisook Landauer Dblpegxcice}
+A new universal microprogram converter | Kazutoshi Takahashi {Kazutoshi Takahashi Dblpifxbfch}; Etsuo Takahashi {Etsuo Takahashi Dblpbfbxbhbd}; Tatsushige Bitoh {Tatsushige Bitoh Dblpjhxhabj}; Takao Sugimoto {Takao Sugimoto Dblpdbxbfdg}
+A retargetable compiler for a high-level microprogramming language | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Global methods in the flow graph approach to retargetable microcode generation | Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}; Joseph Varghese {Joseph Varghese Dblphcxfhji}; Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+A survey of resource allocation methods in optimizing microcode compilers | Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}; Michael R. Duda {Michael R. Duda Dblpfhxbccd}; Stephen M. O'Haire {Stephen M. O'Haire Dblpbfbxbiai}
+A model of clocked micro-architectures for firmware engineering and design automation applications | Subrata Dasgupta {Subrata Dasgupta Dblpcixdbgb}
+Logic programming applied to hardware design specification and verification | Deepinder P. Sidhu {Deepinder P. Sidhu Dblpfexcjej}
+An axiomatization of low-level parallelism in microarchitectures | Werner Damm {Werner Damm Dblpdxwernerdamm}

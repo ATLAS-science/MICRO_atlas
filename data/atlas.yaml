@@ -1,0 +1,31 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: micro                     # short id, lower case; ids of papers start with it ("micro2025:004")
+short: "MICRO (Microprogramming Workshop)"
+name: IEEE/ACM International Symposium on Microarchitecture
+edition_word: symposium       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/
+intro: >-
+  Every circle is a person who took part in MICRO (the IEEE/ACM International Symposium on Microarchitecture), one of
+  the main yearly meetings of the people who invent how a processor works inside: how it guesses the next
+  instruction, keeps data close at hand in caches, and does many things at once.
+  It began in 1968 as the Annual Workshop on Microprogramming, about the tiny inner programs that steer a processor,
+  and is held every year; since 1991 it is called a symposium on microarchitecture. The numbers go on without a break: MICRO-1 in 1968, MICRO-59 in 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at MICRO, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of the workshops of 1968-1971 and 1983, and the programmes (sessions, chairs, talks) of 1972-1995,
+  1998, 1999 and 2005.
+talks_note: >-
+  Industry papers, posters, keynotes, invited talks, tutorials, panels and session chairs are shown with a label
+  and counted apart from the papers; choose what to see in the list “Show”.
+# what MICRO calls the sessions whose works are posters
+kinds:
+  poster:
+    - '^ACM Student Research Competition$'

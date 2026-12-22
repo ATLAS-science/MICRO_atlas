@@ -1,0 +1,373 @@
+{
+ "year": 2013,
+ "source": "https://www.microarch.org/micro46/files/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Christos Kozyrakis {Christoforos E. Kozyrakis Dblpkxchristoforosekozyrakis}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Bryan Black {Bryan Black Dblpfgxefgd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Matthew Farrens {Matthew K. Farrens Dblpebxeijj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Vidya Rajagopalan {Vidya Rajagopalan Dblpfjxcibh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bob Rau Award",
+   "chairs": [
+    "Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Bob Rau Award talk",
+     "authors": [
+      "Kemal Ebcioğlu {Kemal Ebcioglu Dblpgfxgjad}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Approximate Computing",
+   "chairs": [
+    "Boris Grot {Boris Grot Dblphixfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quality programmable vector processors for approximate computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAGE: self-tuning approximation for graphics engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate storage in solid-state memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Energy Optimizations",
+   "chairs": [
+    "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MLP-aware dynamic instruction window resizing for adaptively exploiting both ILP and MLP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TLC: a tag-less cache for reducing dynamic first level cache energy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupled compressed cache: exploiting spatial locality for energy-optimized compressed caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Power-Efficient GPUs",
+   "chairs": [
+    "Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploiting GPU peak-power and performance tradeoffs through reduced effective pipeline latency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A locality-aware memory hierarchy for energy-efficient GPU architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Divergence-aware warp scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warped gates: gating aware scheduling and power gating for GPGPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Resilience",
+   "chairs": [
+    "Milos Prvulovic {Milos Prvulovic Dblphhxebif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Virtually-aged sampling DMR: unifying circuit failure prediction and circuit failure detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Use it or lose it: wear-out and lifetime in future chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "uDIREC: unified diagnosis and reconfiguration for frugal bypass of NoC faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implicit-storing and redundant-encoding-of-attribute information in error-correction-codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Main Memory",
+   "chairs": [
+    "Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linearly compressed pages: a low-complexity, low-latency main memory compression framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RowClone: fast and energy-efficient in-DRAM bulk data copy and initialization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying the relationship between the power delivery network and architectural policies in a 3D-stacked memory device",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Power Management & Interconnects",
+   "chairs": [
+    "Karu Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Crank it up or dial it down: coordinated multiprocessor frequency and folding control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wavelength stealing: an opportunistic approach to channel sharing in multi-chip photonic interconnects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DESC: energy-efficient data exchange using synchronized counters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Prefetching",
+   "chairs": [
+    "Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linearizing irregular memory accesses for improved correlated prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RDIP: return-address-stack directed instruction prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SHIFT: shared history instruction fetch for lean-core server processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Cache Management",
+   "chairs": [
+    "Daniel Sanchez {Daniel Sánchez Dblpghxcadayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Insertion and promotion for tree-based PseudoLRU last-level caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Imbalanced cache partitioning for balanced data-parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The reuse cache: downsizing the shared last-level cache",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Programming, Compilation, and Provisioning",
+   "chairs": [
+    "Jason Mars {Jason Mars Dblpeixghjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling datacenter servers to scale out economically and sustainably",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient multiprogramming for multicores with SCAF",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Allocating rotating registers by scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Coherence & Memory Management",
+   "chairs": [
+    "Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-grain coherence directories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BulkCommit: scalable and fast commit of atomic blocks in a lazy multiprocessor environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-reach memory management unit caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: GPU Memory Management",
+   "chairs": [
+    "Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient management of last-level caches in graphics processors for 3D scene rendering workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy efficient GPU transactional memory via space-time optimizations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Storage Optimizations",
+   "chairs": [
+    "Engin Ipek {Engin Ipek Dblpixenginipek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kiln: closing the performance gap between systems with and without persistence support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aegis: partitioning data block for efficient recovery of stuck-at-faults in phase change memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Heterogeneous Computing",
+   "chairs": [
+    "Ben Lee {Ben Lee Dblpgcxeahg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trace based phase prediction for tightly-coupled heterogeneous cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heterogeneous system coherence for integrated CPU-GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meet the walkers: accelerating index traversals for in-memory databases",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfgxefgd": "56/4563",
+  "Dblpkxchristoforosekozyrakis": "k/ChristoforosEKozyrakis",
+  "Dblpfjxcibh": "59/2817",
+  "Dblpebxeijj": "41/4899",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblphixfa": "78/50",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpbfxbijc": "15/1892",
+  "Dblphhxebif": "77/4185",
+  "Dblpaxjunghoahn": "a/JungHoAhn",
+  "Dblpccxifi": "22/858",
+  "Dblpegxgfc": "46/652",
+  "Dblpghxcadayd": "67/2030-3",
+  "Dblpeixghjg": "48/6796",
+  "Dblpchxdica": "27/3820",
+  "Dblpiixcgba": "88/2610",
+  "Dblpixenginipek": "i/EnginIpek",
+  "Dblpgcxeahg": "62/4076"
+ }
+}

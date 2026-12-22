@@ -1,0 +1,287 @@
+{
+ "year": 2000,
+ "source": "https://www.microarch.org/micro33/advance_program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Breathing Life Into a Paper Tiger",
+     "authors": [
+      "Darrell Boggs {Darrell Boggs Dblpjcxbech}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Defect Tolerant Molecular Electronics: Algorithms, Architectures, and Atoms",
+     "authors": [
+      "Phil Kuekes {Philip Kuekes Dblpehxjhi}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "A Whole New Ballgame - Supercomputing on Two AA Batteries",
+     "authors": [
+      "David Baker {David Baker Dblpdihxciia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Memory Hierarchy I",
+   "chairs": [
+    "Ronny Ronen {Ronny Ronen Dblpacxecji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Eager writeback - a technique for improving bandwidth utilization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Silent stores for free",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A permutation-based page interleaving scheme to reduce row-buffer conflicts and exploit data locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predictor-directed stream buffers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Defect tolerant molecular electronics: algorithms, architectures, and atoms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Superscalar Architecture",
+   "chairs": [
+    "Gary Tyson {Gary S. Tyson Dblpjjxbcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On pipelining dynamic instruction scheduling logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of delay on the design of branch predictors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving BTB performance in the presence of DLLs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient checker processor design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Compilation",
+   "chairs": [
+    "Carol Thompson {Carol Thompson Dblpejxgdae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An integrated approach to accelerate data and predicate computations in hyperblocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate and efficient predicate analysis with binary decision diagrams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modulo scheduling for a fully-distributed clustered VLIW architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Accelerator Architecture",
+   "chairs": [
+    "Tom Conte {Thomas M. Conte Dblpjbxbffh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two-level hierarchical register file organization for VLIW processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PipeRench implementation of the instruction path coprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient conditional operations for data-parallel architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible hardware acceleration for multimedia oriented microprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Low-Power Design",
+   "chairs": [
+    "Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Very low power pipelines using significance compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A static power model for architects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for dynamic energy efficiency and temperature management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic zero compression for cache energy reduction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Memory Hierarchy II",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Register integration: a simple and efficient implementation of squash reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The store-load address table and speculative register promotion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory hierarchy reconfiguration for energy and performance in general-purpose processor architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequent value compression in data caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Dynamic Translation and Multithreading",
+   "chairs": [
+    "Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A study of slipstream processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relational profiling: enabling thread-level parallelism in virtual machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calpa: a tool for automating selective dynamic compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increasing the size of atomic instruction blocks using control flow assertions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Superscalar Architecture II",
+   "chairs": [
+    "Bob Colwell {Robert P. Colwell Dblpcxrobertpcolwell}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing wire delay penalty through value prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler controlled value prediction using branch predictor based confidence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instruction distribution heuristics for quad-cluster, dynamically-scheduled, superscalar processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance improvement with circuit-level speculation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Dynamic Binary Translation and Optimization (tutorial)",
+     "authors": [
+      "Erik Altman {Erik R. Altman Dblphfxfhbe}",
+      "Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjcxbech": "92/1427",
+  "Dblpehxjhi": "47/978",
+  "Dblpdihxciia": "387/2880",
+  "Dblpacxecji": "02/4298",
+  "Dblpjjxbcd": "99/123",
+  "Dblpejxgdae": "49/6304",
+  "Dblpjbxbffh": "91/1557",
+  "Dblpgxrajivgupta": "g/RajivGupta",
+  "Dblpmxsamahlke": "m/SAMahlke",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpcxrobertpcolwell": "c/RobertPColwell",
+  "Dblphfxfhbe": "75/5714"
+ }
+}

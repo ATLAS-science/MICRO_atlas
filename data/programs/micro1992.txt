@@ -1,0 +1,45 @@
+# MICRO 1992
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+An investigation of the performance of various dynamic scheduling techniques | Michael Butler {Michael Butler Dblpgbxddab}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+On the limits of program parallelism and its smoothability | Kevin B. Theobald {Kevin B. Theobald Dblphhxgehf}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+On the instruction-level characteristics of scalar code in highly-vectorized scientific applications | Sriram Vajapeyam {Sriram Vajapeyam Dblpjfxfghg}; Wei-Chung Hsu {Wei-Chung Hsu Dblpagxgdgi}
+Exploiting instruction-level parallelism with the conjugate register file scheme | Meng-chou Chang {Meng-chou Chang Dblpeixbdid}; Feipei Lai {Feipei Lai Dblpgjxdjbd}; Rung-Ji Shang {Rung-Ji Shang Dblpdaxcihc}
+Limitation of superscalar microprocessor performance | Thang Tran {Thang Tran Dblpdfxdfb}; Chuan-lin Wu {Chuan-lin Wu Dblpeixdgcb}
+Branch merging for effective exploitation of instruction-level parallelism | Chien-Ming Chen {Chien-Ming Chen Dblpgaxchhh}; Yunn Yen Chen {Yunn Yen Chen Dblpicxgie}; Chung-Ta King {Chung-Ta King Dblpkxchungtaking}
+A non-deterministic scheduler for a software pipelining compiler | Alessandro De Gloria {Alessandro De Gloria Dblpgfxcggi}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}; Mauro Olivieri {Mauro Olivieri Dblphexdehc}
+Effective compiler support for predicated execution using the hyperblock | Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; David C. Lin {David C. Lin Dblpjaxbhih}; William Y. Chen {William Y. Chen Dblpdgxfidi}; Richard E. Hank {Richard E. Hank Dblpjcxgghj}; Roger A. Bringmann {Roger A. Bringmann Dblpeaxbfhj}
+An efficient resource-constrained global scheduling technique for superscalar and VLIW processors | Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Enhanced region scheduling on a program dependence graph | V. H. Allen {V. H. Allen Dblpadxbhcb}; J. Janardhan {J. Janardhan Dblpjbxgbjd}; R. M. Lee {R. M. Lee Dblpggxbief}; M. Srinivas {M. Srinivas Dblphhxdfdb}
+Executing compressed programs on an embedded RISC architecture | Andrew Wolfe {Andrew Wolfe Dblpaexcef}; Alex Chanin {Alex Chanin Dblpaexfic}
+An efficient architecture for loop based data preloading | William Y. Chen {William Y. Chen Dblpdgxfidi}; Roger A. Bringmann {Roger A. Bringmann Dblpeaxbfhj}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Richard E. Hank {Richard E. Hank Dblpjcxgghj}; James E. Sicolo {James E. Sicolo Dblpbixfaij}
+Stride directed prefetching in scalar processors | John W. C. Fu {John W. C. Fu Dblpiexghab}; Janak H. Patel {Janak H. Patel Dblpcbxbch}; Bob L. Janssens {Bob L. Janssens Dblpacxbhih}
+Controlling and sequencing a heavily pipelined floating-point operator | André Seznec {André Seznec Dblpaixgaee}; Karl Courtel {Karl Courtel Dblpaexcfjf}
+Data path issues in a highly concurrent machine | Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}; Darin B. Johnson {Darin B. Johnson Dblpccxdhhd}
+A VLIW architecture for optimal execution of branch-intensive loops | Bogong Su {Bogong Su Dblpgexdijh}; Wei Zhao {Wei Zhao Dblpbibxcifc}; Zhizhong Tang {Zhizhong Tang Dblpigxghaa}; Stanley Habib {Stanley Habib Dblpbhxgjj}
+Y-Pipe: a conditional branching scheme without pipeline delays | Michael J. Knieser {Michael J. Knieser Dblpbfxfjb}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+A comprehensive instruction fetch mechanism for a processor supporting speculative execution | Tse-Yu Yeh {Tse-Yu Yeh Dblpfhxdjbi}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Microarchitecture support for dynamic scheduling of acyclic task graphs | Carl J. Beckmann {Carl J. Beckmann Dblpjgxdjda}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+Interlock collapsing ALU for increased instruction-level parallelism | Nadeem Malik {Nadeem Malik Dblpdixgiij}; Richard J. Eickemeyer {Richard J. Eickemeyer Dblpijxchgd}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Code generation schema for modulo scheduled loops | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}; Parthasarathy P. Tirumalai {Parthasarathy P. Tirumalai Dblpiaxcbhi}
+Enhanced modulo scheduling for loops with conditional branches | Nancy J. Warter {Nancy J. Warter Dblpcixdbhd}; Grant E. Haab {Grant E. Haab Dblpfexhaac}; Krishna Subramanian {Krishna Subramanian Dblpcbxchhc}; John W. Bockhaus {John W. Bockhaus Dblpigxcg}
+A dynamic-programming technique for compacting loops | Steven R. Vegdahl {Steven R. Vegdahl Dblpcixffca}
+Exploiting instruction-level parallelism: the multithreaded approach | Philip LeNir {Philip LeNir Dblpajxcddf}; Ramaswamy Govindarajan {Ramaswamy Govindarajan Dblpefxdfjc}; Shashank S. Nemawarkar {Shashank S. Nemawarkar Dblpagxfih}
+MISC: a Multiple Instruction Stream Computer | Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Andrew R. Pleszkun {Andrew R. Pleszkun Dblpfixgfbe}
+Code scheduling for VLIW/superscalar processors with limited register files | Tokuzo Kiyohara {Tokuzo Kiyohara Dblpibxdjcc}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}
+Tradeoffs in processor/memory interfaces for superscalar processors | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}
+Translation hint buffers to reduce access time of physically-addressed instruction caches | Brian K. Bray {Brian K. Bray Dblpidxhea}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+Modifying VM hardware to reduce address pin requirements | Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Arvin Park {Arvin Park Dblpfjxgdhi}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Toward zero-cost branches using instruction registers | Kent D. Wilken {Kent D. Wilken Dblpgjxchig}; David W. Goodwin {David W. Goodwin Dblphbxfbff}
+Ordering functions for improving memory reference locality in a shared memory multiprocessor system | Youfeng Wu {Youfeng Wu Dblpbexdbi}
+The effect of page allocation on caches | William L. Lynch {William L. Lynch Dblpicxfefe}; Brian K. Bray {Brian K. Bray Dblpidxhea}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+Performance evaluation of instruction scheduling on the IBM RISC System/6000 | David Bernstein {David Bernstein Dblpcexgde}; Doron Cohen {Doron Cohen Dblpgcxghdeyb}; Yuval Lavon {Yuval Lavon Dblphhxefac}; Vladimir Rainish {Vladimir Rainish Dblphgxfjgh}
+Register traffic analysis for streamlining inter-operation communication in fine-grain parallel processors | Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Performance analysis and design methodology for a scalable superscalar architecture | Takaaki Kato {Takaaki Kato Dblpcdxfgbf}; Toshihisa Ono {Toshihisa Ono Dblpfdxif}; Nader Bagherzadeh {Nader Bagherzadeh Dblpchxgjbj}
+Lookahead scheduling | Steven J. Beaty {Steven J. Beaty Dblpafxcfje}
+Dominator-path scheduling: a global scheduling method | Philip H. Sweany {Philip H. Sweany Dblpsxphiliphsweany}; Steven J. Beaty {Steven J. Beaty Dblpafxcfje}
+A shape matching approach for scheduling fine-grained parallelism | Brian A. Malloy {Brian A. Malloy Dblpmxbrianamalloy}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+A new approach to schedule operations across nested-ifs and nested-loops | Shih-Hsu Huang {Shih-Hsu Huang Dblpddxeidh}; Cheng-Tsung Hwang {Cheng-Tsung Hwang Dblpicxhaec}; Yu-Chin Hsu {Yu-Chin Hsu Dblpjhxcjaj}; Yen-Jen Oyang {Yen-Jen Oyang Dblpoxyenjenoyang}
+An out-of-order superscalar processor with speculative execution and fast, precise interrupts | Harry Dwyer {Harry Dwyer Dblpibxbfcb}; Hwa C. Torng {Hwa C. Torng Dblpjbxgdc}
+StaCS: a Static Control Superscalar architecture | Benoît Dupont de Dinechin {Benoît Dupont de Dinechin Dblpehxggbb}
+Partitioned register files for VLIWs: a preliminary analysis of tradeoffs | Andrea Capitanio {Andrea Capitanio Dblpcbxfdfi}; Nikil D. Dutt {Nikil D. Dutt Dblpdxnikilddutt}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}

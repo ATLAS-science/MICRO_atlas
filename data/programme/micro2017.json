@@ -1,0 +1,512 @@
+{
+ "year": 2017,
+ "source": "https://www.microarch.org/micro50/Program/main/index.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "To a Trillion and Beyond: the Future of the Internet of Things",
+     "authors": [
+      "Krisztián Flautner {Krisztián Flautner Dblpbgxbiei}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Specialization and Accelerated AI at Hyperscale",
+     "authors": [
+      "Doug Burger {Doug Burger Dblpbxdougburger}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Legends of MICRO: A Retrospective on 50 Years of MICRO",
+     "authors": [
+      "Rich Belgard {Rich Belgard Dblpbbixibhc} [moderator]",
+      "Tom Conte {Thomas M. Conte Dblpjbxbffh} [panelist]",
+      "Matt Farrens {Matthew K. Farrens Dblpebxeijj} [panelist]",
+      "Gearold Johnson {Gearold Johnson Dblpffxbfjh} [panelist]",
+      "Yale Patt {Yale N. Patt Dblppxyalenpatt} [panelist]",
+      "Nick Tredennick {Nick Tredennick Dblpeexgehg} [panelist]"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Evening panel",
+     "authors": [
+      "Srini Devadas {Srinivas Devadas Dblpbexdjhd} [moderator]",
+      "Arvind {Arvind Dblpaxarvind} [panelist]",
+      "Bob Colwell {Robert P. Colwell Dblpcxrobertpcolwell} [panelist]",
+      "Phil Emma {Philip G. Emma Dblpdjxbgdh} [panelist]",
+      "Josh Fisher {Joseph A. Fisher Dblpjcxbhba} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1-A: DRAM",
+   "chairs": [
+    "Daniel Jimenez {Daniel A. Jiménez Dblpjgxcbfb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Banshee: bandwidth-efficient DRAM caching via software/hardware cooperation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contutto: a novel FPGA-based prototyping platform enabling innovation in the memory subsystem of a server class processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting and mitigating data-dependent DRAM failures by exploiting current memory content",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-grained DRAM: energy-efficient DRAM for extreme bandwidth systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1-B: Accelerators",
+   "chairs": [
+    "Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "UDP: a programmable accelerator for extract-transform-load workloads and more",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UNFOLD: a memory-efficient speech recognizer using on-the-fly WFST composition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IDEAL: image denoising accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pipelining a triggered processing element",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2-A: GPUs-I",
+   "chairs": [
+    "Bradford M. Beckmann {Bradford M. Beckmann Dblphjxebd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient exception handling support for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond the socket: NUMA-aware GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mosaic: a GPU memory manager with application-transparent support for multiple page sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regless: just-in-time operand staging for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCRATCH: an end-to-end application-aware soft-GPGPU architecture and trimming tool",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2-B: Non-Volatile Memory/Storage",
+   "chairs": [
+    "Samira Khan {Samira Khan Dblpeafxeafh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proteus: a flexible and fast software supported hardware logging approach for NVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient support of position independence on non-volatile memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incidental computing on IoT nonvolatile processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Summarizer: trading communication with computing near storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory cocktail therapy: a general learning-based framework to optimize dynamic tradeoffs in NVMs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3-A: In/Near Memory Computing",
+   "chairs": [
+    "David Wood {David Wood Dblpjjxfgdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A many-core architecture for in-memory data processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache automaton",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ambit: in-memory accelerator for bulk bitwise operations using commodity DRAM technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DRISA: a DRAM-based reconfigurable in-situ accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pageforge: a near-memory content-aware page-merging architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3-B: Security",
+   "chairs": [
+    "Chris Fletcher {Christopher W. Fletcher Dblpcfxibgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RHMD: evasion-resilient hardware malware detectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software-based gate-level information flow security for IoT systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How secure is your cache against side-channel attacks?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing and characterizing covert channels on GPGPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4-A: Deep Learning",
+   "chairs": [
+    "Vivienne Sze {Vivienne Sze Dblpejxdcaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scale-out acceleration for machine learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bit-pragmatic deep neural network computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CirCNN: accelerating and compressing deep neural networks using block-circulant weight matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4-B: Prediction",
+   "chairs": [
+    "Alaa Alameldeen {Alaa Alameldeen Dblpebjxhbib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using branch predictors to predict brain activity in brain-machine implants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load value prediction via path-based address prediction: avoiding mispredictions due to conflicting stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiperspective reuse prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5-A: Consistency/Coherency Translation",
+   "chairs": [
+    "Abhishek Bhattacharjee {Abhishek Bhattacharjee Dblphixeehi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CSALT: context switch aware large TLB",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RTLcheck: verifying the memory consistency of RTL designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecting hierarchical coherence protocols for push-button parametric verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PARSNIP: performant architecture for race safety with no impact on precision",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5-B: Energy",
+   "chairs": [
+    "Bobbie Manne {Srilatha Manne Dblpihxfach}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Harnessing voltage margins for energy efficiency in multicore CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Race-to-sleep + content caching + display caching: a recipe for energy-efficient video streaming on handhelds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BVF: enabling significant on-chip power savings via bit-value-favor for throughput processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Xylem: enhancing vertical thermal conduction in 3D processor-memory stacks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6-A: GPUs-II",
+   "chairs": [
+    "Michael Pellauer {Michael Pellauer Dblpccxdjgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unleashing the power of GPU for physically-based rendering via dynamic ray shuffling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPUpd: a fast and scalable multi-GPU architecture using cooperative projection and distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Versapipe: a versatile programming framework for pipelined computing on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wireframe: supporting data-dependent parallelism through dependency graph execution in GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6-B: OS and System Design",
+   "chairs": [
+    "Nathan Beckmann {Nathan Beckmann Dblpecxhchc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Schedtask: a hardware-assisted task scheduler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting heterogeneity for tail latency and energy efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TMI: thread memory isolation for false sharing repair",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating and understanding architectural risk",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7-A: Unconventional Architectures",
+   "chairs": [
+    "Hadi Esmailzadeh {Hadi Esmaeilzadeh Dblpaaxiaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid analog-digital solution of nonlinear partial differential equations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming the instruction bandwidth of quantum computers via hardware-managed error correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimized surface code communication in superconducting quantum computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural tradeoffs for biodegradable computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7-B: Compilers and Microarchitecture",
+   "chairs": [
+    "Milos Prvulovic {Milos Prvulovic Dblphhxebif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving the effectiveness of searching for isomorphic chains in superword level parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data movement aware computation partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mirage cores: the illusion of many out-of-order cores using in-order hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using intra-core loop-task accelerators to improve the productivity and performance of task-based parallel programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Nominees",
+   "chairs": [
+    "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectural opportunities for novel dynamic EMI shifting (DEMIS)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeftNN: addressing bottlenecks for DNN execution on GPUs via synapse vector elimination and near-compute data fission",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware supported persistent object address translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An experimental microarchitecture for a superconducting quantum processor",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxbiei": "16/1848",
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpbbixibhc": "118/8172",
+  "Dblpjbxbffh": "91/1557",
+  "Dblpebxeijj": "41/4899",
+  "Dblpffxbfjh": "55/1597",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpeexgehg": "44/6476",
+  "Dblpbexdjhd": "14/3973",
+  "Dblpaxarvind": "a/Arvind",
+  "Dblpcxrobertpcolwell": "c/RobertPColwell",
+  "Dblpdjxbgdh": "39/1637",
+  "Dblpjcxbhba": "92/1710",
+  "Dblpjgxcbfb": "96/2151",
+  "Dblpaxkrsteasanovic": "a/KrsteAsanovic",
+  "Dblphjxebd": "79/413",
+  "Dblpeafxeafh": "405/4057",
+  "Dblpjjxfgdf": "99/5635",
+  "Dblpcfxibgg": "25/8166",
+  "Dblpejxdcaj": "49/3209",
+  "Dblpebjxhbib": "419/7181",
+  "Dblphixeehi": "78/4478",
+  "Dblpihxfach": "87/5027",
+  "Dblpccxdjgj": "22/3969",
+  "Dblpecxhchc": "42/7272",
+  "Dblpaaxiaj": "00/809",
+  "Dblphhxebif": "77/4185",
+  "Dblpmxmargaretmartonosi": "m/MargaretMartonosi"
+ }
+}

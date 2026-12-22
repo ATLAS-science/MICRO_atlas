@@ -1,0 +1,25 @@
+# MICRO 1987
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Firmware approach to fast Lisp interpreter | Hiroshi G. Okuno {Hiroshi G. Okuno Dblpajxcccc}; Nobuyasu Osato {Nobuyasu Osato Dblpeexeehd}; Ikuo Takeuchi {Ikuo Takeuchi Dblpcfxcgbg}
+Distributed microprogramming | Patrick M. Lenders {Patrick M. Lenders Dblpggxgcbb}
+Tuning architecture at run-time | Emilio Luque {Emilio Luque Dblpjcxejec}; Joan Sorribes {Joan Sorribes Dblpagxddgd}; Ana Ripoll {Ana Ripoll Dblpchxcjbf}
+A visual microprogramming system | Takanobu Baba {Takanobu Baba Dblphhxdcga}; Hiroshi Minakawa {Hiroshi Minakawa Dblpfhxcdeg}; Kenzo Okuda {Kenzo Okuda Dblpbdxdffd}
+A computer aided design automation system for developing microprogrammed processors: a design approach through HDLs | W. J. Chen {W. J. Chen Dblpcjxehef}; G. N. Reddy {G. N. Reddy Dblpjaxfed}
+Computer architecture simulation using a register transfer language | Thomas Pittman {Thomas Pittman Dblphcxfcic}; Lester Bartel {Lester Bartel Dblpfcxgcgb}
+Extending microcode compaction for real architectures | Mark Harris {Mark Harris Dblpfcxgafg}
+An algorithm for microcode compaction of VHDL behavioral descriptions | Jayaram Bhasker {Jayaram Bhasker Dblpibxgjgj}
+Microcode compaction with timing constraints | Bogong Su {Bogong Su Dblpgexdijh}; Shiyuan Ding {Shiyuan Ding Dblpdjxgiab}; Jian Wang {Jian Wang Dblpdjxeejyeg}; Jinshi Xia {Jinshi Xia Dblpggxfhga}
+A compilation technique for software pipelining of loops with conditional jumps | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Operation scheduling in reconfigurable, multifunction pipelines | Jack S. Walicki {Jack S. Walicki Dblpjjxfbdb}; John D. Laughlin {John D. Laughlin Dblpghxbcgh}
+GURPR - a method for global software pipelining | Bogong Su {Bogong Su Dblpgexdijh}; Shiyuan Ding {Shiyuan Ding Dblpdjxgiab}; Jian Wang {Jian Wang Dblpdjxeejyeg}; Jinshi Xia {Jinshi Xia Dblpggxfhga}
+Compacting MIMOLA microcode | Jayaram Bhasker {Jayaram Bhasker Dblpibxgjgj}; Tariq Samad {Tariq Samad Dblpcfxcabg}
+Trace scheduling optimization in a retargetable microcode compiler | Michael A. Howland {Michael A. Howland Dblpaaxefi}; Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}; Philip H. Sweany {Philip H. Sweany Dblpsxphiliphsweany}
+Phase coupling for horizontal microcode generation | Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}; Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}
+Graph based retargetable microcode compilation in the MIMOLA design system | Lothar Nowak {Lothar Nowak Dblpcfxfege}
+On the combination of hardware and software concurrency extraction methods | Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}; John F. Kolen {John F. Kolen Dblpddxgec}
+A case study in using two-level control stores | Onat Menzilcioglu {Onat Menzilcioglu Dblpjhxgcea}
+The instruction parsing microarchitecture of the CVAX microprocessor | David W. Archer {David W. Archer Dblpgexejfh}
+Exploiting horizontal and vertical concurrency via the HPSm microprocessor | Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+On tuning the microarchitecture of an HPS implementation of the VAX | James E. Wilson {James E. Wilson Dblpbdxgjec}; Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Michael Shebanow {Michael Shebanow Dblpaaxffgc}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+SPAM: a microcode based tool for tracing operating system events | Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}

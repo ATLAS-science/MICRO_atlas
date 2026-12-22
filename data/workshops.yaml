@@ -1,0 +1,62 @@
+# All MICRO meetings. n = the number of the meeting: MICRO-1 was the Annual Workshop on Microprogramming of 1968, MICRO-59 is the
+# International Symposium on Microarchitecture of 2026: one series, held every year.
+# Dates and places: the dblp records of the proceedings and https://www.microarch.org/. web: the record of the proceedings.
+- {n: 1, year: 1968, dates: "1968", place: "Bedford, MA, USA", web: "", program: "", checked: false}   # its list of papers is not found yet
+- {n: 2, year: 1969, dates: "1969", place: "Phoenix, AZ, USA", web: "", program: "", checked: false}   # its list of papers is not found yet
+- {n: 3, year: 1970, dates: "1970", place: "Buffalo, NY, USA", web: "", program: "", checked: false}   # its list of papers is not found yet
+- {n: 4, year: 1971, dates: "1971", place: "Santa Cruz, CA, USA", web: "", program: "", checked: false}   # its list of papers is not found yet
+- {n: 5, year: 1972, dates: "September 25-26, 1972", place: "Urbana-Champaign, IL, USA", web: "http://dl.acm.org/citation.cfm?id=776378", program: "micro1972.txt", checked: true}
+- {n: 6, year: 1973, dates: "September 24-25, 1973", place: "College Park, MD, USA", web: "http://dl.acm.org/citation.cfm?id=800203", program: "micro1973.txt", checked: true}
+- {n: 7, year: 1974, dates: "September 30 - October 2, 1974", place: "Palo Alto, CA, USA", web: "http://dl.acm.org/citation.cfm?id=800118", program: "micro1974.txt", checked: true}
+- {n: 8, year: 1975, dates: "September 21-23, 1975", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/800147", program: "micro1975.txt", checked: true}
+- {n: 9, year: 1976, dates: "September 27-29, 1976", place: "New Orleans, LA, USA", web: "http://dl.acm.org/citation.cfm?id=800145", program: "micro1976.txt", checked: true}
+- {n: 10, year: 1977, dates: "October 5-7, 1977", place: "Niagara Falls, NY, USA", web: "http://dl.acm.org/citation.cfm?id=800102", program: "micro1977.txt", checked: true}
+- {n: 11, year: 1978, dates: "November 19-22, 1978", place: "Pacific Grove, CA, USA", web: "http://dl.acm.org/citation.cfm?id=800132", program: "micro1978.txt", checked: true}
+- {n: 12, year: 1979, dates: "November 18-21, 1979", place: "Hershey, PA, USA", web: "http://dl.acm.org/citation.cfm?id=800093", program: "micro1979.txt", checked: true}
+- {n: 13, year: 1980, dates: "1980", place: "Colorado Springs, CO, USA", web: "http://dl.acm.org/citation.cfm?id=800084", program: "micro1980.txt", checked: true}
+- {n: 14, year: 1981, dates: "1981", place: "Chatham, MA, USA", web: "http://dl.acm.org/citation.cfm?id=800075", program: "micro1981.txt", checked: true}
+- {n: 15, year: 1982, dates: "October 5-7, 1982", place: "Palo Alto, CA, USA", web: "http://dl.acm.org/citation.cfm?id=800036", program: "micro1982.txt", checked: true}
+- {n: 16, year: 1983, dates: "1983", place: "Downingtown, PA, USA", web: "", program: "", checked: false}   # its list of papers is not found yet
+- {n: 17, year: 1984, dates: "October 30 - November 2, 1984", place: "New Orleans, LA, USA", web: "http://dl.acm.org/citation.cfm?id=800016", program: "micro1984.txt", checked: true}
+- {n: 18, year: 1985, dates: "December 3-6, 1985", place: "Pacific Grove, CA, USA", web: "http://dl.acm.org/citation.cfm?id=18927", program: "micro1985.txt", checked: true}
+- {n: 19, year: 1986, dates: "October 15-17, 1986", place: "New York, NY, USA", web: "http://dl.acm.org/citation.cfm?id=19551", program: "micro1986.txt", checked: true}
+- {n: 20, year: 1987, dates: "December 1-4, 1987", place: "Colorado Springs, CO, USA", web: "http://dl.acm.org/citation.cfm?id=255305", program: "micro1987.txt", checked: true}
+- {n: 21, year: 1988, dates: "November 28 - December 2, 1988", place: "San Diego, CA, USA", web: "https://dl.acm.org/citation.cfm?id=62504", program: "micro1988.txt", checked: true}
+- {n: 22, year: 1989, dates: "August 14-16, 1989", place: "Dublin, Ireland", web: "http://dl.acm.org/citation.cfm?id=75362", program: "micro1989.txt", checked: true}
+- {n: 23, year: 1990, dates: "November 27-29, 1990", place: "Orlando, FL, USA", web: "http://dl.acm.org/citation.cfm?id=255237", program: "micro1990.txt", checked: true}
+- {n: 24, year: 1991, dates: "November 18-20, 1991", place: "Albuquerque, NM, USA", web: "http://dl.acm.org/citation.cfm?id=123465", program: "micro1991.txt", checked: true}
+- {n: 25, year: 1992, dates: "1992", place: "Portland, OR, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/900/proceeding", program: "micro1992.txt", checked: true}
+- {n: 26, year: 1993, dates: "1993", place: "Austin, TX, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/937/proceeding", program: "micro1993.txt", checked: true}
+- {n: 27, year: 1994, dates: "November 30 - December 2, 1994", place: "San Jose, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5811/proceeding", program: "micro1994.txt", checked: true}
+- {n: 28, year: 1995, dates: "November 29 - December 1, 1995", place: "Ann Arbor, MI, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/3464/proceeding", program: "micro1995.txt", checked: true}
+- {n: 29, year: 1996, dates: "December 2-4, 1996", place: "Paris, France", web: "https://ieeexplore.ieee.org/xpl/conhome/4226/proceeding", program: "micro1996.txt", checked: true}
+- {n: 30, year: 1997, dates: "December 1-3, 1997", place: "Research Triangle Park, NC, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5206/proceeding", program: "micro1997.txt", checked: true}
+- {n: 31, year: 1998, dates: "November 30 - December 2, 1998", place: "Dallas, TX, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5957/proceeding", program: "micro1998.txt", checked: true}
+- {n: 32, year: 1999, dates: "November 16-18, 1999", place: "Haifa, Israel", web: "https://ieeexplore.ieee.org/xpl/conhome/6577/proceeding", program: "micro1999.txt", checked: true}
+- {n: 33, year: 2000, dates: "December 10-13, 2000", place: "Monterey, CA, USA", web: "https://doi.org/10.1109/MICRO.2000", program: "micro2000.txt", checked: true}
+- {n: 34, year: 2001, dates: "December 1-5, 2001", place: "Austin, TX, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7766/proceeding", program: "micro2001.txt", checked: true}
+- {n: 35, year: 2002, dates: "November 18-22, 2002", place: "Istanbul, Turkey", web: "https://ieeexplore.ieee.org/xpl/conhome/8385/proceeding", program: "micro2002.txt", checked: true}
+- {n: 36, year: 2003, dates: "December 3-5, 2003", place: "San Diego, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/8876/proceeding", program: "micro2003.txt", checked: true}
+- {n: 37, year: 2004, dates: "December 4-8, 2004", place: "Portland, OR, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/10398/proceeding", program: "micro2004.txt", checked: true}
+- {n: 38, year: 2005, dates: "November 12-16, 2005", place: "Barcelona, Spain", web: "https://ieeexplore.ieee.org/xpl/conhome/10341/proceeding", program: "micro2005.txt", checked: true}
+- {n: 39, year: 2006, dates: "December 9-13, 2006", place: "Orlando, FL, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/4041820/proceeding", program: "micro2006.txt", checked: true}
+- {n: 40, year: 2007, dates: "December 1-5, 2007", place: "Chicago, IL, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/4408231/proceeding", program: "micro2007.txt", checked: true}
+- {n: 41, year: 2008, dates: "November 8-12, 2008", place: "Lake Como, Italy", web: "https://ieeexplore.ieee.org/xpl/conhome/4757685/proceeding", program: "micro2008.txt", checked: true}
+- {n: 42, year: 2009, dates: "December 12-16, 2009", place: "New York, NY, USA", web: "http://dl.acm.org/citation.cfm?id=1669112", program: "micro2009.txt", checked: true}
+- {n: 43, year: 2010, dates: "December 4-8, 2010", place: "Atlanta, GA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5692847/proceeding", program: "micro2010.txt", checked: true}
+- {n: 44, year: 2011, dates: "December 3-7, 2011", place: "Porto Alegre, Brazil", web: "http://dl.acm.org/citation.cfm?id=2155620", program: "micro2011.txt", checked: true}
+- {n: 45, year: 2012, dates: "December 1-5, 2012", place: "Vancouver, BC, Canada", web: "https://ieeexplore.ieee.org/xpl/conhome/6490492/proceeding", program: "micro2012.txt", checked: true}
+- {n: 46, year: 2013, dates: "December 7-11, 2013", place: "Davis, CA, USA", web: "https://doi.org/10.1145/2540708", program: "micro2013.txt", checked: true}
+- {n: 47, year: 2014, dates: "December 13-17, 2014", place: "Cambridge, UK", web: "https://ieeexplore.ieee.org/xpl/conhome/7008946/proceeding", program: "micro2014.txt", checked: true}
+- {n: 48, year: 2015, dates: "December 5-9, 2015", place: "Waikiki, HI, USA", web: "https://doi.org/10.1145/2830772", program: "micro2015.txt", checked: true}
+- {n: 49, year: 2016, dates: "October 15-19, 2016", place: "Taipei, Taiwan", web: "https://ieeexplore.ieee.org/xpl/conhome/7777315/proceeding", program: "micro2016.txt", checked: true}
+- {n: 50, year: 2017, dates: "October 14-18, 2017", place: "Cambridge, MA, USA", web: "https://doi.org/10.1145/3123939", program: "micro2017.txt", checked: true}
+- {n: 51, year: 2018, dates: "October 20-24, 2018", place: "Fukuoka, Japan", web: "https://ieeexplore.ieee.org/xpl/conhome/8573939/proceeding", program: "micro2018.txt", checked: true}
+- {n: 52, year: 2019, dates: "October 12-16, 2019", place: "Columbus, OH, USA", web: "https://dl.acm.org/citation.cfm?id=3352460", program: "micro2019.txt", checked: true}
+- {n: 53, year: 2020, dates: "October 17-21, 2020", place: "online (Athens, Greece)", web: "https://ieeexplore.ieee.org/xpl/conhome/9251289/proceeding", program: "micro2020.txt", checked: true}
+- {n: 54, year: 2021, dates: "October 18-22, 2021", place: "online (Athens, Greece)", web: "https://doi.org/10.1145/3466752", program: "micro2021.txt", checked: true}
+- {n: 55, year: 2022, dates: "October 1-5, 2022", place: "Chicago, IL, USA", web: "https://doi.org/10.1109/MICRO56248.2022", program: "micro2022.txt", checked: true}
+- {n: 56, year: 2023, dates: "October 28 - November 1, 2023", place: "Toronto, ON, Canada", web: "https://doi.org/10.1145/3613424", program: "micro2023.txt", checked: true}
+- {n: 57, year: 2024, dates: "November 2-6, 2024", place: "Austin, TX, USA", web: "https://doi.org/10.1109/MICRO61859.2024", program: "micro2024.txt", checked: true}
+- {n: 58, year: 2025, dates: "October 18-22, 2025", place: "Seoul, Korea", web: "https://doi.org/10.1145/3725843", program: "micro2025.txt", checked: true}
+- {n: 59, year: 2026, dates: "October 31 - November 4, 2026", place: "Athens, Greece", web: "https://www.microarch.org/micro59/", program: "micro2026.txt", checked: true}

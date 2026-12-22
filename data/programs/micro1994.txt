@@ -1,0 +1,30 @@
+# MICRO 1994
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Static branch frequency and program profile analysis | Youfeng Wu {Youfeng Wu Dblpbexdbi}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Using branch handling hardware to support profile-driven optimization | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}; Burzin A. Patel {Burzin A. Patel Dblpbcxecha}; J. Stan Cox {J. Stan Cox Dblpjhxbiii}
+Branch classification: a new mechanism for improving branch predictor performance | Po-Yung Chang {Po-Yung Chang Dblpdfxbjgc}; Eric Hao {Eric Hao Dblpddxfaja}; Tse-Yu Yeh {Tse-Yu Yeh Dblpfhxdjbi}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Techniques for compressing program address traces | Andrew R. Pleszkun {Andrew R. Pleszkun Dblpfixgfbe}
+Height reduction of control recurrences for ILP processors | Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}; Vinod Kathail {Vinod Kathail Dblpdbxbjeh}; Sadun Anik {Sadun Anik Dblphixgcbj}
+Theoretical modeling of superscalar processor performance | Derek B. Noonburg {Derek B. Noonburg Dblpdhxgggj}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Iterative modulo scheduling: an algorithm for software pipelining loops | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+Minimum register requirements for a modulo schedule | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}
+Minimizing register requirements under resource-constrained rate-optimal software pipelining | Ramaswamy Govindarajan {Ramaswamy Govindarajan Dblpefxdfjc}; Erik R. Altman {Erik R. Altman Dblphfxfhbe}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Software pipelining with register allocation and spilling | Jian Wang {Jian Wang Dblpdjxeejyeg}; Andreas Krall {Andreas Krall Dblpkxandreaskrall}; M. Anton Ertl {M. Anton Ertl Dblpbfxece}; Christine Eisenbeis {Christine Eisenbeis Dblpgcxdajc}
+Reducing memory traffic with CRegs | Peter Dahl {Peter Dahl Dblpdbxfbec}; Matthew T. O'Keefe {Matthew T. O'Keefe Dblpcaxdfea}
+Dynamic memory disambiguation for array references | David Bernstein {David Bernstein Dblpcexgde}; Doron Cohen {Doron Cohen Dblpgcxghdeyb}; Dror E. Maydan {Dror E. Maydan Dblpbgxgech}
+A study of pointer aliasing for software pipelining using run-time disambiguation | Bogong Su {Bogong Su Dblpgexdijh}; Stanley Habib {Stanley Habib Dblpbhxgjj}; Wei Zhao {Wei Zhao Dblpbibxcifc}; Jian Wang {Jian Wang Dblpdjxeejyeg}; Youfeng Wu {Youfeng Wu Dblpbexdbi}
+Data relocation and prefetching for programs with large data sets | Yoji Yamada {Yoji Yamada Dblpjexfahe}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; Grant E. Haab {Grant E. Haab Dblpfexhaac}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Cache designs with partial address matching | Lishing Liu {Lishing Liu Dblphfxbhdc}
+Minimizing branch misprediction penalties for superpipelined processors | Ching-Long Su {Ching-Long Su Dblpdfxcbeh}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+Facilitating superscalar processing via a combined static/dynamic register renaming scheme | Eric Sprangle {Eric Sprangle Dblpjexbiah}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Improving resource utilization of the MIPS R8000 via post-scheduling global instruction distribution | Raymond Lo {Raymond Lo Dblphjxdibb}; Sun Chan {Sun Chan Dblphjxdihc}; Fred C. Chow {Fred C. Chow Dblpegxcddi}; Shin-Ming Liu {Shin-Ming Liu Dblpffxbfj}
+A comparison of two pipeline organizations | Michael Golden {Michael Golden Dblpjexgcjf}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+A fill-unit approach to multiple instruction issue | Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}; Mark Smotherman {Mark Smotherman Dblpsxmarksmotherman}
+A high-performance microarchitecture with hardware-programmable functional units | Rahul Razdan {Rahul Razdan Dblpgfxbcbc}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+The anatomy of the register file in a multiscalar processor | Scott E. Breach {Scott E. Breach Dblpfjxdia}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Register file port requirements of transport triggered architectures | Jan Hoogerbrugge {Jan Hoogerbrugge Dblpecxbceh}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+The effects of predicated execution on branch prediction | Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Analysis of the conditional skip instructions of the HP precision architecture | Jonathan P. Vogel {Jonathan P. Vogel Dblpihxeeea}; Bruce K. Holmer {Bruce K. Holmer Dblpbcxfafi}
+Characterizing the impact of predicated execution on branch prediction | Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Richard E. Hank {Richard E. Hank Dblpjcxgghj}; Roger A. Bringmann {Roger A. Bringmann Dblpeaxbfhj}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; David M. Gallagher {David M. Gallagher Dblpjcxecbf}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+The effect of speculatively updating branch history on branch prediction accuracy, revisited | Eric Hao {Eric Hao Dblpddxfaja}; Po-Yung Chang {Po-Yung Chang Dblpdfxbjgc}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}

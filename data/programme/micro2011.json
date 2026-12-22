@@ -1,0 +1,377 @@
+{
+ "year": 2011,
+ "source": "https://www.microarch.org/micro44/files/program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Future Architectures will Incorporate HPUs",
+     "authors": [
+      "Doug Burger {Doug Burger Dblpbxdougburger}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Life After Dennard and How I Learned to Love the Picojoule",
+     "authors": [
+      "Steve Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Race to Exascale: Challenges and Opportunities",
+     "authors": [
+      "Avinash Sodani {Avinash Sodani Dblpfjxfgbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session I: Best Paper Candidates A",
+   "chairs": [
+    "Doug Carmean {Doug Carmean Dblpbbxechh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Active management of timing guardband to save energy in POWER7",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bundled execution of recurring traces for energy-efficient general purpose processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimalist open-page: a DRAM page-mode scheduling policy for the many-core era",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session II: Best Paper Candidates B",
+   "chairs": [
+    "Uri Weiser {Uri C. Weiser Dblpdfxbced}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The NoX router",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A systematic methodology to develop resilient cache coherence protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dataflow execution of sequential imperative programs on multicore architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session III-A: NoCs",
+   "chairs": [
+    "Chita Das {Chita Das Dblpedhxihic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards the ideal on-chip fabric for 1-to-many and many-to-1 communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packet chaining: efficient single-cycle allocation for on-chip networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resilient microring resonator based photonic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FeatherWeight: low-cost optical arbitration with QoS support",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session III-B: Speculation",
+   "chairs": [
+    "Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new case for the TAGE branch predictor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Idempotent processor architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proactive instruction fetch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying and predicting timing-critical instructions to boost timing speculation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IV-A: Energy Efficiency",
+   "chairs": [
+    "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pack & Cap: adaptive DVFS and thread packing under power caps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preventing PCM banks from seizing too much power",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CRAM: coded registers for amplified multiporting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QsCores: trading dark silicon for scalable energy efficiency with quasi-specific cores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IV-B: Multi-Core Programmability",
+   "chairs": [
+    "Luis Ceze {Luis Ceze Dblpjfxfcgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ATDetector: improving the accuracy of a commercial data race detector by identifying address transfer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoreRacer: a practical memory race recorder for multicore x86 TSO processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Manager-client pairing: a framework for implementing coherence hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TransCom: transforming stream communication for load balance and efficiency in networks-on-chip",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session V: Datacenters and Virtualization",
+   "chairs": [
+    "Karin Strauss {Karin Strauss Dblpgaxehcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "System-level integrated server architectures for scale-out datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural support for secure virtualization under a vulnerable hypervisor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bubble-Up: increasing utilization in modern warehouse scale computers via sensible co-locations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VI-A: Exploiting Parallelism",
+   "chairs": [
+    "Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Complementing user-level coarse-grain parallelism with implicit speculative parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware transactional memory for GPU architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving GPU performance via large warps and two-level warp scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VI-B: Memory Technologies",
+   "chairs": [
+    "Gabriel Loh {Gabriel H. Loh Dblpadxchic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pay-As-You-Go: low-overhead hard-error correction for phase change memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi retention level STT-RAM cache designs with a dynamic refresh scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A resistive TCAM accelerator for data-intensive computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VII-A: Memory",
+   "chairs": [
+    "Aamer Jaleel {Aamer Jaleel Dblpjjxgjae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A register-file approach for row buffer caches in die-stacked DRAMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel application memory scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing memory interference in multicore systems via application-aware memory channel partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VII-B: Validation and Reliability",
+   "chairs": [
+    "Ed Suh {G. Edward Suh Dblpajxfgfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating microprocessor silicon validation by exposing ISA diversity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formally enhanced runtime verification to ensure NoC functional correctness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Encore: low-cost, fine-grained transient fault recovery",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIII: Caches",
+   "chairs": [
+    "Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Residue cache: a low-energy low-area L2 cache architecture via compression and partial hits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SHiP: signature-based hit predictor for high performance caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PACMan: prefetch-aware cache management for high performance caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently enabling conventional block sizes for very large die-stacked DRAM caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IX: Compiler Support",
+   "chairs": [
+    "Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A compile-time managed multi-level register file hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SIMD re-convergence at thread frontiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A data layout optimization framework for NUCA-based multicores",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpkxstephenwkeckler": "k/StephenWKeckler",
+  "Dblpfjxfgbd": "59/5613",
+  "Dblpbbxechh": "11/4277",
+  "Dblpdfxbced": "35/1243",
+  "Dblpedhxihic": "437/8782",
+  "Dblpacxbhdc": "02/1732",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblpjfxfcgd": "95/5263",
+  "Dblpgaxehcj": "60/4729",
+  "Dblpjjxeibi": "99/4818",
+  "Dblpadxchic": "03/2782",
+  "Dblpjjxgjae": "99/6904",
+  "Dblpajxfgfh": "09/5657",
+  "Dblpbexfcda": "14/5230",
+  "Dblphxnikolaoshardavellas": "h/NikolaosHardavellas"
+ }
+}

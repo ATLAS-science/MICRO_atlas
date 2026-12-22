@@ -1,0 +1,34 @@
+# MICRO 1989
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A microprogrammed interpreter for concurrent Euclid | K. Lall {K. Lall Dblpdixbdg}; J. William Atwood {J. William Atwood Dblpaxjwilliamatwood}
+Functional languages in microcode compilers | Stephen J. Allan {Stephen J. Allan Dblpicxgjdg}
+Design and performance measurements of a parallel machine for the unification algorithm | Fadi N. Sibai {Fadi N. Sibai Dblphgxehgi}; Karan L. Watson {Karan L. Watson Dblpcgxgfdi}; Mi Lu {Mi Lu Dblphbxddfa}
+A direct execution architecture for Prolog? | Michael Brady {Michael Brady Dblpcfexhcbc}
+Cost-effective design of application specific VLIW processors using the SCARCE framework | Hans M. Mulder {Hans M. Mulder Dblpbcxddih}; Robert J. Portier {Robert J. Portier Dblpdadxbgdi}
+"Combining" as a compilation technique for VLIW architectures | Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Microprogramming instruction systolic arrays | Patrick M. Lenders {Patrick M. Lenders Dblpggxgcbb}; Heiko Schröder {Heiko Schröder Dblpdaixhcjfyb}; Peter E. Strazdins {Peter E. Strazdins Dblpsxpeterestrazdins}
+Design methodology and microdiagnostics development for a self-checking microprocessor | Rubin A. Parekhji {Rubin A. Parekhji Dblpcdxddae}; N. K. Nanda {N. K. Nanda Dblpbdxfdah}
+Extended microcode error checking on a pipelined machine | Linda A. Kovacs {Linda A. Kovacs Dblpddjxjbff}; Steven F. Gilli {Steven F. Gilli Dblpddjxjebf}
+On inherent untestability of unaugmented microprogrammed control | Yashwant K. Malaiya {Yashwant K. Malaiya Dblpmxykmalaiya}
+Abstract computing machines | Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}
+Peephole optimization as a targeting and coupling tool | Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+Information structures in language directed architectures | Raj S. Katti {Raj S. Katti Dblpkxrajendraskatti}; Mark L. Manwaring {Mark L. Manwaring Dblpfjxcccd}
+DOAS: an object oriented architecture supporting secure languages | Ad J. van de Goor {Ad J. van de Goor Dblpagxgdii}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+A loop optimization technique based on scheduling table | Diantong Liu {Diantong Liu Dblpjgxegad}; Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}
+On optimal loop parallelization | Franco Gasperoni {Franco Gasperoni Dblphdxbieg}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+A microprogramming teaching environment using the Macintosh computer | Eduardo Sanchez {Eduardo Sanchez Dblpfexbabc}
+A VLSI based microprogramming evaluation system to support an instructional laboratory | A. Parker {A. Parker Dblpcexdbgd}; James O. Hamblen {James O. Hamblen Dblpjixcdic}
+Definition of elementary arithmetic operations by using ACM | Sergio D'Angelo {Sergio D'Angelo Dblpaexhba}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}
+Incremental foresighted local compaction | Pantung Wijaya {Pantung Wijaya Dblpffxbiag}; Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+All example of using pseudofields to eliminate version shuffling in horizontal code compaction | J. L. Linn {J. L. Linn Dblpghxejb}; C. D. Ardoin {C. D. Ardoin Dblpbixdbji}
+Multiple operation memory structures | M. C. Ertem {M. C. Ertem Dblpaixjaj}
+Forward semantic: a compiler-assisted instruction fetch method for heavily pipelined processors | P.-H. Chang {P.-H. Chang Dblpidxbeii}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+On reordering instruction streams for pipelined computers | Jong-Jiann Shieh {Jong-Jiann Shieh Dblpagxffed}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+A functional model of clocked microarchitectures | Colin C. Charlton {Colin C. Charlton Dblphgxcidi}; D. Jackson {D. Jackson Dblpbjxeaai}; Paul H. Leng {Paul H. Leng Dblplxpaulhleng}
+Microarchitecture choices (implementation of the VAX) | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+MIES: a microarchitecture design tool | John A. Nestor {John A. Nestor Dblpafxghhj}; Bassel Soudan {Bassel Soudan Dblpdexfafb}; Zubair Mayet {Zubair Mayet Dblpdgxbjff}
+A flexible VLSI core for an adaptable architecture | Hans M. Mulder {Hans M. Mulder Dblpbcxddih}; P. Stravers {P. Stravers Dblpbixgebf}
+A model for microarchitecture structure evaluation | Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}
+ASIC microprocessors | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}; Robert I. Winner {Robert I. Winner Dblpihxcej}
+A computing unit for FFP function evaluation in support of correctness proofs | Monica Alderighi {Monica Alderighi Dblpbaxgghc}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}; Roberto Vaccaro {Roberto Vaccaro Dblphcxhbb}; Lorenzo Verdoscia {Lorenzo Verdoscia Dblpdaxcihb}

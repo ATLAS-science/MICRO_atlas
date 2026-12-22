@@ -1,0 +1,23 @@
+# MICRO 1985
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Design and specification of microprogrammed computer architectures | Werner Damm {Werner Damm Dblpdxwernerdamm}
+Efficient hardware for multiway jumps and pre-fetches | Kevin Karplus {Kevin Karplus Dblpccxghic}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+A microprogrammable architecture with quasi time-transparent structured control | Marek S. Tudruj {Marek S. Tudruj Dblphbxgefc}; Ryszard F. Gajda {Ryszard F. Gajda Dblpbfbxafii}
+An interactive diagnostic/debugging subsystem for bit-slice processors | Forbes J. Burkowski {Forbes J. Burkowski Dblpcexbfdh}
+A practical approach to the evaluation of microcode systems | Robert E. Skibbe {Robert E. Skibbe Dblpbfbxagac}
+Advances in microcode support software | William J. Tracz {William J. Tracz Dblpcaxfdji}
+Verification of microprogrammed computer architectures in the S*-system: a case study | Werner Damm {Werner Damm Dblpdxwernerdamm}; Gert Döhmen {Gert Döhmen Dblpcexgbge}
+Compiling Prolog into microcode: a case study using the NCR/32-000 | Barry S. Fagin {Barry S. Fagin Dblphcxbhdg}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; Vason P. Srini {Vason P. Srini Dblpdjxefeg}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+The architecture of the hardware unification unit and an implementation | Nam Sung Woo {Nam Sung Woo Dblpefxdffh}
+HPS, a new microarchitecture: rationale and introduction | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Michael Shebanow {Michael Shebanow Dblpaaxffgc}
+Critical issues regarding HPS, a high performance microarchitecture | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Michael Shebanow {Michael Shebanow Dblpaaxffgc}
+Hardware acceleration of logic simulation using a data flow microarchitecture | Gary Catlin {Gary Catlin Dblpbfbxagfd}; Bill Paseman {Bill Paseman Dblpifxfafg}
+The design of an interactive compiler for optimizing microprograms | Steven R. Vegdahl {Steven R. Vegdahl Dblpcixffca}
+Target-independent high-level microprogramming | William C. Hopkins {William C. Hopkins Dblpgjxgdbj}; M. J. Horton {M. J. Horton Dblpbfbxagja}; C. S. Arnold {C. S. Arnold Dblpbfbxafjf}
+Microcode development for microprogrammed processors | Jerry P.-C. Hwang {Jerry P.-C. Hwang Dblphjxgbaf}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Danny D. Cornett {Danny D. Cornett Dblpbfbxagef}
+STEP development tools: METASTEP language system | Darrell L. Wilburn {Darrell L. Wilburn Dblpbfbxagif}; Stephen Schleimer {Stephen Schleimer Dblpbfbxafic}
+Microcode and the protection of intellectual effort | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; John K. Ahlstrom {John K. Ahlstrom Dblpbfbxagaa}
+Some experiments in global microcode compaction | Bogong Su {Bogong Su Dblpgexdijh}; Shiyuan Ding {Shiyuan Ding Dblpdjxgiab}
+JAM - just another microsequencer | William J. Tracz {William J. Tracz Dblpcaxfdji}; Brian P. Boesch {Brian P. Boesch Dblpdfxgaih}
+A customized control store design in microprogrammed control units | Marek S. Tudruj {Marek S. Tudruj Dblphbxgefc}

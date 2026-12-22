@@ -1,0 +1,503 @@
+{
+ "year": 2008,
+ "source": "https://www.microarch.org/micro41/pages/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Microarchitecture in the System-level Integration Era",
+     "authors": [
+      "Charles R. Moore {Charles R. Moore Dblpdexfaf}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Architectures and Algorithms for Millisecond-Scale Molecular Dynamics Simulations of Proteins",
+     "authors": [
+      "David E. Shaw {David E. Shaw Dblphaxggc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special session: EU-US Funded Research Opportunities and Trends in Computing Systems",
+   "chairs": [
+    "Cristina Silvano {Cristina Silvano Dblpigxjad}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The European Perspective: FP7-ICT Outlook",
+     "authors": [
+      "Panagiotis Tsarchopoulos"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The US Perspective: NSF Outlook",
+     "authors": [
+      "Timothy M. Pinkston {Timothy Mark Pinkston Dblpbaxcjae}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1P: Instruction-Level Parallelism",
+   "chairs": [
+    "Norm Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Temporal instruction fetch streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A distributed processor state management architecture for large-window processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strategies for mapping dataflow blocks to distributed hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2P: Cache Coherence and Cache Modeling",
+   "chairs": [
+    "Karu Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Token tenure: PATCHing token counting using directory-based cache coherence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid analytical modeling of pending cache hits, data prefetching, and MSHRs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual tree coherence: Leveraging regions and in-network multicast trees for scalable cache coherence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3P: Cache Architectures for Security and Availability",
+   "chairs": [
+    "Todd Austin {Todd M. Austin Dblpaxtoddmaustin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementing high availability memory with a duplication cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel cache architecture with enhanced performance and security",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A small cache of large ranges: Hardware methods for efficiently searching, storing, and updating big dataflow tags",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectures and algorithms for millisecond-scale molecular dynamics simulations of proteins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Reliability, Availability, Security",
+   "chairs": [
+    "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SHARK: Architectural support for autonomic protection against stealth by rootkit exploits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testudo: Heavyweight security analysis via statistical sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Facelift: Hiding and slowing down aging in multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The StageNet fabric for constructing resilient multicore systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Embedded and Special Purpose Architectures",
+   "chairs": [
+    "Glenn Farrall {Glenn Farrall Dblpbccxggfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From SODA to scotch: The evolution of a wireless baseband processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tradeoffs in designing accelerator architectures for visual computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward a multicore architecture for real-time ray-tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power to the people: Leveraging human physiological traits to control microprocessor frequency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Memory and Cache Architectures",
+   "chairs": [
+    "Sanjay Patel {Sanjay Patel Dblpffxbici}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prefetch-Aware DRAM Controllers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mini-rank: Adaptive DRAM architecture for improving memory power efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache bursts: A new approach for eliminating dead blocks and increasing cache efficiency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Transactions and Runtime Systems",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Notary: Hardware techniques to enhance signatures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dependence-aware transactional memory for increased concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing the harmful effects of last-level cache polluters with an OS-level, software-only pollute buffer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Modeling, Simulation and Verification",
+   "chairs": [
+    "Tom Conte {Thomas M. Conte Dblpjbxbffh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CPR: Composable performance regression for scalable multiprocessor models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online design bug detection: RTL analysis, flexible mechanisms, and evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verification of chip multiprocessor memory systems using a relaxed scoreboard",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Multicore and Multithreading",
+   "chairs": [
+    "Yale Patt {Yale N. Patt Dblppxyalenpatt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A performance-correctness explicitly-decoupled architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinated management of multiple interacting resources in chip multiprocessors: A machine learning approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Copy or Discard execution model for speculative parallelization on multicores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Interconnects",
+   "chairs": [
+    "Krisztian Flautner {Krisztián Flautner Dblpbgxbiei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Token flow control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive data compression for high-performance low-power on-chip networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient unicast and multicast support for CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power reduction of CMP communication networks via RF-interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Process Variation",
+   "chairs": [
+    "Dave Albonesi {David H. Albonesi Dblpeexbgej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating the effects of cache redundancy on profit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NBTI tolerant microarchitecture design in the presence of process variation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shapeshifter: Dynamically changing pipeline width and speed to address process variations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EVAL: Utilizing processors with variation-induced timing errors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8P: Circuits and Microarchitectures",
+   "chairs": [
+    "Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Microarchitecture soft error vulnerability characterization and mitigation under 3D integration technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-power, high-performance analog neural branch prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfigurable energy efficient near threshold cache architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Programming Throughput-Oriented Architectures with Ct (tutorial)",
+     "authors": [
+      "Anwar Ghuloum {Anwar M. Ghuloum Dblpfgxeafj}",
+      "Gansha Wu {Gansha Wu Dblpbixbhde}",
+      "Xin Zhou"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "On-Chip Communication Architectures: Busses, Networks-on-Chip and Beyond (tutorial)",
+     "authors": [
+      "Nikil Dutt {Nikil D. Dutt Dblpdxnikilddutt}",
+      "Luca Benini {Luca Benini Dblpbxlucabenini}",
+      "Sudeep Pasricha {Sudeep Pasricha Dblpgixcdej}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Coherence and Memory Consistency Models (tutorial)",
+     "authors": [
+      "Michel Dubois {Michel Dubois Dblpiaxbidgyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "VLIW Compilation Environment and Multi-Processor Architecture of Diopsis (tutorial)",
+     "authors": [
+      "Gert Goossens {Gert Goossens Dblpagxchdj}",
+      "Pier Stanislao Paolucci {Pier Stanislao Paolucci Dblpjfxcbfb}",
+      "Piergiovanni Bazzana"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "COTSon: Infrastructure for System-Level Simulation (tutorial)",
+     "authors": [
+      "Theresa Frawley",
+      "Vincent Lim {Vincent Lim Dblpcbaxiacg}",
+      "Ayose Falcón {Ayose Falcón Dblpbjxedge}",
+      "Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}",
+      "Daniel Ortega {Daniel Ortega Dblpgexgjic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Design Variability: Trends, Models, and Design Solutions (tutorial)",
+     "authors": [
+      "Keith Bowman {Keith A. Bowman Dblpaixdagf}",
+      "David Brooks {David M. Brooks Dblpdaxbdf}",
+      "Gu-Yeon Wei {Gu-Yeon Wei Dblpcbxffid}",
+      "Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Performance Tools for Understanding the Behavior of Running Programs on the Cell B.E. (tutorial)",
+     "authors": [
+      "Bilha Mendelson {Bilha Mendelson Dblphbxchga}",
+      "Gadi Haber {Gadi Haber Dblpcixcjj}",
+      "Thomas Chen"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Modeling, Verification and Mapping of Applications on WSN Architectures (tutorial)",
+     "authors": [
+      "Franco Fummi {Franco Fummi Dblpfaxcaij}",
+      "Andrea Acquaviva {Andrea Acquaviva Dblpifxfhae}",
+      "Davide Quaglia {Davide Quaglia Dblpiaxegic}",
+      "Giovanni Perbellini {Giovanni Perbellini Dblpbixeica}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Microprocessor Memory Array Circuits for Architects (tutorial)",
+     "authors": [
+      "Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}",
+      "Dinesh Somasekhar {Dinesh Somasekhar Dblpfdxfidg}",
+      "Steven Hsu {Steven Hsu Dblpcbxehaj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Changing Factors in Memory System Design (tutorial)",
+     "authors": [
+      "Kenneth Wright {Kenneth Wright Dblpcfxbahcf}",
+      "Hillery Hunter {Hillery C. Hunter Dblpgjxfjgb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "CAD Solutions for System-Level Power Optimization (tutorial)",
+     "authors": [
+      "Enrico Macii {Enrico Macii Dblpjhxggei}",
+      "Massimo Poncino {Massimo Poncino Dblpcaxgjb}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdexfaf": "34/505",
+  "Dblphaxggc": "70/662",
+  "Dblpbaxcjae": "10/2904",
+  "Dblpigxjad": "86/903",
+  "Dblpjxnormanpjouppi": "j/NormanPJouppi",
+  "Dblpccxifi": "22/858",
+  "Dblpaxtoddmaustin": "a/ToddMAustin",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblpbccxggfc": "122/6652",
+  "Dblpffxbici": "55/1828",
+  "Dblpicxigg": "82/866",
+  "Dblpjbxbffh": "91/1557",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpbgxbiei": "16/1848",
+  "Dblpeexbgej": "44/1649",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblpfgxeafj": "56/4059",
+  "Dblpbixbhde": "18/1734",
+  "Dblpdxnikilddutt": "d/NikilDDutt",
+  "Dblpbxlucabenini": "b/LucaBenini",
+  "Dblpgixcdej": "68/2349",
+  "Dblpiaxbidgyb": "80/1836-1",
+  "Dblpagxchdj": "06/2739",
+  "Dblpjfxcbfb": "95/2151",
+  "Dblpcbaxiacg": "210/8026",
+  "Dblpbjxedge": "19/4364",
+  "Dblpjjxeibi": "99/4818",
+  "Dblpgexgjic": "64/6982",
+  "Dblpaixdagf": "08/3065",
+  "Dblpdaxbdf": "30/135",
+  "Dblpcbxffid": "21/5583",
+  "Dblpjjxhgj": "99/769",
+  "Dblphbxchga": "71/2760",
+  "Dblpcixcjj": "28/299",
+  "Dblpfaxcaij": "50/2089",
+  "Dblpifxfhae": "85/5704",
+  "Dblpiaxegic": "80/4682",
+  "Dblpbixeica": "18/4820",
+  "Dblpdfxfcjc": "35/5292",
+  "Dblpfdxfidg": "53/5836",
+  "Dblpcbxehaj": "21/4709",
+  "Dblpcfxbahcf": "25/10725",
+  "Dblpgjxfjgb": "69/5961",
+  "Dblpjhxggei": "97/6648",
+  "Dblpcaxgjb": "20/691"
+ }
+}

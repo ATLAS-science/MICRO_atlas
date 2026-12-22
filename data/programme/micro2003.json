@@ -1,0 +1,375 @@
+{
+ "year": 2003,
+ "source": "https://www.microarch.org/micro36/html/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Sanjay Patel {Sanjay Patel Dblpffxbici}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Caution Flag Out: Microarchitecture's Race for Power Performance",
+     "authors": [
+      "Kerry Bernstein {Kerry Bernstein Dblpabxdeea}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "In Memory of Bob Rau",
+     "authors": [
+      "Michael Schlansker {Michael Schlansker Dblpcjhxjeie}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Voltage Scaling & Transient Faults",
+   "chairs": [
+    "Antonio González {Antonio González Dblpgxantoniogonzalezb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Razor: A Low-Power Pipeline Based on Circuit-Level Timing Speculation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VSV: L2-Miss-Driven Variable Supply-Voltage Scaling for Low Power",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Systematic Methodology to Compute the Architectural Vulnerability Factors for a High-Performance Microprocessor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Cache Design",
+   "chairs": [
+    "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TLC: Transmission Line Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distance Associativity for High-Performance Energy-Efficient Non-Uniform Cache Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Precharging in High-Performance Nanoscale CMOS Caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Power and Energy Efficient Architectures",
+   "chairs": [
+    "Todd Austin {Todd M. Austin Dblpaxtoddmaustin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Single-ISA Heterogeneous Multi-Core Architectures: The Potential for Processor Power Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime Power Monitoring in High-End Processors: Methodology and Empirical Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-driven Design of Router Microarchitectures in On-chip Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimum Power/Performance Pipeline Depth",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Application-Specific Optimization and Analysis",
+   "chairs": [
+    "Kemal Ebcioğlu {Kemal Ebcioglu Dblpgfxgjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Processor Acceleration Through Automated Instruction Set Customization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Reconfigurable Streaming Vector Processor (RSVPTM)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling and Charact rizing Database Workloads: Bridging the Gap between Research and Practice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In Memory of Bob Rau",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Dynamic Optimization Systems",
+   "chairs": [
+    "Ronny Ronen {Ronny Ronen Dblpacxecji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generational Cache Management of Code Traces in Dynamic Optimization Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Performance of Runtime Data Cache Prefetching in a Dynamic Optimization System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IA-32 Execution Layer: a two-phase dynamic translator designed to support IA-32 applications on Itanium-based systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Dynamic Program Analysis and Optimization",
+   "chairs": [
+    "John Shen {John Shen Dblpjexheej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LLVA: A Low-level Virtual Instruction Set Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Program Phase Detection Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Interaction Costs for Microarchitectural Bottleneck Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Branch, Value, and Scheduling Optimizations",
+   "chairs": [
+    "Glenn Reinman {Glenn Reinman Dblpjcxeahb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Path-Based Neural Branch Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Support for Control Transfers in Code Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Value Locality in Physical Register Files",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Macro-op Scheduling: Relaxing Scheduling Loop Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Dataflow, Data Parallel, and Clustered Architectures",
+   "chairs": [
+    "Matt Farrens {Matthew K. Farrens Dblpebxeijj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WaveScalar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Mechanisms for Data-Parallel Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible Compiler-Managed L0 Buffers for Clustered VLIW Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instruction Replication for Clustered Microarchitectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Secure and Network Processors",
+   "chairs": [
+    "T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Memory Integrity Verification and Encryption for Secure Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Secure Processor for Inhibiting Software Piracy and Tampering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IPStash: a Power-Efficient Memory Architecture for IP-lookup",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of High-Performance Memory Systems for Future Packet Buffers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Scaling Design",
+   "chairs": [
+    "Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beating in-order stalls with \"flea-flicker\" two-pass pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Hardware Memory Disambiguation for High ILP Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Design Complexity of the Load/Store Queue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checkpoint Processing and Recovery: Towards Scalable Large Instruction Window Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Challenges in Embedded Computing (tutorial)",
+     "authors": [
+      "Wayne Wolf {Wayne Wolf Dblpcacxeafb}",
+      "Rajesh Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Open Research Compiler (ORC): Proliferation of Technologies and Tools (tutorial)",
+     "authors": [
+      "Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}",
+      "Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}",
+      "Ruiqi Lian {Ruiqi Lian Dblpiaxegcf}",
+      "Lixia Liu {Lixia Liu Dblpccxegjd}",
+      "Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}",
+      "Robert Cohn {Robert S. Cohn Dblpcxrobertscohn}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Microarchitecture-Level Power-Performance Simulators: Modeling, Validation, and Impact on Design (tutorial)",
+     "authors": [
+      "Zhigang Hu {Zhigang Hu Dblpbbxgeigyb}",
+      "David Brooks {David M. Brooks Dblpdaxbdf}",
+      "Victor Zyuban {Victor V. Zyuban Dblpccxbbji}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Network Processors (tutorial)",
+     "authors": [
+      "David Sonnier"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Architectural Exploration with Liberty (tutorial)",
+     "authors": [
+      "David August {David I. August Dblpbjxfacf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxdeea": "01/3440",
+  "Dblpffxbici": "55/1828",
+  "Dblpcjhxjeie": "297/9484",
+  "Dblpmxsamahlke": "m/SAMahlke",
+  "Dblpgxantoniogonzalezb": "g/AntonioGonzalez1",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas",
+  "Dblpaxtoddmaustin": "a/ToddMAustin",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpacxecji": "02/4298",
+  "Dblpjexheej": "94/7449",
+  "Dblpjcxeahb": "92/4071",
+  "Dblpebxeijj": "41/4899",
+  "Dblpcfxecgg": "25/4266",
+  "Dblpacxbhdc": "02/1732",
+  "Dblpcacxeafb": "202/4051",
+  "Dblpcbdxjbdiyb": "213/9138-1",
+  "Dblpjxroydzchingju": "j/RoyDzChingJu",
+  "Dblpyxpenchungyew": "y/PenChungYew",
+  "Dblpiaxegcf": "80/4625",
+  "Dblpccxegjd": "22/4693",
+  "Dblpjdxccgh": "93/2267",
+  "Dblpcxrobertscohn": "c/RobertSCohn",
+  "Dblpbbxgeigyb": "11/6486-1",
+  "Dblpdaxbdf": "30/135",
+  "Dblpccxbbji": "22/1198",
+  "Dblpbjxfacf": "19/5025"
+ }
+}

@@ -1,0 +1,23 @@
+# MICRO 1981
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Hardware microcontrol schemes using PLAs | Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+Contrasting translation, verification and synthesis in software and firmware engineering | Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}; Gearold R. Johnson {Gearold Johnson Dblpffxbfjh}
+Two implementations of the 'FLEX' machine | John Kershaw {John Kershaw Dblpbfbxdacg}
+The use of a meta-assembler to design an M code interpreter on AMD2900 chips | Stanley Habib {Stanley Habib Dblpbhxgjj}; Xue-liang Yang {Xue-liang Yang Dblpgixeidj}
+Adaptation and personalization of VLSI-based computer architecture | Chiaki Ishikawa {Chiaki Ishikawa Dblpdcxbgfb}; Ken Sakamura {Ken Sakamura Dblpgaxeeba}; Mamoru Maekawa {Mamoru Maekawa Dblpfjxgjde}
+Toward user sharing of the microprogramming level under UNIX on the Perkin-Elmer 3220 | J. Eric Roskos {J. Eric Roskos Dblpafxdfae}; Robert I. Winner {Robert I. Winner Dblpihxcej}
+Development tools for user microprogramming | Steven Geyer {Steven Geyer Dblpdgxcagj}; Anthony Lake {Anthony Lake Dblpbfbxdacb}
+The Micro8 microcode assembler | Kenneth F. Greenberg {Kenneth F. Greenberg Dblpbfbxcjia}
+MIDAS - microprogram description and analysis system | Igor Hansen {Igor Hansen Dblpdexeifc}
+Issues of the design of a low level microprogramming language for global microcode compaction | Michael D. Poe {Michael D. Poe Dblphaxbchj}; Ross W. Goodell {Ross W. Goodell Dblpigxbjid}; Simon C. Steely Jr. {Simon C. Steely Jr. Dblpfixcbji}
+MIDL - a microinstruction description language | Marleen Sint {Marleen Sint Dblpdixhhii}
+MicroTAL - a machine-dependent, high-level microprogramming language | Joel F. Bartlett {Joel F. Bartlett Dblpbhxbbbh}
+A retargetable microcode generation system for a high-level microprogramming language | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+S*(QM-1): An instantiation of the high level microprogramming language scheme S* for the nanodata QM-11 | Alynn Klassen {Alynn Klassen Dblpbfbxdabb}; Subrata Dasgupta {Subrata Dasgupta Dblpcixdbgb}
+High-level microprogramming with APL syntax | Richard F. Hobson {Richard F. Hobson Dblpccxgadf}; Patrick Hannon {Patrick Hannon Dblpbefxefac}; Jonathan Thornburg {Jonathan Thornburg Dblpbfbxcjcf}
+General microprogram width reduction using generator sets | Jorge Francisco Martínez-Carballido {Jorge Francisco Martínez-Carballido Dblpecxfdff}; V. Michael Powers {V. Michael Powers Dblpjdxgebh}
+Automatic microcode generation for horizontally microprogrammed processors | Robert J. Sheraga {Robert J. Sheraga Dblpbgxbahc}; John L. Gieser {John L. Gieser Dblpbcxbgeb}
+Using an oracle to measure potential parallelism in single instruction stream programs | Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Joseph A. Fisher {Joseph A. Fisher Dblpjcxbhba}
+Some scheduling techniques and an easily schedulable horizontal architecture for high performance scientific computing | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}; Christopher D. Glaeser {Christopher D. Glaeser Dblpejxgfhf}
+Considerations for local compaction of nanocode for the nanodata QM-1 | Douglas J. Rideout {Douglas J. Rideout Dblpbfbxdaeg}

@@ -1,0 +1,427 @@
+{
+ "year": 2009,
+ "source": "https://www.microarch.org/micro42/tprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "POWER7 Multi-core Processor Design",
+     "authors": [
+      "Balaram Sinharoy {Balaram Sinharoy Dblpahxbgh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Why Design Must Change: Rethinking Digital Design",
+     "authors": [
+      "Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Memory Systems",
+   "chairs": [
+    "Engin İpek {Engin Ipek Dblpixenginipek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing and mitigating the impact of process variations on phase change based memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing lifetime and security of PCM-based main memory with start-gap wear leveling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing flash memory: anomalies, observations, and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity effective memory access scheduling for many-core accelerator architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Optimization",
+   "chairs": [
+    "Kim Hazelwood {Kim Hazelwood Dblpdifxhjfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Qilin: exploiting parallelism on heterogeneous multiprocessors with adaptive mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DDT: design and evaluation of a dynamic program analysis for optimizing data structure usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree register allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Portable compiler optimisation across embedded programs and microarchitectures using machine learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Fault Tolerance",
+   "chairs": [
+    "Ed Suh {G. Edward Suh Dblpajxfgfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving cache lifetime reliability at ultra-low voltages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ZerehCache: armoring cache architectures in high defect density technologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low Vccmin fault-tolerant cache with highly predictable performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "mSWAT: low-cost hardware fault detection and diagnosis for multicore systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Transactional Memory/Memory Consistency",
+   "chairs": [
+    "Milo Martin {Milo M. K. Martin Dblpcbxdjai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BulkCompiler: high-performance sequential consistency through cooperative compiler and hardware support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EazyHTM: eager-lazy hardware transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proactive transaction scheduling for contention management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Power",
+   "chairs": [
+    "Benjamin Lee {Benjamin C. Lee Dblplxbenjaminclee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Into the wild: studying real user activity patterns to guide power optimizations for mobile architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A microarchitecture-based framework for pre- and post-silicon power delivery analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing peak power with a table-driven adaptive processor core",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: 3D/Caches",
+   "chairs": [
+    "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extending the effectiveness of 3D-stacked DRAM caches with an adaptive multi-queue policy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An hybrid eDRAM/SRAM macrocell to implement first-level data caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Variation-tolerant non-uniform 3D cache management in die stacked multicore processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: On-chip Networks",
+   "chairs": [
+    "Manish Vachharajani {Manish Vachharajani Dblpajxdbhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "In-network coherence filtering: snoopy coherence without broadcasts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCARAB: a single cycle adaptive routing and bufferless network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-cost router microarchitecture for on-chip networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: On-chip Networks",
+   "chairs": [
+    "Tom Conte {Thomas M. Conte Dblpjbxbffh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preemptive virtual clock: a flexible, efficient, and cost-effective QOS scheme for networks-on-chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-aware prioritization mechanisms for on-chip networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A case for dynamic frequency tuning in on-chip networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Light speed arbitration and flow control for nanophotonic interconnects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Memory Systems",
+   "chairs": [
+    "Tom Wenisch {Thomas F. Wenisch Dblpabxbcic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinated control of multiple prefetchers in multi-core systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving memory bank-level parallelism in the presence of prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ESKIMO: Energy savings using Semantic Knowledge of Inconsequential Memory Occupancy for DRAM subsystem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flip-N-Write: a simple deterministic technique to improve PRAM write performance, energy and endurance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Reconfigurability/Security",
+   "chairs": [
+    "Martha Kim {Martha A. Kim Dblpcjxbajej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using a configurable processor generator for computer architecture prototyping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polymorphic pipeline array: a flexible multicore accelerator with virtualized execution for mobile multimedia applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ordering decoupled metadata accesses in multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control flow obfuscation with information flow tracking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Caches",
+   "chairs": [
+    "Karin Strauss {Karin Strauss Dblpgaxehcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudo-LIFO: the foundation of a new family of replacement policies for last-level caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing cache architectures and coherency protocols on x86-64 multicore SMP systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A tagless coherence directory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Variations/Power",
+   "chairs": [
+    "Hyesoon Kim {Hyesoon Kim Dblpihxfhed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tribeca: design for PVT variations with local recovery and fine-grained adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The BubbleWrap many-core: popping cores for sequential acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple clock and voltage domains for chip multi processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Potpourri",
+   "chairs": [
+    "Anne Bracy {Anne Bracy Dblpcexdgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "McPAT: an integrated power, area, and timing modeling framework for multicore and manycore architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing the resource-sharing levels in the UltraSPARC T2 processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Execution leases: a hardware-supported mechanism for enforcing strong non-interference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: Caches",
+   "chairs": [
+    "Amir Roth {Amir Roth Dblpbjxejah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing shared cache behavior of chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SHARP control: controlled shared cache management in chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive line placement with the set balancing cache",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Debugging",
+   "chairs": [
+    "Emmett Witchel {Emmett Witchel Dblphgxgaic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Light64: lightweight hardware support for data race detection during systematic testing of parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding concurrency bugs with context-aware communication graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Offline symbolic analysis for multi-processor execution replay",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecting a chunk-based memory race recorder in modern CMPs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxbgh": "07/167",
+  "Dblphxmarkhorowitz": "h/MarkHorowitz",
+  "Dblpixenginipek": "i/EnginIpek",
+  "Dblpdifxhjfe": "385/7954",
+  "Dblpajxfgfh": "09/5657",
+  "Dblpcbxdjai": "21/3908",
+  "Dblplxbenjaminclee": "l/BenjaminCLee",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblpajxdbhc": "09/3172",
+  "Dblpjbxbffh": "91/1557",
+  "Dblpabxbcic": "01/1282",
+  "Dblpcjxbajej": "29/10949",
+  "Dblpgaxehcj": "60/4729",
+  "Dblpihxfhed": "87/5743",
+  "Dblpcexdgd": "24/363",
+  "Dblpbjxejah": "19/4907",
+  "Dblphgxgaic": "76/6082"
+ }
+}

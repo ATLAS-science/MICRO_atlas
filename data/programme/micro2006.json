@@ -1,0 +1,423 @@
+{
+ "year": 2006,
+ "source": "https://www.microarch.org/micro39/tprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Top five reasons why sequential programming models could be the best way to program many-core systems",
+     "authors": [
+      "Wen-mei Hwu {Wen-mei W. Hwu Dblpadxegda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Attack of the Killer Game Machines",
+     "authors": [
+      "Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Nanotechnology's Role in Shaping Future Architectures",
+     "authors": [
+      "Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck} [moderator]",
+      "Doug Burger {Doug Burger Dblpbxdougburger} [panelist]",
+      "Chris Dwyer {Chris Dwyer Dblpgixcdcb} [panelist]",
+      "Michael Niemier {Michael T. Niemier Dblpgcxdhhi} [panelist]",
+      "Yale Patt {Yale N. Patt Dblppxyalenpatt} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Reliability and Bug Detection",
+   "chairs": [
+    "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Floorplan-Aware Dynamic Inductive Noise Controller for Reliable Processor Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Yield-Aware Cache Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phoenix: Detecting and Recovering from Permanent Processor Design Bugs with Programmable Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PathExpander: Architectural Support for Increasing the Path Coverage of Dynamic Bug Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Compiler and Branch Handling",
+   "chairs": [
+    "Craig Zilles {Craig B. Zilles Dblpzxcraigbzilles}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diverge-Merge Processor (DMP): Dynamic Predicated Execution of Complex Control-Flow Graphs Based on Frequently Executed Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Dependency Graph Transformations for Superblock Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dataflow Predication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Merging Head and Tail Duplication for Convergent Hyperblock Formation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Security",
+   "chairs": [
+    "David August {David I. August Dblpbjxfacf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Authentication Control Point and Its Implications For Secure Processor Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Branch Correlation to Identify Infeasible Paths for Anomaly Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Protection through Dynamic Access Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LIFT: A Low-Overhead Practical Information Flow Tracking System for Detecting Security Attacks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Superscalar Processors",
+   "chairs": [
+    "Gabriel Loh {Gabriel H. Loh Dblpadxchic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fairness and Throughput in Switch on Event Multithreading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Predictive Performance Model for Superscalar Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Serialization-Aware Mini-Graphs: Performance with Fewer Resources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Memory Systems",
+   "chairs": [
+    "Russ Joseph {Russ Joseph Dblpjhxdhgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectural Support for Software Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtually Pipelined Network Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair Queuing Memory Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: CMP Execution",
+   "chairs": [
+    "John Shen {John Shen Dblpjexheej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reunion: Complexity-Effective Multicore Redundancy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Fine-Grained Data Parallelism with Chip Multiprocessors and Fast Barriers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CAPSULE: Hardware-Assisted Parallel Execution of Component-Based Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Support for High-Frequency Streaming in CMPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Memory Dependences",
+   "chairs": [
+    "Antonio Gonzalez {Antonio González Dblpgxantoniogonzalezb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fire-and-Forget: Load/Store Scheduling with No Store Queue at All",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NoSQ: Store-Load Communication without a Store Queue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DMDC: Delayed Memory Dependence Checking through Age-Based Filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Networks and Coherence",
+   "chairs": [
+    "Steve Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coherence Ordering for Ring-based Chip Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-Network Cache Coherence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ViChaR: A Dynamic Virtual Channel Regulator for Network-on-Chip Routers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Power",
+   "chairs": [
+    "Richard Belgard {Rich Belgard Dblpbbixibhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Analysis of Efficient Multi-Core Global Power Management Policies: Maximizing Performance for a Given Power Budget",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Standby Prediction for Leakage Tolerant Microprocessor Functional Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Live, Runtime Phase Monitoring and Prediction on Real Systems with Application to Dynamic Power Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Caches and Prefetching",
+   "chairs": [
+    "Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Caches: Effective Shaping of Cache Behavior to Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Prefetching Using Adaptive Stream Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Cache Miss Handling for High Memory-Level Parallelism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Managing CMP Caches",
+   "chairs": [
+    "David Albonesi {David H. Albonesi Dblpeexbgej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Utility-Based Cache Partitioning: A Low-Overhead, High-Performance, Runtime Mechanism to Partition Shared Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Molecular Caches: A caching structure for dynamic creation of application-specific Heterogeneous cache regions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASR: Adaptive Selective Replication for CMP Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing Distributed, Shared L2 Caches through OS-Level Page Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Technology-Driven Architecture",
+   "chairs": [
+    "Gokhan Memik {Gokhan Memik Dblpbaxcdig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Die Stacking (3D) Microarchitecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Microarchitectural Protocols in the TRIPS Prototype Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Optical Technology in Future Bus-based Chip Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating the Impact of Process Variations on Processor Register Files and Execution Units",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "3D Integration for (Micro)Architects (tutorial)",
+     "authors": [
+      "Gabriel Loh {Gabriel H. Loh Dblpadxchic}",
+      "Yuan Xie {Yuan Xie Dblpxxyuanxie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Quantum Computing for Architects (tutorial)",
+     "authors": [
+      "Frederic T. Chong {Frederic T. Chong Dblpcxftchong}",
+      "Tzvetan S. Metodi {Tzvetan S. Metodi Dblpbexbjfi}",
+      "Darshan D. Thaker {Darshan D. Thaker Dblpiexgbi}",
+      "Andrew W. Cross {Andrew W. Cross Dblpgcxdiig}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The Blue Gene/L Supercomputer: A Hardware and Software Story (tutorial)",
+     "authors": [
+      "Valentina Salapura {Valentina Salapura Dblpafxdehi}",
+      "José E. Moreira {José E. Moreira Dblpbcxbfjd}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxegda": "03/4630",
+  "Dblpmxsamahlke": "m/SAMahlke",
+  "Dblpafxgcad": "05/6203",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblplxarlebeck": "l/ARLebeck",
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpgixcdcb": "68/2321",
+  "Dblpgcxdhhi": "62/3778",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpzxcraigbzilles": "z/CraigBZilles",
+  "Dblpbjxfacf": "19/5025",
+  "Dblpadxchic": "03/2782",
+  "Dblpjhxdhgd": "97/3763",
+  "Dblpjexheej": "94/7449",
+  "Dblpgxantoniogonzalezb": "g/AntonioGonzalez1",
+  "Dblpkxstephenwkeckler": "k/StephenWKeckler",
+  "Dblpbbixibhc": "118/8172",
+  "Dblpcdxdhhi": "23/3778",
+  "Dblpeexbgej": "44/1649",
+  "Dblpbaxcdig": "10/2386",
+  "Dblpxxyuanxie": "x/YuanXie",
+  "Dblpcxftchong": "c/FTChong",
+  "Dblpbexbjfi": "14/1958",
+  "Dblpiexgbi": "84/618",
+  "Dblpgcxdiig": "62/3886",
+  "Dblpafxdehi": "05/3478",
+  "Dblpbcxbfjd": "12/1593"
+ }
+}

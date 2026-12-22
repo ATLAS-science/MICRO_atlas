@@ -1,0 +1,470 @@
+{
+ "year": 2014,
+ "source": "https://www.microarch.org/micro47/files/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Thomas Wenisch {Thomas F. Wenisch Dblpabxbcic}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "From IoT to Services - Efficiency Matters",
+     "authors": [
+      "Mike Muller {Mike Muller Dblpahxcbdi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Emre Ozer {Emre Ozer Dblpdfxegdhyb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The End of Moore's Law - Again",
+     "authors": [
+      "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "David Wood {David Wood Dblpjjxfgdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Investigating the Brain's Computational Paradigm",
+     "authors": [
+      "James E. Smith {James E. Smith Dblpbhxbjihyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bob Rau Award",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Bob Rau Award talk",
+     "authors": [
+      "Wen-mei Hwu {Wen-mei W. Hwu Dblpadxegda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hot debate",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "It is the End of the Road for the von Neumann Architecture",
+     "authors": [
+      "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Stacked DRAM",
+   "chairs": [
+    "Thomas Pawlowski {J. Thomas Pawlowski Dblpbfdxfjia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CAMEO: A Two-Level Memory Organization with Capacity of Main Memory and Flexibility of Hardware-Managed Cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent Hardware Management of Stacked DRAM as Part of Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unison Cache: A Scalable and Effective Die-Stacked DRAM Cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bi-Modal DRAM Cache: Improving Hit Rate, Hit Latency and Bandwidth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Citadel: Efficiently Protecting Stacked Memory from Large Granularity Failures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: GPGPU and Data Parallel Architectures",
+   "chairs": [
+    "Natalie Enright Jerger {Natalie D. Enright Jerger Dblpgbxfeic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locality-Aware Mapping of Nested Parallel Patterns on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Irregular Algorithms on GPGPUs Using Fine-Grain Hardware Worklists",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PORPLE: An Extensible Optimizer for Portable Data Placement on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring the Design Space of SPMD Divergence Management on Data-Parallel Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing GPU Concurrency in Heterogeneous Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Memory Systems, Scheduling and Optimization",
+   "chairs": [
+    "Gabe Loh {Gabriel H. Loh Dblpadxchic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Load Value Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Arbitrary Modulus Indexing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FIRM: Fair and High-Performance Memory Control for Persistent Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short-Circuiting Memory Traffic in Handheld Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Memory Virtualization: Reducing Dimensionality of Nested Page Walks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Security",
+   "chairs": [
+    "Ben Serebrin {Ben Serebrin Dblpcjxgfia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Iso-X: A Flexible Architecture for Hardware-Managed Isolated Execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Fill Cache Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CC-Hunter: Uncovering Covert Timing Channels on Shared Processor Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous, Low Overhead, Run-Time Validation of Program Executions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Methodology for Measuring the Side-Channel Signal Available to the Attacker for Instruction-Level Events",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Methodology, Modeling and Tools",
+   "chairs": [
+    "Reetu Das {Reetuparna Das Dblpebxbcdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RpStacks: Fast and Accurate Processor Design Space Exploration Using Representative Stall-Event Stacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPUMech: GPU Performance Modeling Technique Based on Interval Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PyMTL: A Unified Framework for Vertically Integrated Computer Architecture Research",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Reliability and Fault Tolerance",
+   "chairs": [
+    "Avi Mendelson {Avi Mendelson Dblpabxbdjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Calculating Architectural Vulnerability Factors for Spatial Multi-Bit Transient Faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using ECC Feedback to Guide Voltage Speculation in Low-Voltage Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harnessing Soft Computations for Low-Budget Fault Tolerance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: TLB and Cache Optimization",
+   "chairs": [
+    "Boris Grot {Boris Grot Dblphixfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Skewed Compressed Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Cache Management for Energy-Efficient GPU Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Futility Scaling: High-Associativity Cache Partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Managing Voltage and Time",
+   "chairs": [
+    "Vijay Reddi {Vijay Janapa Reddi Dblpiixcgba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Voltage Noise in Multi-Core Processors: Empirical Characterization and Optimization Opportunities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Realistic Fine-Grain Voltage Scaling with Reconfigurable Power Distribution Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Micro-Sliced Virtual Processors to Hide the Effect of Discontinuous CPU Availability for Consolidated Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Energy-efficient Computation",
+   "chairs": [
+    "Drew Hilton {Andrew D. Hilton Dblpjixbabe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SMiTe: Precise QoS Prediction on Real-System SMT Processors to Improve Utilization in Warehouse Scale Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Front-End Execution Architecture for High Energy Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Execution Drafting: Energy Efficiency through Computation Deduplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PPEP: Online Performance, Power, and Energy Prediction Framework and DVFS Space Exploration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Interconnects",
+   "chairs": [
+    "Jangwoo Kim {Jangwoo Kim Dblpaexcbih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hi-Rise: A High-Radix Switch for 3D Integration with Single-Cycle Arbitration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-GPU System Design with Memory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dodec: Random-Link, Low-Radix On-Chip Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NoC Architectures for Silicon Interposer Systems: Why Pay for more Wires when you Can Get them (from your interposer) for Free?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Branch Prediction and Prefetching",
+   "chairs": [
+    "Mike Ferdman {Michael Ferdman Dblpegxedhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wormhole: Wisely Predicting Multidimensional Branches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bias-Free Branch Predictor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop-Aware Memory Prefetching Using Code Block Working Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BuMP: Bulk Memory Access Prediction and Streaming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Compilation and Code Generation",
+   "chairs": [
+    "Luis Ceze {Luis Ceze Dblpjfxfcgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Protean Code: Achieving Near-Free Online Code Transformations for Warehouse Scale Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler Support for Optimizing Memory Bank-Level Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural Specialization for Inter-Iteration Loop Dependence Patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Specializing Compiler Optimizations through Programmable Composition for Dense Matrix Computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Best Paper Nominees",
+   "chairs": [
+    "Ron Dreslinski {Ronald G. Dreslinski Dblpidxbgbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DaDianNao: A Machine-Learning Supercomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "B-Fetch: Branch Prediction Directed Prefetching for Chip-Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pipe Check: Specifying and Verifying Microarchitectural Enforcement of Memory Consistency Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equalizer: Dynamic Tuning of GPU Resources for Efficient Execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COMP: Compiler Optimizations for Manycore Processors",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpahxcbdi": "07/2138",
+  "Dblpabxbcic": "01/1282",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblpdfxegdhyb": "35/4637-1",
+  "Dblpbhxbjihyb": "17/1987-1",
+  "Dblpjjxfgdf": "99/5635",
+  "Dblpadxegda": "03/4630",
+  "Dblpbfdxfjia": "153/5980",
+  "Dblpgbxfeic": "61/5482",
+  "Dblpadxchic": "03/2782",
+  "Dblpcjxgfia": "29/6580",
+  "Dblpebxbcdb": "41/1231",
+  "Dblpabxbdjh": "01/1397",
+  "Dblphixfa": "78/50",
+  "Dblpiixcgba": "88/2610",
+  "Dblpjixbabe": "98/1014",
+  "Dblpaexcbih": "04/2187",
+  "Dblpegxedhh": "46/4377",
+  "Dblpjfxfcgd": "95/5263",
+  "Dblpidxbgbd": "83/1613"
+ }
+}

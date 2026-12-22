@@ -1,0 +1,968 @@
+{
+ "year": 2025,
+ "source": "https://www.microarch.org/micro58/program/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "AI compilers and inference at scale: efficiency and velocity",
+     "authors": [
+      "Luis Ceze {Luis Ceze Dblpjfxfcgd}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Can We Do Better?",
+     "authors": [
+      "Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "AI Demon Hunters",
+     "authors": [
+      "Gabriel Loh {Gabriel H. Loh Dblpadxchic} [moderator]",
+      "Trevor Carlson {Trevor E. Carlson Dblpdhxbaeeb} [panelist]",
+      "Deming Chen {Deming Chen Dblpdhxbcde} [panelist]",
+      "Esha Choukse {Esha Choukse Dblpbiexiceg} [panelist]",
+      "Daehyun Kim [panelist]",
+      "Hoshik Kim {Hoshik Kim Dblpbixjed} [panelist]",
+      "Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Systems for AI (LLMs) - 1",
+   "chairs": [
+    "Ramyad Hadidi {Ramyad Hadidi Dblpbjjxhbhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kelle: Co-design KV Caching and eDRAM for Efficient LLM Serving in Edge Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LongSight: Compute-Enabled Memory to Accelerate Large-Context LLMs via Sparse Attention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stratum: System-Hardware Co-Design with Tiered Monolithic 3D-Stackable DRAM for Efficient MoE Serving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Processing-In-Memory - 1",
+   "chairs": [
+    "Daichi Fujiki {Daichi Fujiki Dblpbhhxhbif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ComPASS: A Compatible PIM Protocol Architecture and Scheduling Solution for Processor-PIM Collaboration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PIM-CCA: An Efficient PIM Architecture with Optimized Integration of Configurable Functional Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D-PATH: A Hierarchy LUT Processing-in-memory Accelerator with Thermal-aware Hybrid Bonding Integration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1C: Security and Privacy - Side Channels",
+   "chairs": [
+    "Shuwen Deng {Shuwen Deng Dblpbjhxbdfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "One Flew over the Stack Engine's Nest: Practical Microarchitectural Attacks on the Stack Engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DExiM: Exposing Impedance-Based Data Leakage in Emerging Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sonar: A Hardware Fuzzing Framework to Uncover Contention Side Channels in Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1D: Microarchitecture - Prefetching 1",
+   "chairs": [
+    "Heiner Litz {Heiner Litz Dblpijxfedc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Symbiotic Task Scheduling and Data Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software Prefetch Multicast: Sharer-Exposed Prefetching for Bandwidth Efficiency in Manycore Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RICH Prefetcher: Storing Rich Information in Memory to Trade Capacity and Bandwidth for Latency Hiding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Systems for AI (LLMs) - 2",
+   "chairs": [
+    "Yunho Oh {Yunho Oh Dblpbcixgheb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DECA: A Near-Core LLM Decompression Accelerator Grounded on a 3D Roofline Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StreamTensor: Make Tensors Stream in Dataflow Accelerators for LLMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chameleon: Adaptive Caching and Scheduling for Many-Adapter LLM Inference Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coruscant: Co-Designing GPU Kernel and Sparse Tensor Core to Advocate Unstructured Sparsity in Efficient LLM Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Processing-In-Memory - 2",
+   "chairs": [
+    "Mohammad Alian {Mohammad Alian Dblpbibxihhg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating Retrieval Augmented Language Model via PIM and PNM Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HEAT: NPU-NDP HEterogeneous Architecture for Transformer-Empowered Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RayN: Ray Tracing Acceleration with Near-memory Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pimba: A Processing-in-Memory Acceleration for Post-Transformer Large Language Model Serving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2C: Security and Privacy - Machine Learning",
+   "chairs": [
+    "Meng Li {Meng Li Dblphaxbhcgye}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Athena: Accelerating Quantized Convolutional Neural Networks under Fully Homomorphic Encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ccAI: A Compatible and Confidential System for AI Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ironman: Accelerating Oblivious Transfer Extension for Privacy-Preserving AI with Near-Memory Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GateBleed: Exploiting On-Core Accelerator Power Gating for High Performance and Stealthy Attacks on AI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2D: GPU - 1",
+   "chairs": [
+    "Jiayi Huang {Jiayi Huang Dblpbiaxejhgyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dissecting and Modeling the Architecture of Modern GPU Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interleaved Bitstream Execution for Multi-Pattern Regex Matching on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SoftWalker: Supporting Software Page Table Walk for Irregular GPU Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LATPC: Accelerating GPU Address Translation Using Locality-Aware TLB Prefetching and MSHR Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Systems for AI (Emerging Applications)",
+   "chairs": [
+    "Mingu Kang {Mingu Kang Dblpfaxhbjeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "S-DMA: Sparse Diffusion Models Acceleration via Spatiality-Aware Prediction and Dimension-Adaptive Dataflow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LLM.265: Video Codecs are Secretly Tensor Codecs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HLX: A Unified Pipelined Architecture for Optimized Performance of Hybrid Transformer-Mamba Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ORCHES: Orchestrated Test-Time-Compute-based LLM Reasoning on Collaborative GPU-PIM HEterogeneous System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Microarchitecture I",
+   "chairs": [
+    "Leeor Peled {Leeor Peled Dblpbgdxaacf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LoopFrog: In-Core Hint-Based Loop Parallelization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Stream Squash Reuse for Control-Independent Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Drishti: Do Not Forget Slicing While Designing Last-Level Cache Replacement Policies for Many-Core Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A TRRIP Down Memory Lane: Temperature-Based Re-Reference Interval Prediction For Instruction Caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3C: Quantum - 1",
+   "chairs": [
+    "Dongmoon Min {Dongmoon Min Dblpcecxjcdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LANCER: Low-Overhead, Accurate, and Non-Destructive Calibration for Real-World Fault-Tolerant Quantum Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed-HISQ: A Distributed Quantum Control Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Leakage Speculation for Quantum Error Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "YOUTIAO: Hybrid Multiplexing with Dynamic Qubit Grouping for Low-cost and Scalable Quantum Wiring",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Systems for AI (Training)",
+   "chairs": [
+    "Jinho Lee {Jinho Lee Dblpgcxhfhyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NetZIP: Algorithm/Hardware Co-design of In-network Lossless Compression for Distributed Large Model Training",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing the Efficiency of Distributed Training: A Power, Performance, and Thermal Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SkipReduce: (Interconnection) Network Sparsity to Accelerate Distributed Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing All-to-All Collective Communication with Fault Tolerance on Torus Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Microarchitecture II",
+   "chairs": [
+    "Lisa Wu Wills {Lisa Wu Wills Dblpcdxdjed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Titan-I: An Open-Source, High Performance RISC-V Vector Core",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SHADOW: Simultaneous Multi-Threading Architecture with Asymmetric Threads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ATR: Out-of-Order Register Release Exploiting Atomic Regions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4C: Quantum - 2",
+   "chairs": [
+    "Teruo Tanimoto {Teruo Tanimoto Dblpbbixijgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Vegapunk: Accurate and Fast Decoding for Quantum LDPC Codes with Online Hierarchical Algorithm and Sparse Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MUSS-TI: Multi-level Shuttle Scheduling for Large-Scale Entanglement Module Linked Trapped-Ion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rasengan: A Transition Hamiltonian-based Approximation Algorithm for Solving Constrained Binary Optimization Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OneAdapt: Resource-Adaptive Compilation of Measurement-Based Quantum Computing for Photonic Hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4D: Sparsity - 1",
+   "chairs": [
+    "Ranggi Hwang {Ranggi Hwang Dblpcgexjijj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Chasoň: Supporting Cross HBM Channel Data Migration to Enable Efficient Sparse Algebraic Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Perspective on Tiling Sparse Tensor Algebra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootes: Boosting the Efficiency of Sparse Accelerators Using Spectral Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Misam: Machine Learning Assisted Dataflow Selection in Accelerators for Sparse Matrix Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Systems for AI (Quantization)",
+   "chairs": [
+    "Baris Kasikci {Baris Kasikci Dblpdbxbbacj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AxCore: A Quantization-Aware Approximate GEMM Unit for LLM Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Amove: Accelerating LLMs through Mitigating Outliers and Salient Points via Fine-Grained Grouped Vectorized Data Type",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MX+: Pushing the Limits of Microscaling Formats for Efficient Large Language Model Serving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Microarchitecture - Prefetching 2",
+   "chairs": [
+    "Biswabandan Panda {Biswabandan Panda Dblpbbixijge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Micro-MAMA: Multi-Agent Reinforcement Learning for Multicore Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ghost Threading: Helper-Thread Prefetching for Real Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elevating Temporal Prefetching Through Instruction Correlation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5C: Sparsity - 2",
+   "chairs": [
+    "Bahar Asgari {Bahar Asgari Dblpbjdxhddc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quartz: A Reconfigurable, Distributed-Memory Accelerator for Sparse Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SeaCache: Efficient and Adaptive Caching for Sparse Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NetSparse: In-Network Acceleration of Distributed Sparse Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5D: Superconducting Systems",
+   "chairs": [
+    "Hunjun Lee {Hunjun Lee Dblpcfaxiiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SuperSFQ: A Hardware Design to Realize High-Frequency Superconducting Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing and Optimizing Realistic Workloads on a Commercial Compute-in-SRAM Device",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: GPUs - 2",
+   "chairs": [
+    "Gunjae Koo {Gunjae Koo Dblpehxegjd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "C3ache: Towards Hierarchical Cache-Centric Computing for Sparse Matrix Multiplication on GPGPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Chiplet-Locality for Efficient Memory Mapping in Multi-Chip Module GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Security and Performance Implications of GPU Cache Eviction Priority Hints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Security and Privacy - Memory",
+   "chairs": [
+    "Ali Hajiabadi {Ali Hajiabadi Dblpchgxgfbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "COSMOS: RL-Enhanced Locality-Aware Counter Cache Optimization for Secure Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CryptoBTB: A Secure Hierarchical BTB for Diverse Instruction Footprint Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Security Support for CXL Memory through Adaptive Incremental Offloaded (Re-)Encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Citadel: Rethinking Memory Allocation to Safeguard Against Inter-Domain Rowhammer Exploits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6C: Energy and Power",
+   "chairs": [
+    "Esha Choukse {Esha Choukse Dblpbiexiceg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EcoCore: Dynamic Core Management for Improving Energy Efficiency in Latency-Critical Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexing RISC-V Instruction Subset Processors to Extreme Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReGate: Enabling Power Gating in Neural Processing Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Dimensional ML-Pipeline Optimization in Cost-Effective Disaggregated Datacenter",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6D: Reconfigurable Computing and Storage",
+   "chairs": [
+    "Jisung Park {Jisung Park Dblpbcdxcgecyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CrossBit: Bitwise Computing in NAND Flash Memory with Inter-Bitline Data Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DEAR: Improving Performance and Lifetime of SSDs Using Dynamic Error-Aware Refresh",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nexus Machine: An Energy-Efficient Active Message Inspired Reconfigurable Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FexMo: Enabling Fuse Execution Mode for Multi-task CGRAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Systems for AI (HW/SW Support)",
+   "chairs": [
+    "Jaewoong Sim {Jaewoong Sim Dblpcfxbajff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Crane: Inter-Layer Scheduling Framework for DNN Inference and Training Co-Support on Tiled Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OASIS: A Commercial High Performance Terminal AI Processor Supporting RISC-V Tensor Extension Instructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elk: Exploring the Efficiency of Inter-core Connected AI Chips with Deep Learning Compiler Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TAIDL: Tensor Accelerator ISA Definition Language with Auto-generation of Scalable Test Oracles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Tools and Simulators",
+   "chairs": [
+    "Jose Joao {José A. Joao Dblpejxfbee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LEGOSim: A Unified Parallel Simulation Framework for Multi-chiplet Heterogeneous Integration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LLMulator: Generalizable Cost Modeling for Dataflow Accelerators with Input-Adaptive Control Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swift and Trustworthy Large-Scale GPU Simulation with Fine-Grained Error Modeling and Hierarchical Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OmniSim: Simulating Hardware with C Speed and RTL Accuracy for High-Level Synthesis Designs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7C: Reliability, Fault-tolerance",
+   "chairs": [
+    "Jungrae Kim {Jungrae Kim Dblpjexcaec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ρHammer: Reviving RowHammer Attacks on New Architectures via Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DRAM Fault Classification through Large-Scale Field Monitoring for Robust Memory RAS Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DiffTest-H: Toward Semantic-Aware Communication in Hardware-Accelerated Processor Verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SymbFuzz: Symbolic Execution Guided Hardware Fuzzing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding and Mitigating Covert Channel and Side Channel Vulnerabilities Introduced by RowHammer Defenses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7D: Graph processing and HPC",
+   "chairs": [
+    "Sang-Woo Jun {Sang-Woo Jun Dblpbcexhcab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TransFusion: End-to-End Transformer Acceleration via Graph Fusion and Pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "X-SET: An Efficient Graph Pattern Matching Accelerator With Order-Aware Parallel Intersection Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FALA: Locality-Aware PIM-Host Cooperation for Graph Processing with Fine-Grained Column Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking Tiling and Dataflow for SpMM Acceleration: A Graph Transformation Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Task Scheduling Data Locality with Low-latency, HW-accelerated Label Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Systems for AI (Data Representations)",
+   "chairs": [
+    "Pantea Zardoshti {Pantea Zardoshti Dblpbiexhecg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BitL: A Hybrid Bit-Serial and Parallel Deep Learning Accelerator for Critical Path Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MCBP: A Memory-Compute Efficient LLM Inference Accelerator Leveraging Bit-Slice-enabled Sparsity and Repetitiveness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: Systems for AI (Processor architecture)",
+   "chairs": [
+    "Gwangsun Kim {Gwangsun Kim Dblpibxbaagd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PolymorPIC: Embedding Polymorphic Processing-in-Cache in RISC-V based Processor for Full-stack Efficient AI Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MHE-TPE: Multi-Operand High-Radix Encoder for Mixed-Precision Fixed-Point Tensor Processing Engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SuperMesh: Energy-Efficient Collective Communications for Accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8C: Emerging Applications - 1",
+   "chairs": [
+    "Hyokeun Lee {Hyokeun Lee Dblpcfaxijjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SMX: Heterogeneous Architecture for Universal Sequence Alignment Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MINDFUL: Safe, Implantable, Large-Scale Brain-Computer Interfaces from a System-Level Design Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DS-TIDE: Harnessing Dynamical Systems for Efficient Time-Independent Differential Equation Solving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A: Security and Privacy - Cryptography, Speculation and Computational Storage",
+   "chairs": [
+    "Mingzhe Zhang {Mingzhe Zhang Dblpbbixfeibyf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HAWK: Fully Homomorphic Encryption Accelerator with Fixed-Word Key Decomposition Switching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ShadowBinding: Realizing Effective Microarchitectures for In-Core Secure Speculation Schemes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SmartPIR: A Private Information Retrieval System using Computational Storage Devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B: Memory",
+   "chairs": [
+    "Chang Hyun Park {Chang Hyun Park Dblpbfhxcibfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond Page Migration: Enhancing Tiered Memory Performance via Integrated Last-Level Cache Management and Page Migration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Walk: Architecting Learned Virtual Memory Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Re-architecting End-host Networking with CXL: Coherence, Memory, and Offloading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A. Delegato: Locality-Aware Atomic Memory Operations on Chiplets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9C: Emerging Applications - 2",
+   "chairs": [
+    "Mark Jeffrey {Mark Jeffrey Dblpcagxaeij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GCC: A 3DGS Inference Architecture with Gaussian-Wise and Cross-Stage Conditional Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RTGS: Real-Time 3D Gaussian Splatting SLAM via Multi-Level Redundancy Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REACT3D: Real-time Edge Accelerator for Incremental Training in 3D Gaussian Splatting based SLAM Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PointISA: ISA-Extensions for Efficient Point Cloud Analytics via Architecture and Algorithm Co-Design",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjfxfcgd": "95/5263",
+  "Dblpmxonurmutlu": "m/OnurMutlu",
+  "Dblpadxchic": "03/2782",
+  "Dblpdhxbaeeb": "37/10441",
+  "Dblpdhxbcde": "37/1234",
+  "Dblpbiexiceg": "184/8246",
+  "Dblpbixjed": "18/943",
+  "Dblpihxfhed": "87/5743",
+  "Dblpbjjxhbhb": "199/7171",
+  "Dblpbhhxhbif": "177/7185",
+  "Dblpbjhxbdfd": "197/1353",
+  "Dblpijxfedc": "89/5432",
+  "Dblpbcixgheb": "128/6741",
+  "Dblpbibxihhg": "181/8776",
+  "Dblphaxbhcgye": "70/1726-4",
+  "Dblpbiaxejhgyb": "180/4976-1",
+  "Dblpfaxhbjeyb": "50/7194-1",
+  "Dblpbgdxaacf": "163/0025",
+  "Dblpcecxjcdd": "242/9233",
+  "Dblpgcxhfhyb": "62/757-1",
+  "Dblpcdxdjed": "23/3943",
+  "Dblpbbixijgc": "118/8962",
+  "Dblpcgexjijj": "264/9899",
+  "Dblpdbxbbacj": "31/11029",
+  "Dblpbbixijge": "118/8964",
+  "Dblpbjdxhddc": "193/7332",
+  "Dblpcfaxiiib": "250/8881",
+  "Dblpehxegjd": "47/4693",
+  "Dblpchgxgfbb": "276/6511",
+  "Dblpbcdxcgecyb": "123/2642-1",
+  "Dblpcfxbajff": "25/10955",
+  "Dblpejxfbee": "49/5144",
+  "Dblpjexcaec": "94/2042",
+  "Dblpbcexhcab": "124/7201",
+  "Dblpbiexhecg": "184/7426",
+  "Dblpibxbaagd": "81/10063",
+  "Dblpcfaxijjc": "250/8992",
+  "Dblpbbixfeibyf": "118/5481-5",
+  "Dblpbfhxcibfyb": "157/2815-1",
+  "Dblpcagxaeij": "206/0489"
+ }
+}

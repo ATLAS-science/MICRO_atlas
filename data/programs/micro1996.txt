@@ -1,0 +1,47 @@
+# MICRO 1996
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.microarch.org/micro29/final2.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Featured speakers | 
+@keynote Overcoming Superscalar Limitations | Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+@keynote Migration of Functions to the Main CPU | Robert Montoye {Robert K. Montoye Dblpjbxfdfh}
+@session Session 1 | 
+A Persistent Rescheduled-page Cache for Low Overhead Object Code Compatibility in VLIW Architectures | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}; Sumedh W. Sathaye {Sumedh W. Sathaye Dblpidxeeed}; Sanjeev Banerjia {Sanjeev Banerjia Dblpcaxbehi}
+Integrating a Misprediction Recovery Cache (MRC) into a Superscalar Pipeline | James O. Bondi {James O. Bondi Dblpfbxcieh}; Ashwini K. Nanda {Ashwini K. Nanda Dblpeexfgjb}; Simonjit Dutta {Simonjit Dutta Dblpedxdigc}
+Trace Cache: A Low Latency Approach to High Bandwidth Instruction Fetching | Eric Rotenberg {Eric Rotenberg Dblpihxgadg}; Steve Bennett {Steve Bennett Dblpgaxgdhd}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Session 2 | 
+Accurate and Practical Profile-driven Compilation Using the Profile Buffer | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}; Kishore N. Menezes {Kishore N. Menezes Dblphexfibb}; Mary Ann Hirsch {Mary Ann Hirsch Dblpccxejij}
+Efficient Path Profiling | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Profile-driven Instruction Level Parallel Scheduling with Application to Super Blocks | Chandra Chekuri {Chandra Chekuri Dblpicxdcbc}; Richard Johnson {Richard Johnson Dblphaxcaae}; Rajeev Motwani {Rajeev Motwani Dblpmxrajeevmotwani}; B. Natarajan {B. Natarajan Dblpdhxdcc}; B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+@session Session 3 | 
+Speculative Hedge: Regulating Compile-time Speculation Against Profile Variations | Brian L. Deitrich {Brian L. Deitrich Dblpadxbchd}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Hot Cold Optimization of Large Windows/NT Applications | Robert S. Cohn {Robert S. Cohn Dblpcxrobertscohn}; P. Geoffrey Lowney {P. Geoffrey Lowney Dblpahxdabb}
+Java Bytecode to Native Code Translation: The Caffeine Prototype and Preliminary Results | Cheng-Hsueh A. Hsieh {Cheng-Hsueh A. Hsieh Dblpihxffid}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+@session Session 4 | 
+Analysis Techniques for Predicated Code | Richard Johnson {Richard Johnson Dblphaxcaae}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+Global Predicate Analysis and Its Application to Register Allocation | David M. Gillies {David M. Gillies Dblpffxbiae}; Roy Dz-Ching Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}; Richard Johnson {Richard Johnson Dblphaxcaae}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+Modulo Scheduling of Loops in Control-intensive Non-numeric Programs | Daniel M. Lavery {Daniel M. Lavery Dblphdxebga}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+@session Session 5 | 
+Assigning Confidence to Conditional Branch Predictions | Erik Jacobsen {Erik Jacobsen Dblpafxceac}; Eric Rotenberg {Eric Rotenberg Dblpihxgadg}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Compiler Synthesized Dynamic Branch Prediction | Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Balas K. Natarajan {Balas K. Natarajan Dblpnxbknatarajan}
+Wrong-path Instruction Prefetching | Jim Pierce {Jim Pierce Dblpffxgbhh}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+@session Session 6 | 
+Design Decisions Influencing the UltraSPARC's Instruction Fetch Architecture | Robert Yung {Robert Yung Dblpjhxhh}
+Increasing the Instruction Fetch Rate via Block-structured Instruction Set Architectures | Eric Hao {Eric Hao Dblpddxfaja}; Po-Yung Chang {Po-Yung Chang Dblpdfxbjgc}; Marius Evers {Marius Evers Dblpgexfgcf}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Instruction Fetch Mechanisms for VLIW Architectures with Compressed Encodings | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}; Sanjeev Banerjia {Sanjeev Banerjia Dblpcaxbehi}; Sergei Y. Larin {Sergei Y. Larin Dblpgcxfgid}; Kishore N. Menezes {Kishore N. Menezes Dblphexfibb}; Sumedh W. Sathaye {Sumedh W. Sathaye Dblpidxeeed}
+@session Session 7 | 
+Tango: A Hardware-Based Data Prefetching Technique for Superscalar Processors | Shlomit S. Pinter {Shlomit S. Pinter Dblppxshlomitspinter}; Adi Yoaz {Adi Yoaz Dblpigxghid}
+Exceeding the Dataflow Limit via Value Prediction | Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+The Performance Potential of Data Dependence Speculation & Collapsing | Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Session 8 | 
+Heuristics for Register-Constrained Software Pipelining | Josep Llosa {Josep Llosa Dblpjcxbgbb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+Software Pipelining Loops with Conditional Branches | Mark G. Stoodley {Mark G. Stoodley Dblpefxegci}; Corinna G. Lee {Corinna G. Lee Dblpbfxdec}
+Combining Loop Transformations Considering Caches and Scheduling | Michael E. Wolf {Michael E. Wolf Dblpacxbicb}; Dror E. Maydan {Dror E. Maydan Dblpbgxgech}; Ding-Kai Chen {Ding-Kai Chen Dblpihxeaig}
+@session Session 9 | 
+Instruction Scheduling and Executable Editing | Eric Schnarr {Eric Schnarr Dblpffxeiaj}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Instruction Scheduling for the HP PA-8000 | David A. Dunn {David A. Dunn Dblpdgxdghf}; Wei-Chung Hsu {Wei-Chung Hsu Dblpagxgdgi}
+Meld Scheduling: Relaxing Scheduling Constraints Across Region Boundaries | Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Vinod Kathail {Vinod Kathail Dblpdbxbjeh}; Brian L. Deitrich {Brian L. Deitrich Dblpadxbchd}
+@session Session 10 | 
+Custom-fit Processors: Letting Applications Define Architectures | Joseph A. Fisher {Joseph A. Fisher Dblpjcxbhba}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}; Giuseppe Desoli {Giuseppe Desoli Dblpdexgcjb}
+Optimization for a Superscalar Out-of-Order Machine | Anne M. Holler {Anne M. Holler Dblpfaxfacj}
+Optimization of Machine Descriptions for Efficient Use | John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}

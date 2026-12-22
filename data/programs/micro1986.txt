@@ -1,0 +1,23 @@
+# MICRO 1986
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The impact of VLSI on microprogramming | Nick Tredennick {Nick Tredennick Dblpeexgehg}
+Microcode development tools for a capability-based processor | John Rosenberg {John Rosenberg Dblpbhxdebb}; David Abramson {David Abramson Dblpajxgcad}
+MIDETT: Microprogrammed-system design technique and tools | Massimo Annunziata {Massimo Annunziata Dblpiaxhdge}; Lorenzo Lisca {Lorenzo Lisca Dblpjjxfdaa}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}
+A development environment for horizontal microcode programs | Alexander Aiken {Alexander Aiken Dblpaxaaiken}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+A microarchitecture description language for retargeting firmware tools | J. Fredrick Nixon {J. Fredrick Nixon Dblpbfbxagdd}; Stephen R. Schach {Stephen R. Schach Dblpsxstephenrschach}; Robert I. Winner {Robert I. Winner Dblpihxcej}
+An efficient retargetable microcode generator | M. Balakrishnan {M. Balakrishnan Dblpcexeich}; P. C. P. Bhatt {P. C. P. Bhatt Dblpdhxbfca}; B. B. Madan {B. B. Madan Dblpafxeaf}
+Algorithmic state machine implementation with hybrid microprocessing/microprogramming scheme | Yau-Hwang Kuo {Yau-Hwang Kuo Dblphaxejgj}; Ling-Yang Kung {Ling-Yang Kung Dblpcixehb}
+The implementation of Prolog via VAX 8600 microcode | Jeffrey D. Gee {Jeffrey D. Gee Dblpghxehhg}; Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Run-time generation of HPS microinstructions from a VAX instruction stream | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}; Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Michael Shebanow {Michael Shebanow Dblpaaxffgc}; Chein Chen {Chein Chen Dblpfixgace}
+Data flow graph partitioning to reduce communication cost | Cris Koutsougeras {Cris Koutsougeras Dblpbgxejgg}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+URPR - An extension of URCR for software pipelining | Bogong Su {Bogong Su Dblpgexdijh}; Shiyuan Ding {Shiyuan Ding Dblpdjxgiab}; Jinshi Xia {Jinshi Xia Dblpggxfhga}
+A case study in signal processing microprogramming using the URPR software pipelining technique | Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}; Bogong Su {Bogong Su Dblpgexdijh}; Michael R. Duda {Michael R. Duda Dblpfhxbccd}; Brian L. Plomondon {Brian L. Plomondon Dblpbfbxagih}
+The sociology of microprogramming | William J. Tracz {William J. Tracz Dblpcaxfdji}; Rich Belgard {Rich Belgard Dblpbbixibhc}
+A microcoded RISC | David K. DuBose {David K. DuBose Dblpbfbxahag}; Dimitris K. Fotakis {Dimitris K. Fotakis Dblpbdjxhiei}; Daniel Tabak {Daniel Tabak Dblpjexia}
+Design and realization of MLM: a multilingual machine | Felipe M. G. França {Felipe M. G. França Dblpfxfelipemaiagalvaofranca}; Nelson Q. Vasconcelos {Nelson Q. Vasconcelos Dblpbfbxagij}; Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}
+The microarchitecture of a capability-based computer | David Abramson {David Abramson Dblpajxgcad}; John Rosenberg {John Rosenberg Dblpbhxdebb}
+A dynamic very high-level debugger for low-level microprograms | Nancy J. Wahl {Nancy J. Wahl Dblpecxffg}; Stephen R. Schach {Stephen R. Schach Dblpsxstephenrschach}; Robert I. Winner {Robert I. Winner Dblpihxcej}
+BBMSS: A bit-splice based microprogram simulation system | Naixing Li {Naixing Li Dblpbfbxafhf}; Yi Tang {Yi Tang Dblpiixdhhf}; Shiyi Xu {Shiyi Xu Dblpeixbcdj}
+Formally based static analysis of microcode | J. M. Foster {J. M. Foster Dblpdbxfdcb}
+A microcode-based environment for noninvasive performance analysis | Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}

@@ -1,0 +1,51 @@
+# MICRO 2001
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# taken from the programme, or a correction: Fifty years of microarchitecture
+# taken from the programme, or a correction: Emerging applications for the connected home
+# programme: https://www.microarch.org/micro34/advance_program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 1 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote 50 Years of Microarchitecture | Harvey Cragon {Harvey G. Cragon Dblpiaxhabj}
+@keynote Emerging Applications for the Connected Home | Andrew Wolfe {Andrew Wolfe Dblpaexcef}
+@session Session 1: Novel Ideas | 
+Skipper: a microarchitecture for exploiting control-flow independence | Chen-Yong Cher {Chen-Yong Cher Dblpdixefab}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}
+Using variable-MHz microprocessors to efficiently handle uncertainty in real-time systems | Eric Rotenberg {Eric Rotenberg Dblpihxgadg}
+A design space evaluation of grid processor architectures | Ramadass Nagarajan {Ramadass Nagarajan Dblpdaxdabd}; Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}; Doug Burger {Doug Burger Dblpbxdougburger}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}
+Performance characterization of a hardware mechanism for dynamic optimization | Brian Fahs {Brian Fahs Dblpfgxbdjh}; Satarupa Bose {Satarupa Bose Dblpaixffid}; Matthew M. Crum {Matthew M. Crum Dblpbgxfjed}; Brian Slechta {Brian Slechta Dblpjjxdddj}; Francesco Spadini {Francesco Spadini Dblpbbxfdii}; Tony Tung {Tony Tung Dblpfexbajh}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Steven S. Lumetta {Steven Lumetta Dblplxstevenslumetta}
+@session Session 2: Memory Hierarchies | 
+A code decompression architecture for VLIW processors | Yuan Xie {Yuan Xie Dblpxxyuanxie}; Wayne H. Wolf {Wayne H. Wolf Dblpdhgxgfgg}; Haris Lekatsas {Haris Lekatsas Dblphfxfbih}
+Direct load: dependence-linked dataflow resolution of load address and cache coordinate | Byung-Kwon Chung {Byung-Kwon Chung Dblpadxgeij}; Jinsuo Zhang {Jinsuo Zhang Dblpbgxfeba}; Jih-Kwon Peir {Jih-Kwon Peir Dblpdgxegi}; Shih-Chang Lai {Shih-Chang Lai Dblpfhxdae}; Konrad Lai {Konrad Lai Dblplxkonradlai}
+Reducing set-associative cache energy via way-prediction and selective direct-mapping | Michael D. Powell {Michael D. Powell Dblpagxgbci}; Amit Agarwal {Amit Agarwal Dblpghxdeayb}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+@session Session 3: Energy Efficient Architectures | 
+Reducing power requirements of instruction scheduling through dynamic allocation of multiple datapath resources | Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Gurhan Kucuk {Gurhan Kucuk Dblpkxgurhankucuk}; Kanad Ghose {Kanad Ghose Dblpjdxegbg}
+Reducing power with dynamic critical path information | John S. Seng {John S. Seng Dblpghxfagd}; Eric Tune {Eric Tune Dblpicxdhgd}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Direct addressed caches for reduced power consumption | Emmett Witchel {Emmett Witchel Dblphgxgaic}; Samuel Larsen {Samuel Larsen Dblpaixegab}; C. Scott Ananian {C. Scott Ananian Dblpgcxdiaa}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
+Exploiting VLIW schedule slacks for dynamic and leakage energy reduction | Wei Zhang {Wei Zhang Dblpzxweizhangc}; Narayanan Vijaykrishnan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}; David Duarte {David Duarte Dblphgxbjej}; Yuh-Fang Tsai {Yuh-Fang Tsai Dblpbexgfej}
+@session Session 5: Modulo Scheduling | 
+Graph-partitioning based instruction scheduling for clustered processors | Alex Aletà {Alex Aletà Dblpffxcdif}; Josep M. Codina {Josep M. Codina Dblpdixcbie}; F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Modulo scheduling with integrated register spilling for clustered VLIW architectures | Javier Zalamea {Javier Zalamea Dblpdexbgfi}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+Modulo schedule buffers | Matthew C. Merten {Matthew C. Merten Dblpcexbjbi}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+@session Session 6: Compilation | 
+Efficient static single assignment form for predication | Artour Stoutchinin {Artour Stoutchinin Dblpsxastoutchinin}; François de Ferrière {François de Ferrière Dblphixeijd}
+The impact of if-conversion and branch prediction on program execution on the Intel Itanium processor | Youngsoo Choi {Youngsoo Choi Dblpjfxeffc}; Allan D. Knies {Allan D. Knies Dblpedxfbg}; Luke Gerke {Luke Gerke Dblphjxjhi}; Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}
+Mapping reference code to irregular DSPs within the retargetable, optimizing compiler COGEN(T) | Gary William Grewal {Gary William Grewal Dblpjgxfij}; Thomas Charles Wilson {Thomas Charles Wilson Dblphgxdhj}
+@session Session 7: Superscalar Architectures | 
+Select-free instruction scheduling logic | Mary D. Brown {Mary D. Brown Dblpdjxeec}; Jared Stark {Jared Stark Dblpaixbgbc}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Reducing the complexity of the register file in dynamic superscalar processors | Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}; David H. Albonesi {David H. Albonesi Dblpeexbgej}
+Dual use of superscalar datapath for transient-fault detection and recovery | Joydeep Ray {Joydeep Ray Dblpfcxegfi}; James C. Hoe {James C. Hoe Dblpddxdjga}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+A high-speed dynamic instruction scheduling scheme for superscalar processors | Masahiro Goshima {Masahiro Goshima Dblpbhxedie}; Kengo Nishino {Kengo Nishino Dblpjfxgjce}; Toshiaki Kitamura {Toshiaki Kitamura Dblpfexgbeh}; Yasuhiko Nakashima {Yasuhiko Nakashima Dblphaxbeec}; Shinji Tomita {Shinji Tomita Dblpiexgdha}; Shin-ichiro Mori {Shin-ichiro Mori Dblpfgxcjda}
+@session Session 8: Multimedia and Graphics | 
+Saving energy with architectural and frequency adaptations for multimedia applications | Christopher J. Hughes {Christopher J. Hughes Dblpedxdgga}; Jayanth Srinivasan {Jayanth Srinivasan Dblphexdddi}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+Enhancing loop buffering of media and telecommunications applications using low-overhead predication | John W. Sias {John W. Sias Dblpdfxchg}; Hillery C. Hunter {Hillery C. Hunter Dblpgjxfjgb}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Cool-cache for hot multimedia | Osman S. Unsal {Osman S. Unsal Dblphjxbiaj}; Raksit Ashok {Raksit Ashok Dblpbfxegih}; Israel Koren {Israel Koren Dblpcgxgiga}; C. Mani Krishna {C. Mani Krishna Dblpkxcmanikrishna}; Csaba Andras Moritz {Csaba Andras Moritz Dblpmxcsabaandrasmoritz}
+ZR: a 3D API transparent technology for chunk rendering | Emile Hsieh {Emile Hsieh Dblpcexhaaa}; Vladimir Pentkovski {Vladimir Pentkovski Dblpicxcgbe}; Thomas Piazza {Thomas Piazza Dblpefxbhde}
+@session Session 9: Multithreading and Value Prediction | 
+Speculative lock elision: enabling highly concurrent multithreaded execution | Ravi Rajwar {Ravi Rajwar Dblpjixgiba}; James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}
+Dynamic speculative precomputation | Jamison D. Collins {Jamison D. Collins Dblpicxehei}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}; Hong Wang {Hong Wang Dblpwxhongwangd}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Handling long-latency loads in a simultaneous multithreading processor | Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}; Jeffery A. Brown {Jeffery A. Brown Dblpbbxbdi}
+Correctly implementing value prediction in microprocessors that support multithreading or multiprocessing | Milo M. K. Martin {Milo M. K. Martin Dblpcbxdjai}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}; Harold W. Cain {Harold W. Cain Dblpaexbjcb}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+@session Tutorials | 
+@talk Architectural Exploration with Liberty (tutorial) | David August {David I. August Dblpbjxfacf}
+@talk Open Research Compiler (ORC) for the Itanium Processor Family (tutorial) | Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}; Sun Chan {Sun Chan Dblphjxdihc}; Chengyong Wu {Chengyong Wu Dblpehxdic}
+@talk SimpleScalar Version 4.0 Release (tutorial) | Todd Austin {Todd M. Austin Dblpaxtoddmaustin}; Doug Burger {Doug Burger Dblpbxdougburger}
+@talk Network Processing: Applications, Architectures and Examples (tutorial) | William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}; Gokhan Memik {Gokhan Memik Dblpbaxcdig}

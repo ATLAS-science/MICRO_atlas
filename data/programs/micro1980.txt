@@ -1,0 +1,25 @@
+# MICRO 1980
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+On fundamentals of computer-aided design of firmware | Igor Hansen {Igor Hansen Dblpdexeifc}; Jacek Leszczylowski {Jacek Leszczylowski Dblpajxjb}
+Heuristics for the global optimization of microprograms | Michael D. Poe {Michael D. Poe Dblphaxbchj}
+Algorithm implementation on specific microprogrammed structure | Danièle Dromard {Danièle Dromard Dblpcaxcejg}; François Dromard {François Dromard Dblpgbxedfj}
+Some studies on microprogram optimization | Pradip K. Srimani {Pradip K. Srimani Dblpsxpradipksrimani}; Bhabani P. Sinha {Bhabani P. Sinha Dblpjdxcacb}
+The derivation of microcode by symbolic execution | John Wade Ulrich {John Wade Ulrich Dblpghxgbgh}
+Formalization and automated synthesis of microprograms | Robert A. Mueller {Robert A. Mueller Dblpcgxdgda}
+The role of software tools in the development of the ECLIPSE® MV/8000 microcode | Neal R. Firth {Neal R. Firth Dblpbfbxbigc}
+An implementation of microdiagnostics on the ECLIPSE® MV/8000 | Paul Reilly {Paul Reilly Dblpfdxgbeh}; Elizabeth Shanahan {Elizabeth Shanahan Dblpbfbxdabc}; Steven Staudaher {Steven Staudaher Dblpbfbxdabi}
+2n-way jump microinstruction hardware and an effective instruction binding method | Joseph A. Fisher {Joseph A. Fisher Dblpjcxbhba}
+Performance evaluation and improvement of a dynamically microprogrammable computer with low-level parallelism | Shinji Tomita {Shinji Tomita Dblpiexgdha}; Kiyoshi Shibayama {Kiyoshi Shibayama Dblpjaxfjfc}; Toshiaki Kitamura {Toshiaki Kitamura Dblpfexgbeh}; Hiroshi Hagiwara {Hiroshi Hagiwara Dblpfgxdaja}
+The micro-architecture of the ECLIPSE® MV/8000: Conception and implementation | Jonathan S. Blau {Jonathan S. Blau Dblpbfbxcjcj}; Charles J. Holland {Charles J. Holland Dblphdxfghc}; David L. Keating {David L. Keating Dblpbfbxdafj}
+The ECLIPSE® MV/8000 Microsequencer | David I. Epstein {David I. Epstein Dblpbfbxcjdh}
+Design of a user-microprogrammable building block | Michael F. Kraley {Michael F. Kraley Dblpbfbxcjgh}; Randall Rettberg {Randall Rettberg Dblpcbxeaic}; Philip Herman {Philip Herman Dblpbfbxcjfa}; Robert D. Bressler {Robert D. Bressler Dblpcbxgedg}; Anthony Lake {Anthony Lake Dblpbfbxdacb}
+Compressing control ROM for VLSI microprogrammed microprocessors | Karl M. Guttag {Karl M. Guttag Dblpdgxdgfj}
+The economics of programmable system components | Harvey G. Cragon {Harvey G. Cragon Dblpiaxhabj}
+The big three - today's 16-bit microprocessor | R. K. Bell {R. K. Bell Dblpbfbxcjah}; Wayne D. Bell {Wayne D. Bell Dblpbfbxdaef}; Thayne C. Cooper {Thayne C. Cooper Dblpbfbxciie}; T. K. McFarland {T. K. McFarland Dblpbfbxdabe}
+A survey of high level microprogramming languages | Marleen Sint {Marleen Sint Dblpdixhhii}
+A data abstraction language based on microprogramming | Reino Kurki-Suonio {Reino Kurki-Suonio Dblpkxreinokurkisuonio}; Juha Heinänen {Juha Heinänen Dblpcdxcabc}
+Design of a microcode link editor | William James Meyers {William James Meyers Dblpcigxiidg}
+High level language programs run ten times faster in microstore | Henry G. Baker Jr. {Henry G. Baker Jr. Dblpbcxcfec}; Clinton Parker {Clinton Parker Dblpbfbxdaac}
+A meta-assembler for highly-parallel microprogrammable systems | Gilbert R. Berglass {Gilbert R. Berglass Dblpbfbxcjfd}
+IBM 4341 hardware/microcode trade-off decisions | James R. Kleinsteiber {James R. Kleinsteiber Dblpbfbxcjeg}

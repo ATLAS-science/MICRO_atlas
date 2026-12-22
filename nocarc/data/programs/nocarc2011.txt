@@ -1,0 +1,16 @@
+# NoCArc 2011 (4th NoCArc), held with MICRO 2011
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Maurizio Palesi {Maurizio Palesi Dblpefxbacf} [organizer]; Shashi Kumar {Shashi Kumar Dblpgixffbj} [organizer]
+@session Papers | 
+Floodgate: application-driven flow control in network-on-chip for many-core architectures | Yoshi Shih-Chieh Huang {Yoshi Shih-Chieh Huang Dblpahxidbd}; Huan-Yu Liu {Huan-Yu Liu Dblpcixhigi}; Yuan-Ying Chang {Yuan-Ying Chang Dblpgdxjdaa}; Chung-Ta King {Chung-Ta King Dblpkxchungtaking}; Shau-Yin Tseng {Shau-Yin Tseng Dblpcfxbhah}
+ROBUST: a new self-healing fault-tolerant NoC router | Jacques Henri Collet {Jacques Henri Collet Dblphdxfbad}; Ahmed Louri {Ahmed Louri Dblpbhxfich}; Vivek Tulsidas Bhat {Vivek Tulsidas Bhat Dblpbdixjdch}; Pavan Poluri {Pavan Poluri Dblpgfxicid}
+B2RAC: a physical express link addition methodology for network on chip | Jiajia Jiao {Jiajia Jiao Dblpfbxbbdab}; Yuzhuo Fu {Yuzhuo Fu Dblpfaxbehg}
+BOFAR: buffer occupancy factor based adaptive router for mesh NoCs | John Jose {John Jose Dblpbcdxhaec}; J. Shiva Shankar {J. Shiva Shankar Dblpaaxdhfb}; K. V. Mahathi {K. V. Mahathi Dblpbcdxhade}; Damarla Kranthi Kumar {Damarla Kranthi Kumar Dblpbdixjafj}; Madhu Mutyam {Madhu Mutyam Dblpmxmadhumutyam}
+Floorplanning-aware design space exploration for application-specific hierarchical networks on-chip | Debora Matos {Debora Matos Dblphaxfadd}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}; Vittorio Zaccaria {Vittorio Zaccaria Dblpicxfhie}; Cezar Reinbrecht {Cezar Reinbrecht Dblpiexbaed}; Altamiro Amadeu Susin {Altamiro Amadeu Susin Dblpaaxefcj}; Cristina Silvano {Cristina Silvano Dblpigxjad}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+Contrasting multi-synchronous MPSoC design styles for fine-grained clock domain partitioning: the full-HD video playback case study | Hervé Tatenguem {Hervé Tatenguem Dblpbbhxgjhd}; Daniele Ludovici {Daniele Ludovici Dblpdfxfjh}; Alessandro Strano {Alessandro Strano Dblpfbxhjdj}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}; Helmut Reinig {Helmut Reinig Dblpiaxddc}
+Selecting the optimal system: automated design of application-specific systems-on-chip | Oscar Almer {Oscar Almer Dblphjxjbed}; Miles Gould {Miles Gould Dblpcdxbajci}; Björn Franke {Björn Franke Dblpfgxedeb}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+Partitioning and mapping on NoC-Based MPSoC: an energy consumption saving approach | Eduardo Antunes {Eduardo Antunes Dblpbfxbbced}; Alexandra Aguiar {Alexandra Aguiar Dblpihxhiai}; Sergio Johann Filho {Sergio Johann Filho Dblpbcxjch}; Marcos Sartori {Marcos Sartori Dblpbfxbbcec}; Fabiano Hessel {Fabiano Hessel Dblpddxfgei}; César A. M. Marcon {César A. M. Marcon Dblpbdxgfba}
+Enhancing the security of time-division-multiplexing networks-on-chip through the use of multipath routing | Radu Andrei Stefan {Radu Andrei Stefan Dblpbedxjhcf}; Kees Goossens {Kees Goossens Dblpgxkeesgoossens}
+Dynamic clustering for distinct parallel programming models on NoC-based MPSoCs | Gustavo Girão {Gustavo Girão Dblpbdxdffe}; Thiago Santini {Thiago Santini Dblpbcjxhgha}; Flávio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}

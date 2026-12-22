@@ -1,0 +1,18 @@
+# NoCArc 2019 (12th NoCArc), held with MICRO 2019
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Kun-Chih Jimmy Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf} [organizer]; Sergi Abadal {Sergi Abadal Dblpcdxbaiab} [organizer]; Salvatore Monteleone {Salvatore Monteleone Dblpbbjxjffg} [organizer]
+@session Papers | 
+On-chip wireless interconnect paradigm | Baris Taskin {Baris Taskin Dblpjaxejaa}
+Compute cache for data parallel acceleration | Reetu Das {Reetu Das Dblpebxbcdb}
+Challenges and opportunities of wireless network-on-chip for manycore architectures | Antonio Franques {Antonio Franques Dblpbgdxgbai}
+Asymmetric routing in 3D NoC using interleaved edge routers | Rose George Kunthara {Rose George Kunthara Dblpceaxeich}; Rekha K. James {Rekha K. James Dblpegxbibj}; Simi Zerine Sleeba {Simi Zerine Sleeba Dblpbefxhfbj}; John Jose {John Jose Dblpbcdxhaec}
+Research problems and opportunities in NoC-based side channel attacks and defenses: lessons learned from cache-based side channels | Mengjia Yan {Mengjia Yan Dblpbdhxafja}
+A communication-centric approach for designing flexible DNN accelerators | Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+Your hardware is all wired up!: attacking network-on-chips via crosstalk channel | Ahmad Patooghy {Ahmad Patooghy Dblpcfxfcde}; Maral Filvan Torkaman {Maral Filvan Torkaman Dblpcfcxeidh}; Mehdi Elahi {Mehdi Elahi Dblpjexfhab}
+S4NOC: a minimalistic network-on-chip for real-time multicores | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}; Luca Pezzarossa {Luca Pezzarossa Dblpbiexfcei}; Jens Sparsø {Jens Sparsø Dblpecxcfia}
+Scalability analysis of optical Beneš networks based on thermally/electrically tuned Mach-Zehnder interferometers | Markos Kynigos {Markos Kynigos Dblpccdxjgfj}; Jose Antonio Pascual {Jose Antonio Pascual Dblphhxghgh}; Javier Navaridas {Javier Navaridas Dblpggxfgga}; Mikel Luján {Mikel Luján Dblpdcxdbac}; John Goodacre {John Goodacre Dblpbixehacyb}
+Dynamic and scalable runtime block-based multicast routing for networks on chips | Nidhi Anantharajaiah {Nidhi Anantharajaiah Dblpbhjxedeh}; Fabian Kempf {Fabian Kempf Dblpagxcfic}; Leonard Masing {Leonard Masing Dblpiexjjjb}; Fabian Marc Lesniak {Fabian Marc Lesniak Dblpbgjxcdjb}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+Virtual circuit switch based orderly delivery of packets in adaptive NoC routing | Tuhin Subhra Das {Tuhin Subhra Das Dblpbbgxegjj}; Prasun Ghosal {Prasun Ghosal Dblpiixfeae}; Navonil Chatterjee {Navonil Chatterjee Dblpbbgxeiej}
+Study on logic-based routing for 3D NOCs | Minghua Tang {Minghua Tang Dblpdfxbhcf}; Maurizio Palesi {Maurizio Palesi Dblpefxbacf}

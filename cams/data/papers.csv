@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,cams2023.txt
+1,2023,talk,Organizing committee,Yifan Sun (organizer); Trevor E. Carlson (organizer); Ying Li (organizer),Organizers,,cams2023.txt
+1,2023,session,Programme,,,,cams2023.txt
+1,2023,keynote,Putting Trust in Simulation-based Research,John Kim,Programme,,cams2023.txt
+1,2023,paper,ROIperf: A Framework to Rapidly Validate Workload Sampling Methodologies,Alen Sabu; Harish Patil; Wim Heirman; Trevor E. Carlson,Programme,,cams2023.txt
+1,2023,paper,A functional validation framework for the Unlimited Vector Extension,Ana Beatriz Fernandes; Nuno Neves; Luís Crespo; Pedro Tomás; Nuno Roma; Gabriel Falcao,Programme,,cams2023.txt
+1,2023,paper,Analyzing and Improving Hardware Modeling of Accel-Sim,Rodrigo Huerta; Mojtaba Abaie Shoushtary; Antonio González,Programme,,cams2023.txt
+1,2023,paper,Looking into the Black Box: Monitoring Computer Architecture Simulations in Real-Time with AkitaRTM,Ali Mosallaei; Katherine Isaacs; Yifan Sun,Programme,,cams2023.txt
+1,2023,paper,Revisiting Fairness and Throughput Metrics for Cache-Partitioning Policy Assessment: Insights and Recommendations,Carlos Bilbao; Juan Carlos Saez; Manuel Prieto-Matias,Programme,,cams2023.txt
+1,2023,paper,Accelerating Computer Architecture Simulation through Machine Learning,Wajid Ali; Ayaz Akram,Programme,,cams2023.txt
+1,2023,paper,TraceSim: a Lightweight Simulator for Large-Scale DNN Workloads on Multi-GPU Systems,Ying Li; Yuhui Bao; Pranav Vaid; Gongyu Wang; Adwait Jog; Darius Bunandar; Ajay Joshi; Yifan Sun,Programme,,cams2023.txt
+1,2023,panel,Panel discussion,Ajay Joshi (panelist); Nandita Vijaykumar (panelist); Kaustubh Shivdikar (panelist); Wenjie Xiong (panelist),Programme,,cams2023.txt
+1,2023,keynote,RISC-V GPU modeling and simulation,Hyesoon Kim,Programme,,cams2023.txt
+2,2024,session,Organizers,,,,cams2024.txt
+2,2024,talk,Organizing committee,Yifan Sun (organizer); Trevor E. Carlson (organizer); Sabila Al Jannat (organizer),Organizers,,cams2024.txt
+2,2024,session,Programme,,,,cams2024.txt
+2,2024,keynote,Reducing the GAP: Improving the Fidelity and Scalability of gem5's GPU Models,Matt Sinclair,Programme,,cams2024.txt
+2,2024,paper,Demystifying Platform Requirements for Diverse LLM Inference Use Cases,Abhimanyu Bambhaniya; Ritik Raj; Geonhwa Jeong; Souvik Kundu; Sudarshan Srinivasan; Midhilesh Elavazhagan; Madhu Kumar; Tushar Krishna,Programme,,cams2024.txt
+2,2024,paper,BottleneckAI: Harnessing Machine Learning and Knowledge Transfer for Detecting Architectural Bottlenecks,Jihyun Ryoo; Gulsum Gudukbay Akbulut; Huaipan Jiang; Xulong Tang; Suat Akbulut; Jack Sampson; Vijaykrishnan Narayanan; Mahmut Taylan Kandemir,Programme,,cams2024.txt
+2,2024,paper,How Accurate is Accurate Enough for Simulators? A Review of Simulation Validation,Shiyuan Li; Yifan Sun,Programme,,cams2024.txt
+2,2024,paper,Parallelizing a Modern GPU Simulator,Rodrigo Huerta; Antonio González,Programme,,cams2024.txt
+2,2024,talk,What's new in gem5 24.0,Jason Lowe-Power,Programme,,cams2024.txt
+2,2024,talk,Release of Sniper v8.1 and Guide on Common Simulation Practices,Alen Sabu; Trevor E. Carlson,Programme,,cams2024.txt
+2,2024,talk,User-Friendly Tools in Akita,Yifan Sun,Programme,,cams2024.txt
+2,2024,talk,SST 14.1 Highlights,Patrick Lavin,Programme,,cams2024.txt
+3,2025,session,Organizers,,,,cams2025.txt
+3,2025,talk,Organizing committee,Yifan Sun (organizer); Trevor E. Carlson (organizer); Enze Xu (organizer),Organizers,,cams2025.txt
+3,2025,session,Programme,,,,cams2025.txt
+3,2025,keynote,Accelerating Accelerator Research: The ONNXim and PyTorchSim Story,Gwangsun Kim,Programme,,cams2025.txt
+3,2025,paper,NetTLMSim: A Virtual Prototype Simulator for Large-Scale Accelerator Networks,Junsu Heo; Shinyoung Kim; Hyeseong Shin; Jaesuk Lee; Sungkyung Park; Chester Sungchung Park,Programme,,cams2025.txt
+3,2025,paper,A comprehensive analysis and modeling of spill operations in vector processing units,Hossein Mokhtarnia; Osman Unsal; Adrian Cristal Kestelman,Programme,,cams2025.txt
+3,2025,paper,gem5 Co-Pilot: AI Assistant Agent for Architectural Design Space Acceleration,Zuoming Fu; Alexander Manley; Mohammad Alian,Programme,,cams2025.txt
+3,2025,paper,DaisenBot: Human-AI Collaboration in GPU Performance Analysis with Multi-Modal AI Assistant,Enze Xu; Jeremy Coonley; Daoxuan Xu; Yifan Sun,Programme,,cams2025.txt
+3,2025,talk,"ML-accelerated microarchitecture simulation: Insights, Challenges, and Opportunities",Santosh Pandey,Programme,,cams2025.txt
+3,2025,keynote,Reflections on Building a High-Performance Microarchitectural Simulation Framework,Heiner Litz,Programme,,cams2025.txt
+3,2025,paper,An End-to-End Evaluation Framework for NoC IP: Performance Analysis to Verification Support,Chanwoo Song; Hyun-Gyu Kim,Programme,,cams2025.txt
+3,2025,paper,Latency-Aware QoS Optimization of XY-YX Routing in NoCs via Analytical Latency Estimation,Jongwon Oh; Seongmo An; Jinyoung Shin; Seung Eun Lee,Programme,,cams2025.txt
+3,2025,paper,Enabling Realistic Virtualized Cloud Workload Evaluation in RISC-V,Nikos Karystinos; George-Marios Fragkoulis; Dimitris Gizopoulos,Programme,,cams2025.txt
+3,2025,paper,Phalanx: A Processor Simulator Based on the Entity Component System Architecture,Toshiki Maekawa; Akihiko Odaki; Toru Koizumi; Tomoaki Tsumura; Ryota Shioya,Programme,,cams2025.txt
+3,2025,talk,Mess Simulator: New Capabilities in the Latest Release,Pouya Esmaili-Dokht; Ashkan Asgharzadeh; Petar Radojkovic; Eduard Ayguadé,Programme,,cams2025.txt
+3,2025,talk,Sniper 9.0 Faster Automated Sampling and Virtuoso Integration,Trevor E. Carlson,Programme,,cams2025.txt

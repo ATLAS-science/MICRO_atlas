@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Organizers,,,,dascmp2006.txt
+1,2006,talk,Organizing committee,Norman P. Jouppi (organizer); Rakesh Kumar (organizer); Dean M. Tullsen (organizer),Organizers,,dascmp2006.txt
+1,2006,session,Programme,,,,dascmp2006.txt
+1,2006,keynote,Opportunities and Challenges of the 1000-thread CMP,James Laudon,Programme,,dascmp2006.txt
+1,2006,paper,Providing Hardware Support for Software Controlled Multithreading,Aqeel Mahesri; Nicholas J. Wang; Sanjay J. Patel,Programme,,dascmp2006.txt
+1,2006,paper,CMP Cache Performance Projection: Accessibility vs. Capacity,Xudong Shi; Feiqi Su; Jih-Kwon Peir; Ye Xia; Zhen Yang,Programme,,dascmp2006.txt
+1,2006,paper,From Chaos to QoS: Case Studies in CMP Resource Management,Hari Kannan; Fei Guo; Li Zhao; Ramesh Illikkal; Ravi R. Iyer; Donald Newell; Yan Solihin; Christos Kozyrakis,Programme,,dascmp2006.txt
+1,2006,paper,"Improving Fairness, Throughput and Energy-Efficiency on a Chip Multiprocessor through DVFS",Masaaki Kondo; Hiroshi Sasaki; Hiroshi Nakamura,Programme,,dascmp2006.txt
+1,2006,paper,Starvation-Free Commit Arbitration Policies for Transactional Memory Systems,M. M. Waliullah; Per Stenström,Programme,,dascmp2006.txt
+1,2006,paper,A hardware/software framework for supporting Transactional Memory in a MPSoC environment,Cesare Ferri; Tali Moreshet; R. Iris Bahar; Luca Benini; Maurice Herlihy,Programme,,dascmp2006.txt
+1,2006,paper,Function Level Parallelism Driven by Data Dependencies,Sean Rul; Hans Vandierendonck; Koen De Bosschere,Programme,,dascmp2006.txt
+1,2006,panel,Top CMP Research Problems: An Industrial Perspective,Konrad Lai (panelist); David Christie (panelist); Pradip Bose (panelist); James Laudon (panelist); Norman P. Jouppi (panelist),Programme,,dascmp2006.txt

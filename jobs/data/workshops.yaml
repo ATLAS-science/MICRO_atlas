@@ -1,0 +1,18 @@
+# All JOBS workshops. host = the bigger conference it was held together with: micro = MICRO (IEEE/ACM International Symposium on Microarchitecture).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2020, dates: "October 18, 2020", place: "online (Athens, Greece)", web: "https://jobs.eecs.umich.edu/", program: "jobs2020.txt", checked: true, host: micro}   # 1st JOBS
+- {n: 2, year: 2022, dates: "October 1, 2022", place: "Chicago, IL, USA", web: "https://sites.google.com/cornell.edu/jobs-micro-2022", program: "jobs2022.txt", checked: true, host: micro}   # 2nd JOBS
+- {n: 3, year: 2024, dates: "November 2, 2024", place: "Austin, TX, USA", web: "https://sites.google.com/cornell.edu/jobs-workshop-2024/home", program: "jobs2024.txt", checked: true, host: micro}   # 3rd JOBS
+- {n: 4, year: 2026, dates: "November 1, 2026", place: "Athens, Greece", web: "https://www.comparchsa.org/jobs-workshop.github.io/", program: "jobs2026.txt", checked: true, host: micro}   # 4th JOBS

@@ -1,0 +1,12 @@
+# WAR 2006 (2nd WAR), held with MICRO 2006
+# source: http://www.microarch.org/micro39/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Oguz Ergin {Oguz Ergin Dblpeixdij} [organizer]; Osman S. Unsal {Osman S. Unsal Dblphjxbiaj} [organizer]
+@session Programme | 
+Non-Uniform Fault Tolerance | Jonathan Chang {Jonathan Chang Dblpfixeehfyc}; George A. Reis {George A. Reis Dblpgjxecbe}; Neil Vachharajani {Neil Vachharajani Dblpeaxbbjh}; Ram Rangan {Ram Rangan Dblpghxdje}; David I. August {David I. August Dblpbjxfacf}
+Configurable Transient Fault Detection via Dynamic Binary Translation | George A. Reis {George A. Reis Dblpgjxecbe}; Jonathan Chang {Jonathan Chang Dblpfixeehfyc}; David I. August {David I. August Dblpbjxfacf}; Robert Cohn {Robert Cohn Dblpcxrobertscohn}; Shubhendu S. Mukherjee {Shubhendu S. Mukherjee Dblpgfxbaej}
+Exploiting Eager Register Release in a Redundantly Multi-Threaded Processor | Niti Madan {Niti Madan Dblpbhxfhcj}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}
+Locality-Based Information Redundancy for Processor Reliability | Martin Dimitrov {Martin Dimitrov Dblpahxdfej}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+Online Timing Analysis for Wearout Detection | Jason A. Blome {Jason A. Blome Dblpgjxceaf}; Shuguang Feng {Shuguang Feng Dblpcbxcghd}; Shantanu Gupta {Shantanu Gupta Dblpjhxbife}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Quantifying the Impact of Process Variability on Microprocessor Behavior | Bogdan F. Romanescu {Bogdan F. Romanescu Dblpjfxbijg}; Sule Ozev {Sule Ozev Dblpafxif}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}

@@ -1,0 +1,26 @@
+# One row per programme item of ZKArch. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Organizing committee	Alhad Daftardar [organizer]#273/2382;Jianqiao Mo [organizer]#260/4034;Brandon Reagen [organizer]#135/8203;Siddharth Garg [organizer]#94/3807	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	session	Programme		https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Accelerating Verifiable Computing Revolution	Radi Cojbasic#	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	LegoZK: a Dynamically Reconfigurable Accelerator for Zero Knowledge Proofs	Lutan Zhao#238/2108	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Accelerating Zero-Knowledge Proofs with Multi-GPU Systems	Zhuoran Ji#230/8033	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic	Naifeng Zhang#261/3572	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Accelerating the Sumcheck Protocol in Hardware	Shanie Winitz#	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Accelerating HyperPlonk for Zero-Knowledge Proofs	Alhad Daftardar#273/2382	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	AcclMT: A Highly Resource-Efficient and Flexible Poseidon Hash-Based Merkle Tree Architecture	Changxu Liu#377/5072	https://wp.nyu.edu/baahl/zkarch-2025/
+2025	talk	Lessons from Building the World's First Verifiable Processing Unit (VPU)	Michael Gao#148/5956	https://wp.nyu.edu/baahl/zkarch-2025/
+2026	session	Organizers		https://baahl-nyu.github.io/zkarch2026
+2026	talk	Organizing committee	Alhad Daftardar [organizer]#273/2382;Jianqiao Mo [organizer]#260/4034;Brendan Sweezy [organizer]#;Brandon Reagen [organizer]#135/8203	https://baahl-nyu.github.io/zkarch2026
+2026	session	Programme		https://baahl-nyu.github.io/zkarch2026
+2026	talk	ZKProphet: Understanding Performance of Zero-Knowledge Proofs on GPUs	Tarunesh Verma#290/8602	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Accelerating Zero-Knowledge Proofs with Unified Architectures	Cheng Wang#54/2062-0013	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Scalable NTT and MSM Acceleration for Zero-Knowledge Proofs	Lan Yang#	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware	Naifeng Zhang#261/3572	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs	Sunchae Kim#439/4842	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Locus: A Framework for Exploring and Optimizing Point Addition Hardware for Zero-Knowledge Proofs	Alhad Daftardar#273/2382	https://baahl-nyu.github.io/zkarch2026
+2026	talk	The State of ZKP Security Tools and Verification Efforts	Stefanos Chaliasos#248/8003	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Accelerating ZKP Provers from Algorithm to Hardware Stack	Bowen Duan#	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Accelerating Plonkish Witness Generation on GPUs	Yueteng Yu#360/4625	https://baahl-nyu.github.io/zkarch2026
+2026	talk	Accelerating Folding-Based ZKPs for Low-Memory Proving	Brendan Sweezy#	https://baahl-nyu.github.io/zkarch2026

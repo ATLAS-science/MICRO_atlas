@@ -1,0 +1,3 @@
+# One row per edition of EmergingBench. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2022	1	micro	October 2, 2022	Chicago, IL, USA	https://adacenter.org/micro-workshop-2022/

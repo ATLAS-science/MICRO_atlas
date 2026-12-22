@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,roboarch2023.txt
+1,2023,talk,Organizing committee,Sabrina M. Neuman (organizer); Brian Plancher (organizer); Radhika Ghosal (organizer); Vijay Janapa Reddi (organizer),Organizers,,roboarch2023.txt
+1,2023,session,Programme,,,,roboarch2023.txt
+1,2023,invited,Invited talk,Vivienne Sze,Programme,,roboarch2023.txt
+1,2023,invited,Invited talk,Phillip B. Gibbons,Programme,,roboarch2023.txt
+1,2023,invited,Invited talk,Yuhao Zhu,Programme,,roboarch2023.txt
+1,2023,talk,Senior Student Showcase: Talks from Rising Stars in Robotics+Architecture,Deval Shah; Mohammad Bakhshalipour; Bradley Denby; Dima Nikiforov,Programme,,roboarch2023.txt
+2,2024,session,Organizers,,,,roboarch2024.txt
+2,2024,talk,Organizing committee,Sabrina M. Neuman (organizer); Brian Plancher (organizer); Radhika Ghosal (organizer); Abin Binoy George (organizer); Vijay Janapa Reddi (organizer),Organizers,,roboarch2024.txt
+2,2024,session,Programme,,,,roboarch2024.txt
+2,2024,invited,Efficient Mapping via Algorithm-Hardware Co-Design,Vivienne Sze,Programme,,roboarch2024.txt
+2,2024,invited,In-Sensor AI Computing for Efficient Real-Time Machine Perception,Xuan Zhang,Programme,,roboarch2024.txt
+2,2024,invited,Using Causal Information to Enable More Efficient Robot Operation,R. Iris Bahar,Programme,,roboarch2024.txt
+2,2024,talk,Intelligence in Robotic Computing: Domain-Specific System Design for Resilient and Efficient Autonomous Machines,Zishen Wan,Programme,,roboarch2024.txt
+2,2024,talk,Algorithm-Hardware Co-Design of SLAM with SuperNoVA,Seah Kim,Programme,,roboarch2024.txt
+2,2024,poster,Co-Design of Mechanical & Computer Hardware for Robots,Abin Binoy George; Sabrina M. Neuman,Programme,,roboarch2024.txt
+2,2024,poster,Approximate Vector Operation Accelerator for Vision-Language Models,Raehyeong Kim; Jongwon Oh; Jinyeol Kim; Seung Eun Lee,Programme,,roboarch2024.txt
+2,2024,poster,The Case for Insect-Scale RoboArch,Derin Ozturk; Nick Cebry; Christopher Batten,Programme,,roboarch2024.txt
+2,2024,poster,Towards Future-Proof Accelerators for Learning-Based Model Predictive Control,Justin Ting,Programme,,roboarch2024.txt
+2,2024,poster,An Efficient Computing Approach for Integrated Task and Motion Planning in Cooperative Embodied AI Systems,Zishen Wan; Yuhang Du; Mohamed Ibrahim; Yang Zhao; Tushar Krishna; Arijit Raychowdhury,Programme,,roboarch2024.txt
+2,2024,poster,Accelerating Rigid Body Dynamics through Variable Fixed-Precision with Provable Error-Bounds,Alp Eren Yilmaz; Lillian Pentecost; Thomas Bourgeat; Brian Plancher; Sabrina M. Neuman,Programme,,roboarch2024.txt
+2,2024,invited,The Vulnerability-Adaptive Protection Paradigm Toward Reliable Autonomous Machines,Yuhao Zhu,Programme,,roboarch2024.txt

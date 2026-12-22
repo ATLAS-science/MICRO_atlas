@@ -1,0 +1,4 @@
+# One row per edition of RoboARCH. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2023	2	micro	October 28, 2023	Toronto, ON, Canada	https://sites.google.com/bu.edu/roboarch2023
+2	2024	3	micro	November 3, 2024	Austin, TX, USA	https://sites.google.com/bu.edu/roboarch2024

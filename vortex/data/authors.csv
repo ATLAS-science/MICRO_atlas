@@ -1,0 +1,43 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:blaise-tine-dblpcahxfdhd,Blaise Tine,,0,0,0,1,0,4,0,2024,2026,2024 2026,8,0,high,one spelling of the name
+name:hyesoon-kim-dblpihxfhed,Hyesoon Kim,,0,0,0,1,0,4,0,2024,2026,2024 2026,2,1,high,one spelling of the name
+name:shinnung-jeong-dblpcfjxdhdc,Shinnung Jeong,,0,0,0,1,0,2,0,2026,2026,2026,2,1,high,one spelling of the name
+name:alexis-maras-dblpdidxhhai,Alexis Maras,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:chengxuan-wang-dblpbfcxggbj,Chengxuan Wang,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:chulhyung-park-dblpeehxdajj,Chulhyung Park,,0,0,0,1,0,0,0,2026,2026,2026,2,1,high,one spelling of the name
+name:giorgos-triantafyllou,Giorgos Triantafyllou,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:konstantinos-iliakis-dblpccixdich,Konstantinos Iliakis,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:nikhil-rout-dblpecexaaih,Nikhil Rout,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:panagiotis-eleftherios-eleftherakis-dblpdidxdjjc,Panagiotis-Eleftherios Eleftherakis,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:sotirios-xydis-dblpbjxbdch,Sotirios Xydis,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:yanggon-kim,Yanggon Kim,,0,0,0,1,0,0,0,2026,2026,2026,8,0,high,one spelling of the name
+name:jeffrey-young-dblpbjixiggb,Jeffrey Young,,0,0,0,0,0,2,0,2024,2026,2024 2026,0,-1,medium,"speaker or session chair only, known by name"
+name:adrian-evans-dblpbfxeibh,Adrian Evans,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:anastasios-papadopoulos-dblpgexjigg,Anastasios Papadopoulos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:andreas-chrysafopoulos,Andreas Chrysafopoulos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:chihyo-ahn-dblpdicxdfff,Chihyo Ahn,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:cesar-fuguet-dblpbicxdjie,César Fuguet,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:davy-million-dblpdhixadhg,Davy Million,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-rufart-dblpeeaxjbij,Eric Rufart,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:frederic-petrot-dblpebxbaah,Frédéric Pétrot,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:guillermo-vidal,Guillermo Vidal,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jaewon-lee-dblpebxcdha,Jaewon Lee,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:jannis-wolf-dblpdgaxgdch,Jannis Wolf,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jonathan-balkind-dblpbfhxcibc,Jonathan Balkind,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:josue-pedrajas,Josue Pedrajas,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:leonidas-kosmidis-dblpbbixaibi,Leonidas Kosmidis,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:liam-cooper-dblpcgfxbgcc,Liam Cooper,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:marc-sole-i-bonet,Marc Solé i Bonet,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:martin-schulz-dblpahxgffj,Martin Schulz,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:martin-troiber-dblpebexdhhf,Martin Troiber,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:masaaki-kondo-dblphfxgghe,Masaaki Kondo,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:matina-maria-trompouki-dblpbhjxdaij,Matina Maria Trompouki,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:matt-sinclair-dblpcehxhbaf,Matt Sinclair,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:nikolaos-bellas-dblpabxfidd,Nikolaos Bellas,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:pau-adell-raventos,Pau Adell Raventos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:pau-lopez-castillon-dblpdjgxfhdd,Pau Lopez Castillon,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:seonjin-na-dblpcjaxjddh,Seonjin Na,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:shivaram-venkataraman-dblpgfxifgj,Shivaram Venkataraman,,0,0,0,0,0,1,0,2024,2024,2024,0,-1,medium,"speaker or session chair only, known by name"
+name:xavier-carrichio-hernandez,Xavier Carrichio Hernández,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:yuan-he,Yuan He,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:yusuke-kuragaki,Yusuke Kuragaki,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

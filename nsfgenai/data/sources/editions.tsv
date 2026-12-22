@@ -1,0 +1,3 @@
+# One row per edition of NSF GenAI-HW. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2024	1	micro	November 2, 2024	Austin, TX, USA	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Programme,,,,emergingbench2022.txt
+1,2022,talk,"ML Metrics: The Past, Present, and Future of Benchmarking ML Systems, Datasets, and Use Cases",Vijay Janapa Reddi,Programme,,emergingbench2022.txt
+1,2022,talk,Genomics Bench: A benchmark suite of modern genomics workloads,Reetuparna Das,Programme,,emergingbench2022.txt
+1,2022,talk,DeepRecSys: A System for Optimizing End-To-End At-scale Neural Recommendation Inference,Udit Gupta,Programme,,emergingbench2022.txt
+1,2022,talk,VIP-Bench: A Benchmark Suite for Evaluating Privacy-Enhanced Computation Frameworks,Todd Austin,Programme,,emergingbench2022.txt
+1,2022,talk,"Datacenter Applications: Past, Present, Future",Baris Kasikci,Programme,,emergingbench2022.txt
+1,2022,talk,DyGraph: A Dynamic Graph Generator and Benchmark Suite,Andrew McCrabb,Programme,,emergingbench2022.txt
+1,2022,talk,Benchmarking HPC systems for Mixed-Analytic Workloads,Antonino Tumeo,Programme,,emergingbench2022.txt
+1,2022,panel,Benchmarks Panel,Sharad Malik (moderator); Todd Austin (panelist); Reetuparna Das (panelist); Udit Gupta (panelist); Baris Kasikci (panelist); Andrew McCrabb (panelist); Antonino Tumeo (panelist); Vijay Janapa Reddi (panelist),Programme,,emergingbench2022.txt

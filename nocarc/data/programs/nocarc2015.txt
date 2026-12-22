@@ -1,0 +1,14 @@
+# NoCArc 2015 (8th NoCArc), held with MICRO 2015
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff} [organizer]; Riccardo Locatelli {Riccardo Locatelli Dblpbfxgacc} [organizer]
+@session Papers | 
+Rethinking Memory System Design (along with Interconnects) | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+System-Level Analysis of Network Interfaces for Hierarchical MPSoCs | Johannes Ax {Johannes Ax Dblpbbgxbaid}; Gregor Sievers {Gregor Sievers Dblpjcxidia}; Martin Flasskamp {Martin Flasskamp Dblpbffxhejf}; Wayne Kelly {Wayne Kelly Dblpdixbhbb}; Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}; Mario Porrmann {Mario Porrmann Dblpdhxeggd}
+A Low-Latency and High-Throughput Multiple-Level Arbitration Scheme Supporting Quality-of-Service in Optical On-chip Network | Jie Jian {Jie Jian Dblpgixchhh}; Mingche Lai {Mingche Lai Dblpbhfxafdi}; Liquan Xiao {Liquan Xiao Dblpbgxbeec}
+Design of TSV-Sharing Topologies for Cost-Effective 3D Networks-on-Chip | Poona Bahrebar {Poona Bahrebar Dblpbixjcfj}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
+NoCVision: A Network-on-Chip Dynamic Visualization Solution | Vaibhav Gogte {Vaibhav Gogte Dblpbhfxafej}; Doowon Lee {Doowon Lee Dblpbexhbji}; Ritesh Parikh {Ritesh Parikh Dblpagxhgij}; Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+Task mapping and communication routing model for minimizing power consumption in multi-cores | Sergiu Carpov {Sergiu Carpov Dblpfhxihce}
+Automated Power and Latency Management in Heterogeneous 3D NoCs | Awet Yemane Weldezion {Awet Yemane Weldezion Dblpddxhjdj}; Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Methodology to verify, debug and evaluate performances of NoC based interconnects | Patrick Oury {Patrick Oury Dblpbhfxafea}; Nick Heaton {Nick Heaton Dblpbfixfiag}; Stewart Penman {Stewart Penman Dblpbhfxafeb}

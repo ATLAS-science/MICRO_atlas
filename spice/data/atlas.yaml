@@ -1,0 +1,23 @@
+# Settings of the SPICE atlas. It has no repository of its own: it lives in the folder spice/ of the MICRO atlas,
+# and its page is docs/spice/ (build: ATLAS_SUB=spice).
+id: spice
+short: "SPICE"
+name: "Workshop on Sparsity, the Key Ingredient from HPC to Efficient LLMs"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/spice/
+intro: >-
+  Every circle is a person who took part in SPICE, the Workshop on Sparsity, the Key Ingredient from HPC to Efficient LLMs:
+  a workshop on sparse data: tables where most numbers are zero, so that a clever machine can skip them.
+  It meets with MICRO.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://spice.cs.umd.edu/2025/index.html, https://spice.cs.umd.edu/index.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,44 @@
+# One row per programme item of CWIDCA (CWWMCA). Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://sites.google.com/colorado.edu/cwidca2022/home
+2022	talk	Organizing committee	Valentina Salapura [organizer]#05/3478;Alan Bivens [organizer]#41/916;Hyeran Jeon [organizer]#56/9122;Tamara Silbergleit Lehman [organizer]#191/7792;Hoda Naghibijouybari [organizer]#157/6395;Elaheh Sadredini [organizer]#180/7917	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	session	Programme		https://sites.google.com/colorado.edu/cwidca2022/home
+2022	keynote	Parallel Paths to Inclusion	Kelly A. Shaw#84/4440	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	talk	Group mentoring session	Reetuparna Das#41/1231;Amir Yazdanbakhsh#44/8745;Mahesh Madhav#352/3918;Elba Garza#165/2492	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	talk	Was I hired because I was a minority? Does that really happen?	Alan Bivens#41/916	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Toward Rethinking Management Techniques in Emerging Memory Systems	Maryam Babaie#62/11054	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Gearbox: A Case for Supporting Accumulation Dispatching and Hybrid Partitioning in PIM-based Accelerators	Marzieh Lenjani#145/5396	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	LILLIPUT: A Lightweight Low-Latency Lookup-Table Decoder for Near-term Quantum Error Correction	Poulami Das#236/5061	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Prefetch-Based Cache Side Channel Attacks	Yanan Guo#120/5486-2	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	A Reinforcement-Learning-Based Framework for Robust Quantum Circuit Design	Narges Alavisamani#332/1225	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Improving the Fidelity of Quantum Annealers by Injecting Controlled Perturbations	Ramin Ayanzadeh#07/9667	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Optimizing a Superscalar Core for Driving ML Accelerators	Jennifer Zhou#288/7145	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Designing Equitable Data Center Scheduling Systems	Sahana Rangarajan#	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Designing Cloud Applications for Rural Communities	Zefeng Wang#75/10828	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	An ASIC implementation of an open-source AES engine	Phaedra Curlin#	https://sites.google.com/colorado.edu/cwidca2022/home
+2022	poster	Betty: Enabling Large-Scale GNN Training with Batch-Level Graph Partitioning	Shuangyan Yang#276/1037	https://sites.google.com/colorado.edu/cwidca2022/home
+2023	session	Organizers		https://sites.google.com/colorado.edu/cwidca2023/home
+2023	talk	Organizing committee	Valentina Salapura [organizer]#05/3478;Alan Bivens [organizer]#41/916;Hyeran Jeon [organizer]#56/9122;Tamara Silbergleit Lehman [organizer]#191/7792;Elaheh Sadredini [organizer]#180/7917	https://sites.google.com/colorado.edu/cwidca2023/home
+2023	session	Programme		https://sites.google.com/colorado.edu/cwidca2023/home
+2023	keynote	Keynote	Daniel A. Jiménez#96/2151	https://sites.google.com/colorado.edu/cwidca2023/home
+2023	talk	Seminar	Nandita Vijaykumar#163/0027	https://sites.google.com/colorado.edu/cwidca2023/home
+2023	talk	Special session	Alan Bivens#41/916	https://sites.google.com/colorado.edu/cwidca2023/home
+2023	talk	Special presentation	Valentina Salapura#05/3478	https://sites.google.com/colorado.edu/cwidca2023/home
+2024	session	Organizers		https://www.colorado.edu/conference/cwwmca/
+2024	talk	Organizing committee	Tamara Silbergleit Lehman [organizer]#191/7792	https://www.colorado.edu/conference/cwwmca/
+2024	session	Programme		https://www.colorado.edu/conference/cwwmca/
+2024	keynote	Keynote	Diana Marculescu#59/2715	https://www.colorado.edu/conference/cwwmca/
+2024	talk	Special session	Alan Bivens#41/916	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Studying Demographic Bias in Web Scheduling Systems	Sara Mahdizadeh-Shahri#216/7097;Akshitha Sriraman#178/3217	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Accelerating Iterative Sparse Tensor Computations	Courtney Golden#332/2263;Joel S. Emer#73/2231;Daniel Sanchez#67/2030-3	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Designing Cloud Servers for Lower Carbon	Jaylen Wang#354/7895;Daniel S. Berger#142/2630;Fiodar Kazhamiaka#181/8317;Celine Irvene#211/9574;Chaojie Zhang#166/7381-1;Esha Choukse#184/8246;Kali Frost#354/7892;Rodrigo Fonseca#f/RFonseca;Brijesh Warrier#298/8582;Chetan Bansal#47/9801;Jonathan Stern#07/9304;Ricardo Bianchini#85/2722;Akshitha Sriraman#178/3217	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures	Sahar Ghoflsaz Ghinani#398/4373;Jingyao Zhang#81/4634-2;Elaheh Sadredini#180/7917	https://www.colorado.edu/conference/cwwmca/
+2024	poster	ITHICA: Intra-Thread Instruction Checking Approach for Detection of Silent Data Corruptions	Ioanna Vavelidou#305/7684;Subho Banerjee#;Eric Xue Liu#;Mike Fuller#301/9546;Subhasish Mitra#30/4561;Caroline Trippel#162/9999	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Synthesis of Axiomatic Models for Coherence Protocol	Yao Hsiao#283/7701;Nikos Nikoleris#12/10332;Artem Khyzha#123/9997;Caroline Trippel#162/9999	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Promatch: Extending the Reach of Real-Time Quantum Error Correction with Adaptive Predecoding	Narges Alavisamani#332/1225;Suhas Vittal#225/5849;Ramin Ayanzadeh#07/9667;Poulami Das#236/5061;Moinuddin K. Qureshi#60/6934	https://www.colorado.edu/conference/cwwmca/
+2024	poster	NSHEDB: Noise-Sensitive Homomorphic Encrypted Database Query Engine	Boram Jung#431/0616;Yuliang Li#52/4954-1;Hung-Wei Tseng#76/1857-1	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Exploiting Sparsity to Build An Accelerator for Automata Processing	Xingran Du#425/4794;Joel S. Emer#73/2231;Daniel Sanchez#67/2030-3	https://www.colorado.edu/conference/cwwmca/
+2024	poster	MC3: Memory Contention based Covert Channel Communication on Shared DRAM System-on-Chips	Ismet Dagli#309/4289;James Crea#373/9540;Mehmet E. Belviranli#98/9423	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Specializing the Storage System for Genomics and Metagenomics	Nika Mansouri-Ghiasi#205/1623;Onur Mutlu#m/OnurMutlu	https://www.colorado.edu/conference/cwwmca/
+2024	poster	A Case for RFM-Aware Memory Scheduling and Memory Mapping	Caroline Huang#354/8868;Anish Saxena#268/5054;Hritvik Taneja#348/0504;Moinuddin K. Qureshi#60/6934	https://www.colorado.edu/conference/cwwmca/
+2024	poster	Beehive: A Flexible Network Stack for Direct-Attached Accelerators	Katie Lim#217/0666;Matthew Giordano#342/8046;Theano Stavrinos#194/0912;Irene Zhang#68/1122;Jacob Nelson#35/9256-1;Baris Kasikci#31/11029;Thomas E. Anderson#a/ThomasEAnderson	https://www.colorado.edu/conference/cwwmca/

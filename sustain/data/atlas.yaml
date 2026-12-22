@@ -1,0 +1,23 @@
+# Settings of the Sustainable Architecture atlas. It has no repository of its own: it lives in the folder sustain/ of the MICRO atlas,
+# and its page is docs/sustain/ (build: ATLAS_SUB=sustain).
+id: sustain
+short: "Sustainable Architecture"
+name: "Workshop on Sustainable Computing Architecture"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/sustain/
+intro: >-
+  Every circle is a person who took part in Sustainable Architecture, the Workshop on Sustainable Computing Architecture:
+  a workshop on computers that harm nature less: with less energy, less waste and a longer life.
+  It met with MICRO 2026.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sustain-microarch.github.io/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

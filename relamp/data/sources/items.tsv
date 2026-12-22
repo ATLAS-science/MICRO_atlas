@@ -1,0 +1,11 @@
+# One row per programme item of ReLAMP. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	Organizing committee	Freddy Gabbay [organizer]#50/4924	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	session	Programme		https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	keynote	Data-Centric Multi-Acceleration for Gen-AI Inference	Mohammad Alian#181/8776	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	Dynamic Multi-Precision Representation for Bandwidth-Efficient KV-Cache	Maayan Ella#393/2781	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	Blazingly Fast LLM Serving	Baris Kasikci#31/11029	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	A Generic Framework for High Robustness and High Accuracy Mixed Precision AI Training	Yann Delorme#133/8136	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	From KV Caches to Tensor Cores: Practical Unstructured Sparsity for LLM Inference	Ramyad Hadidi#199/7171	https://freddygabbay.github.io/ReLAMP-MICRO/
+2025	talk	Enabling HW/SW Co-design for Practical and Scalable LLM Serving with General-purpose Near-Data Processing	Gwangsun Kim#81/10063	https://freddygabbay.github.io/ReLAMP-MICRO/

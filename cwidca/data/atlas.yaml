@@ -1,0 +1,23 @@
+# Settings of the CWIDCA (CWWMCA) atlas. It has no repository of its own: it lives in the folder cwidca/ of the MICRO atlas,
+# and its page is docs/cwidca/ (build: ATLAS_SUB=cwidca).
+id: cwidca
+short: "CWIDCA (CWWMCA)"
+name: "Career Workshop for Inclusion and Diversity in Computer Architecture"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/cwidca/
+intro: >-
+  Every circle is a person who took part in CWIDCA (CWWMCA), the Career Workshop for Inclusion and Diversity in Computer Architecture:
+  a career workshop that helps people of all groups to feel at home in computer architecture; until 2020 it was the Career Workshop for Women and Minorities in Computer Architecture.
+  It has met with MICRO since 2014.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/colorado.edu/cwidca2022/home, https://sites.google.com/colorado.edu/cwidca2023/home, https://www.colorado.edu/conference/cwwmca/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2014-2021.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

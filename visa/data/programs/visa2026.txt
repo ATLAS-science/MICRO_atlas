@@ -1,0 +1,16 @@
+# VISA 2026 (1st VISA), held with MICRO 2026
+# source: https://visaworkshop.github.io/2026/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Heng Liao {Heng Liao Dblpejxgcgh} [organizer]; Luca Benini {Luca Benini Dblpbxlucabenini} [organizer]; Youhui Zhang {Youhui Zhang Dblpaaxfjjfyb} [organizer]; Bingsheng He {Bingsheng He Dblphxbingshenghe} [organizer]; Minyi Guo {Minyi Guo Dblpjjxghjh} [organizer]; Wei Shi [organizer]
+@session Programme | 
+@invited The Contract for Nested Parallel Computers - Taking Another Look at Instruction Set Architecture | Heng Liao {Heng Liao Dblpejxgcgh}
+@invited Leveraging an open ISA from Handcrafted to agentic Design | Luca Benini {Luca Benini Dblpbxlucabenini}
+@invited The next few years of co-architecting systems with AI | Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+SEPIDE: Spatial Execution & Partitioning ISA for Dynamics Evaluation | Nima Sahraneshinsamani {Nima Sahraneshinsamani Dblpdijxfchi}
+From Specification to Critical Path: Actor Networks as a Cost-Aware Virtual ISA | Endri Bezati {Endri Bezati Dblpfgxjcac}
+@invited Cross-layer Abstractions for Efficient AI Computing: From Chip Virtualization to Tile-Based Programming | Jian Huang {Jian Huang Dblpfbxejeyg}
+@invited Beyond Compute Offload: What Homomorphic Encryption Teaches Us About Virtual ISA for Heterogeneous Systems | Mingzhe Zhang {Mingzhe Zhang Dblpbbixfeibyf}
+Dynamic Storage Allocation with Reuse Penalties | Toni Böhnlein {Toni Böhnlein Dblpbiexidcg}
+TileMoE: Stage-Adaptive Load-Aware Scheduling for Communication-Computation Fused MoE | Yuan Zhang; Wenquan Xu {Wenquan Xu Dblpgexdbbe}; Lei Liu {Lei Liu Dblpcbxchbfydh}; Tianran Leng; Chenyi Wen {Chenyi Wen Dblpddbxbhcj}; Chunyi Zhou {Chunyi Zhou Dblpcbjxcbjayb}; Ruoyu Zhou {Ruoyu Zhou Dblpbgexbicb}; Wenbo Sun {Wenbo Sun Dblpgixbaaia}; Xuan Zhong {Xuan Zhong Dblpfbxejea}
+@invited Memory-Centric Computing: Solving Computing's Memory Problem | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}

@@ -1,0 +1,11 @@
+# Ramulator & DRAM Bender 2026 (1st Ramulator & DRAM Bender), held with MICRO 2026
+# source: https://events.safari.ethz.ch/micro26-ramulator-drambender/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii} [organizer]; Ataberk Olgun {Ataberk Olgun Dblpcifxfdff} [organizer]; Haocong Luo {Haocong Luo Dblpcggxbefa} [organizer]; Ismail Emir Yuksel {Ismail Emir Yuksel Dblpcgexfiid} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Programme | 
+@talk Tools for Evaluating Memory and Memory-Centric Computing | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Introduction to Ramulator and Memory System Simulation + Research Highlights | F. Nisa Bostanci {F. Nisa Bostanci Dblpcjdxgiii}
+@talk Ramulator 2.1 Introduction | Haocong Luo {Haocong Luo Dblpcggxbefa}
+@talk DRAM Bender Introduction + Research Highlights | Ataberk Olgun {Ataberk Olgun Dblpcifxfdff}

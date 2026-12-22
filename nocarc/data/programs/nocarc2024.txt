@@ -1,0 +1,9 @@
+# NoCArc 2024 (17th NoCArc), held with MICRO 2024
+# source: https://www.nocarc.org/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Abhijit Das {Abhijit Das Dblphdxbihbyc} [organizer]; Md Farhadur Reza {Md Farhadur Reza Dblpbhjxhjcb} [organizer]; José L. Abellán {José L. Abellán Dblpafxfebg} [organizer]; Alireza Monemi {Alireza Monemi Dblpbdcxcjia} [organizer]
+@session Programme | 
+@keynote Rethinking Network Fabric Architectures for Distributed AI/ML Platforms | Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+@keynote Opportunity NoCs: Forging New Paths for NoC | John Kim {John Kim Dblpdjxgjefyb}

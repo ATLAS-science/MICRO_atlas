@@ -1,0 +1,23 @@
+# Settings of the RoboARCH atlas. It has no repository of its own: it lives in the folder roboarch/ of the MICRO atlas,
+# and its page is docs/roboarch/ (build: ATLAS_SUB=roboarch).
+id: roboarch
+short: "RoboARCH"
+name: "Workshop on Robotics Acceleration with Computing Hardware"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/roboarch/
+intro: >-
+  Every circle is a person who took part in RoboARCH, the Workshop on Robotics Acceleration with Computing Hardware:
+  a workshop on chips for robots, which must see, think and move without delay.
+  It met with MICRO in 2022, 2023 and 2024.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/bu.edu/roboarch2023, https://sites.google.com/bu.edu/roboarch2024).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme of 2022, and five papers of 2023 whose authors the page does not name.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

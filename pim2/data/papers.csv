@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Programme,,,,pim22022.txt
+1,2022,keynote,Keynote 1,Ameen Akel,Programme,,pim22022.txt
+1,2022,talk,Historical perspective: Why PIM now and what happened in the past,Kevin Skadron,Programme,,pim22022.txt
+1,2022,talk,Processing Using Memory,Saugata Ghose,Programme,,pim22022.txt
+1,2022,talk,"Rethinking control, access, communication, and partitioning techniques for PIM-based accelerators",Marzieh Lenjani,Programme,,pim22022.txt
+1,2022,panel,Panel I: Industry Perspectives,Samira Khan (moderator); Ameen Akel (panelist); Nuwan Jayasena (panelist); Byeongho Kim (panelist),Programme,,pim22022.txt
+1,2022,keynote,Keynote 2,Josep Torrellas,Programme,,pim22022.txt
+1,2022,talk,Bank-level in-memory processing,Anand Sivasubramaniam,Programme,,pim22022.txt
+1,2022,talk,Accelerating visual analytics across the memory and storage stack,Vijaykrishnan Narayanan,Programme,,pim22022.txt
+1,2022,talk,Spectrum of in-memory computing,Reetuparna Das,Programme,,pim22022.txt
+1,2022,panel,Panel II: Academic Perspectives,Ameen Akel (moderator); Samira Khan (panelist); Reetuparna Das (panelist); Josep Torrellas (panelist); Peter M. Kogge (panelist),Programme,,pim22022.txt

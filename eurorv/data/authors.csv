@@ -1,0 +1,42 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andrew-beggs-dblpciixcjjg,Andrew Beggs,,0,0,1,0,0,0,0,2026,2026,2026,2,1,high,one spelling of the name
+name:baha-eddine-ouni,Baha Eddine Ouni,,0,0,1,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:carl-shaw-dblpcicxdhfe,Carl Shaw,,0,0,1,0,0,0,0,2026,2026,2026,0,2,high,one spelling of the name
+name:hadi-sadeghi-taheri,Hadi Sadeghi Taheri,,0,0,0,1,0,0,0,2026,2026,2026,0,3,high,one spelling of the name
+name:harry-van-haaren,Harry van Haaren,,0,0,1,0,0,0,0,2026,2026,2026,0,4,high,one spelling of the name
+name:ioan-hadade-dblpbegxdacf,Ioan Hadade,,0,0,1,0,0,0,0,2026,2026,2026,2,1,high,one spelling of the name
+name:olivier-marsden-dblpbdaxahea,Olivier Marsden,,0,0,1,0,0,0,0,2026,2026,2026,2,1,high,one spelling of the name
+name:subhomoy-bhattacharyya-dblpcdexaagi,Subhomoy Bhattacharyya,,0,0,1,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:timon-evenblij-dblpcfixfiga,Timon Evenblij,,0,0,1,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:uras-tos-dblpfbxbajca,Uras Tos,,0,0,1,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:arindam-mallik-dblphaxciif,Arindam Mallik,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:babak-falsafi-dblpfxbabakfalsafi,Babak Falsafi,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:bing-guo,Bing Guo,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:carlos-pena-dblpigxiidg,Carlos Peña,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:dimitris-gizopoulos-dblphjxbgjb,Dimitris Gizopoulos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:dionisios-n-pnevmatikatos-dblpaexdgjg,Dionisios N. Pnevmatikatos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:georgios-goumas-dblphexdceg,Georgios Goumas,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:iasonas-georgakas-dblpebexecaj,Iasonas Georgakas,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jiapeng-guan-dblpdhfxejaj,Jiapeng Guan,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jie-zhang-dblpiexgiijyei,Jie Zhang,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:jing-li-dblplxjinglicb,Jing Li,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:julian-pavon-dblpcffxfaja,Julian Pavon,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:kalliopi-tzimi-dblpefcxagih,Kalliopi Tzimi,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:konstantinos-tovletoglou-dblpcaaxieej,Konstantinos Tovletoglou,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:manu-perumkunnil-dblpbeexegaa,Manu Perumkunnil,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:negin-mahani-dblpcbxbbahb,Negin Mahani,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:nikolaos-dimou-dblpcdexbeib,Nikolaos Dimou,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:nitesh-narayana-gs-dblpdgbxbdfg,Nitesh Narayana GS,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:osman-unsal-dblphjxbiaj,Osman Unsal,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:pablo-balbi,Pablo Balbi,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:renshuang-jiang-dblpdifxbbhj,Renshuang Jiang,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:sam-ainsworth-dblpbibxafej,Sam Ainsworth,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:shvan-haji-karim,Shvan Haji Karim,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:sotiris-totomis-dblpedhxjgfg,Sotiris Totomis,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:sourav-sengupta,Sourav Sengupta,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:tinglue-wang-dblpeacxcdih,Tinglue Wang,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:vassilis-papaefstathiou-dblpjbxebcb,Vassilis Papaefstathiou,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:vinay-kumar-baapanapalli-yadaiah-dblpefaxdbci,Vinay Kumar Baapanapalli Yadaiah,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:xin-si-dblpcbgxdgig,Xin Si,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:zhe-jiang-dblpfaxegcjye,Zhe Jiang,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:zhenghui-guo-dblpdjbxbhbb,Zhenghui Guo,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

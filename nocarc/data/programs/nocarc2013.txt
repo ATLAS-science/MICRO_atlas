@@ -1,0 +1,18 @@
+# NoCArc 2013 (6th NoCArc), held with MICRO 2013
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Maurizio Palesi {Maurizio Palesi Dblpefxbacf} [organizer]; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia} [organizer]; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb} [organizer]
+@session Papers | 
+Millimeter (mm)-wave wireless NoC as interconnection backbone for multicore chips: promises and challenges | Partha Pratim Pande {Partha Pratim Pande Dblpbhxhaba}
+LEF: long edge first routing for two-dimensional mesh network on chip | Ryosuke Sasakawa {Ryosuke Sasakawa Dblpjaxbaihb}; Kenji Kise {Kenji Kise Dblpaaxdhih}
+User satisfaction aware routing decisions in NOC | Swamy D. Ponpandi {Swamy D. Ponpandi Dblpecxbadaa}; Akhilesh Tyagi {Akhilesh Tyagi Dblpdcxbifb}
+On multicast for dynamic and irregular on-chip networks using dynamic programming method | Wen Zong {Wen Zong Dblpbdixjfdh}; Xiaohang Wang {Xiaohang Wang Dblpbdxedbiyb}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}
+Towards optimal adaptive routing in 3D NoC with limited vertical bandwidth | Gunhee Lee {Gunhee Lee Dblpbixdahi}; Jinho Lee {Jinho Lee Dblpgcxhfhyb}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+On heterogeneous network-on-chip design based on constraint programming | Ayhan Demiriz {Ayhan Demiriz Dblpcbxgdah}; Nader Bagherzadeh {Nader Bagherzadeh Dblpchxgjbj}
+Design space exploration for streaming applications on multiprocessors with guaranteed service NoC | Usman Mazhar Mirza {Usman Mazhar Mirza Dblpbdixjdha}; Flavius Gruian {Flavius Gruian Dblpgdxgfhh}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+Costs and benefits of flexibility in spatial division circuit switched networks-on-chip | Ahsen Ejaz {Ahsen Ejaz Dblpbdixjaie}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+Empirical and theoretical lower bounds on energy consumption for networks on chip | George B. P. Bezerra {George B. P. Bezerra Dblpefxgddi}; Dorian C. Arnold {Dorian C. Arnold Dblpchxeefa}; Stephanie Forrest {Stephanie Forrest Dblpcexcbee}
+Exploiting emerging technologies for nanoscale photonic networks-on-chip | Jun Pang {Jun Pang Dblppxjunpang}; Christopher Dwyer {Christopher Dwyer Dblpgixcdcb}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+A first effort for a distributed segment-based approach on self-assembled nano networks | Vincenzo Catania {Vincenzo Catania Dblpbcxfcj}; Andrea Mineo {Andrea Mineo Dblpbdfxhijc}; Salvatore Monteleone {Salvatore Monteleone Dblpbbjxjffg}; Davide Patti {Davide Patti Dblpjhxfij}
+Modeling and analyzing timing faults in transaction level SystemC programs | Reza Hajisheykhi {Reza Hajisheykhi Dblpfixhfie}; Ali Ebnenasir {Ali Ebnenasir Dblpcbxegha}; Sandeep S. Kulkarni {Sandeep S. Kulkarni Dblpkxsandeepskulkarni}

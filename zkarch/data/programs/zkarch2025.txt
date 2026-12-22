@@ -1,0 +1,15 @@
+# ZKArch 2025 (1st ZKArch), held with MICRO 2025
+# source: https://wp.nyu.edu/baahl/zkarch-2025/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Alhad Daftardar {Alhad Daftardar Dblpchdxcdic} [organizer]; Jianqiao Mo {Jianqiao Mo Dblpcgaxeade} [organizer]; Brandon Reagen {Brandon Reagen Dblpbdfxicad} [organizer]; Siddharth Garg {Siddharth Garg Dblpjexdiah} [organizer]
+@session Programme | 
+@talk Accelerating Verifiable Computing Revolution | Radi Cojbasic
+@talk LegoZK: a Dynamically Reconfigurable Accelerator for Zero Knowledge Proofs | Lutan Zhao {Lutan Zhao Dblpcdixcbai}
+@talk Accelerating Zero-Knowledge Proofs with Multi-GPU Systems | Zhuoran Ji {Zhuoran Ji Dblpcdaxiadd}
+@talk Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic | Naifeng Zhang {Naifeng Zhang Dblpcgbxdfhc}
+@talk Accelerating the Sumcheck Protocol in Hardware | Shanie Winitz
+@talk Accelerating HyperPlonk for Zero-Knowledge Proofs | Alhad Daftardar {Alhad Daftardar Dblpchdxcdic}
+@talk AcclMT: A Highly Resource-Efficient and Flexible Poseidon Hash-Based Merkle Tree Architecture | Changxu Liu {Changxu Liu Dblpdhhxfahc}
+@talk Lessons from Building the World's First Verifiable Processing Unit (VPU) | Michael Gao {Michael Gao Dblpbeixfjfg}

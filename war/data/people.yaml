@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:bogdan-f-romanescu-dblpjfxbijg, dblp: "95/1896"}
+  - {id: name:daniel-j-sorin-dblpchxcage, dblp: "27/2064"}
+  - {id: name:david-i-august-dblpbjxfacf, dblp: "19/5025"}
+  - {id: name:george-a-reis-dblpgjxecbe, dblp: "69/4214"}
+  - {id: name:huiyang-zhou-dblpjbxdbbb, dblp: "91/3111"}
+  - {id: name:jason-a-blome-dblpgjxceaf, dblp: "69/2405"}
+  - {id: name:jonathan-chang-dblpfixeehfyc, dblp: "58/4475-2"}
+  - {id: name:martin-dimitrov-dblpahxdfej, dblp: "07/3549"}
+  - {id: name:neil-vachharajani-dblpeaxbbjh, dblp: "40/1197"}
+  - {id: name:niti-madan-dblpbhxfhcj, dblp: "17/5729"}
+  - {id: name:oguz-ergin-dblpeixdij, dblp: "48/389"}
+  - {id: name:osman-s-unsal-dblphjxbiaj, dblp: "79/1809"}
+  - {id: name:rajeev-balasubramonian-dblpcaxgfbi, dblp: "20/6518"}
+  - {id: name:ram-rangan-dblpghxdje, dblp: "67/394"}
+  - {id: name:robert-cohn-dblpcxrobertscohn, dblp: "c/RobertSCohn"}
+  - {id: name:scott-a-mahlke-dblpmxsamahlke, dblp: "m/SAMahlke"}
+  - {id: name:shantanu-gupta-dblpjhxbife, dblp: "97/1854"}
+  - {id: name:shubhendu-s-mukherjee-dblpgfxbaej, dblp: "65/1049"}
+  - {id: name:shuguang-feng-dblpcbxcghd, dblp: "21/2673"}
+  - {id: name:sule-ozev-dblpafxif, dblp: "05/85"}

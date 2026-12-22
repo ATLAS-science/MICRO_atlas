@@ -1,0 +1,3 @@
+# One row per edition of dasCMP. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2006	2	micro	December 10, 2006	Orlando, FL, USA	http://www.microarch.org/micro39/

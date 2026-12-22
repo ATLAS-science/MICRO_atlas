@@ -1,0 +1,23 @@
+# Settings of the SAGE atlas. It has no repository of its own: it lives in the folder sage/ of the MICRO atlas,
+# and its page is docs/sage/ (build: ATLAS_SUB=sage).
+id: sage
+short: "SAGE"
+name: "Workshop on System and Architecture for Generative AI on the Edge/Mobile Platforms"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/sage/
+intro: >-
+  Every circle is a person who took part in SAGE, the Workshop on System and Architecture for Generative AI on the Edge/Mobile Platforms:
+  a workshop on systems for generative AI: programs that write texts and draw pictures.
+  It met with MICRO 2023.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/view/sage2023/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

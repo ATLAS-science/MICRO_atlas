@@ -1,0 +1,11 @@
+# One row per programme item of CogSense. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Organizing committee	Saibal Mukhopadhyay [organizer]#66/1210;Jaeha Kung [organizer]#12/10064-1;Amit Ranjan Trivedi [organizer]#116/7561	https://sites.google.com/view/cogsense-micro25/home
+2025	session	Programme		https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Cross-layer Cognitive Sensing for Resilient Edge Intelligence	Minah Lee#196/1891	https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Adaptive Quantization Techniques for Efficient Edge Intelligence	Jong Hwan Ko#168/6308	https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Energy-efficient Continual On-device Learning with Brain-inspired Hyperdimensional Computing	Mingu Kang#50/7194-1	https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Wear Leveling of Processing Elements in Neural Accelerators	William J. Song#131/9759	https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Talk	Saibal Mukhopadhyay#66/1210	https://sites.google.com/view/cogsense-micro25/home
+2025	talk	Single-spike-based SNNs and Hardware Architecture for Spike-based Computing	Jaeha Kung#12/10064-1	https://sites.google.com/view/cogsense-micro25/home

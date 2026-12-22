@@ -1,0 +1,15 @@
+# WDDSA 2023 (2nd WDDSA), held with MICRO 2023
+# source: https://www.escalab.org/wddsa2023/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yufei Ding {Yufei Ding Dblpbchxjfjb} [organizer]; Christopher Torng {Christopher Torng Dblpbdbxfbcd} [organizer]; Po-An Tsai {Po-An Tsai Dblpbgaxaffc} [organizer]; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb} [organizer]
+@session Programme | 
+@talk Architectural support for more efficient robotics tasks on resource-constrained devices | Nandita Vijaykumar {Nandita Vijaykumar Dblpbgdxaach}
+Supporting a Virtual Vector Instruction Set on a Commercial Compute-in-SRAM Accelerator | Courtney Golden {Courtney Golden Dblpddcxccgd}; Dan Ilan {Dan Ilan Dblpdfgxhjjd}; Caroline Huang {Caroline Huang Dblpdfexiigi}; Niansong Zhang {Niansong Zhang Dblpccjxaeij}; Zhiru Zhang {Zhiru Zhang Dblpibxecch}; Christopher Batten {Christopher Batten Dblpcaxegab}
+UDIR: Towards a Unified Compiler Framework for Reconfigurable Dataflow Architectures | Nikhil Agarwal {Nikhil Agarwal Dblpaixiige}; Mitchell Fream {Mitchell Fream Dblpdaexhdie}; Souradip Ghosh {Souradip Ghosh Dblpciexehca}; Brian C. Schwedock {Brian C. Schwedock Dblpbjixchhc}; Nathan Beckmann {Nathan Beckmann Dblpecxhchc}
+The Case for a Cross-Layer Architecture-VLSI Energy Abstraction | Sabrina Yarzada {Sabrina Yarzada Dblpecexhecj}; Matthew Conn {Matthew Conn Dblpchdxhhbe}; Christopher Torng {Christopher Torng Dblpbdbxfbcd}
+System Virtualization for Neural Processing Units | Yuqi Xue {Yuqi Xue Dblpccjxadhe}; Yiqi Liu {Yiqi Liu Dblpbfbxjjag}; Jian Huang {Jian Huang Dblpfbxejeyg}
+@talk Symphony: Democratizing Accelerators via Hierarchical Heterogeneous Processing | Michael Pellauer {Michael Pellauer Dblpccxdjgj}
+Towards an Accelerator for Differential and Algebraic Equations Useful to Scientists | Jonathan Garcia-Mallen {Jonathan Garcia-Mallen Dblpdgexfafi}; Shuohao Ping {Shuohao Ping Dblpdgexfggi}; Alex Miralles-Cordal {Alex Miralles-Cordal Dblpdgexffcb}; Ian Martin {Ian Martin Dblpfjxdjei}; Mukund Ramakrishnan {Mukund Ramakrishnan Dblpdgexggcf}; Yipeng Huang {Yipeng Huang Dblpbgixbjfd}
+TCUDB: Accelerating Database with Tensor Processors | Yu-Ching Hu {Yu-Ching Hu Dblpcdexbgfi}; Yuliang Li {Yuliang Li Dblpfcxejfeyb}; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}
+TensorCV: Accelerating Non-AI/ML Stages in Computing Vision Pipelines using Tensor Processors | Dongho Ha {Dongho Ha Dblpcjaxebdh}; Won Woo Ro {Won Woo Ro Dblprxwonwooro}; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}

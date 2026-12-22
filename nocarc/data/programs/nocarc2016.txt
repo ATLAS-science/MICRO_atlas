@@ -1,0 +1,12 @@
+# NoCArc 2016 (9th NoCArc), held with MICRO 2016
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Extending Gem5-Garnet for Efficient and Accurate Trace-driven NoC Simulation | Ren-Min Li {Ren-Min Li Dblpbjcxggfe}; Chung-Ta King {Chung-Ta King Dblpkxchungtaking}; Bhaskar Das {Bhaskar Das Dblpghxebgd}
+Improved Flow Control for Minimal Fully Adaptive Routing in 2D Mesh NoC | Alireza Monemi {Alireza Monemi Dblpbdcxcjia}; Chia Yee Ooi {Chia Yee Ooi Dblpdcxeccd}; Muhammad Nadzir Marsono {Muhammad Nadzir Marsono Dblpeexeabi}; Maurizio Palesi {Maurizio Palesi Dblpefxbacf}
+Reconfigurable Links for Self-Timed On-Chip Communication | Shomit Das {Shomit Das Dblpbfxhfdj}; Greg Sadowski {Greg Sadowski Dblpbdfxiefg}
+A MAC protocol for Reliable Broadcast Communications in Wireless Network-on-Chip | Albert Mestres {Albert Mestres Dblpbfhxaccj}; Sergi Abadal {Sergi Abadal Dblpcdxbaiab}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}; Eduard Alarcón {Eduard Alarcón Dblpcixgbhc}; Albert Cabellos-Aparicio {Albert Cabellos-Aparicio Dblpecxcccd}
+On Improving the Performance of Hybrid Wired-Wireless Network-on-Chip Architectures | Wen Zong {Wen Zong Dblpbdixjfdh}; Michael Opoku Agyeman {Michael Opoku Agyeman Dblpicxjgaj}
+Thermal-Aware Adaptive Fault-Tolerant Routing for Hybrid Photonic-Electronic NoC | Mo Yang {Mo Yang Dblpjbxhggh}; Paul Ampadu {Paul Ampadu Dblpddxfaba}
+UCA: An Energy-efficient Hybrid Uncore Architecture in 3D Chip-Multiprocessors to minimize crosstalk | Pooneh Safayenikoo {Pooneh Safayenikoo Dblpbjcxgica}; Arghavan Asad {Arghavan Asad Dblpabxhgeh}; Kaamran Raahemifar {Kaamran Raahemifar Dblpchxddi}; Mahmood Fathy {Mahmood Fathy Dblpiexcjj}
+Reliability-Aware Task Scheduling using Clustered Replication for Multi-core Real-Time systems | Alireza Namazi {Alireza Namazi Dblpfixhffe}; Meisam Abdollahi {Meisam Abdollahi Dblpgcxjjee}; Saeed Safari {Saeed Safari Dblpcgxeifb}; Siamak Mohammadi {Siamak Mohammadi Dblpaaxbbjc}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}

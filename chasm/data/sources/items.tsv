@@ -1,0 +1,11 @@
+# One row per programme item of CHASM. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://sites.google.com/view/chasm-micro26/home
+2026	talk	Organizing committee	Tom St. John [organizer]#39/10957;Ankita Nayak [organizer]#227/3438;Christina Giannoula [organizer]#220/6773;Qijing Huang [organizer]#131/4868	https://sites.google.com/view/chasm-micro26/home
+2026	session	Programme		https://sites.google.com/view/chasm-micro26/home
+2026	keynote	Keynote	Neeraja J. Yadwadkar#36/8142	https://sites.google.com/view/chasm-micro26/home
+2026	keynote	Towards Compilers for Emerging Heterogeneous Systems	Jeronimo Castrillon#04/5327	https://sites.google.com/view/chasm-micro26/home
+2026	paper	Lift-and-Verify: Kernel-Transparent Equivalence-Based Verification in LLM Compilation	João Paulo Cardoso de Lima#156/5239;Anderson Faustino da Silva#;Guilherme de Oliveira Silva#415/1551;Jeronimo Castrillon#04/5327	https://sites.google.com/view/chasm-micro26/home
+2026	paper	Toward Agent-Driven Pathfinding for Heterogeneous LLM Serving Systems	Wonung Kim#372/4784;Hyunmin Choi#;Jongse Park#115/5952	https://sites.google.com/view/chasm-micro26/home
+2026	keynote	Keynote	Tushar Krishna#50/2421	https://sites.google.com/view/chasm-micro26/home
+2026	talk	GPU Sharing with Latency Guarantees through Kernel-Level Inference Prediction	Foteini Strati#241/0509	https://sites.google.com/view/chasm-micro26/home

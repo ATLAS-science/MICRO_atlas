@@ -1,0 +1,15 @@
+# Vortex 2026 (3rd Vortex), held with MICRO 2026
+# source: https://vortexgpgpu.github.io/micro2026.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Blaise Tine {Blaise Tine Dblpcahxfdhd} [organizer]; Jeffrey Young {Jeffrey Young Dblpbjixiggb} [organizer]; Shinnung Jeong {Shinnung Jeong Dblpcfjxdhdc} [organizer]
+@session Programme | 
+@talk Intro and GPU background (tutorial) | Hyesoon Kim {Hyesoon Kim Dblpihxfhed}
+@talk Vortex Microarchitecture and Software Stack (tutorial) | Blaise Tine {Blaise Tine Dblpcahxfdhd}
+@talk VOLT Compiler Pipeline (tutorial) | Shinnung Jeong {Shinnung Jeong Dblpcfjxdhdc}
+@talk TinyGPT on Vortex: End-to-End Transformer Inference on an FPGA-Based Open-Source GPGPU | Anastasios Papadopoulos {Anastasios Papadopoulos Dblpgexjigg}; Andreas Chrysafopoulos; Nikolaos Bellas {Nikolaos Bellas Dblpabxfidd}
+@talk A Safety-Critical Ecosystem Around the Vortex GPU Infrastructure | Marc Solé i Bonet; Jannis Wolf {Jannis Wolf Dblpdgaxgdch}; Eric Rufart {Eric Rufart Dblpeeaxjbij}; Josue Pedrajas; Xavier Carrichio Hernández; Pau Adell Raventos; Pau Lopez Castillon {Pau Lopez Castillon Dblpdjgxfhdd}; Guillermo Vidal; Matina Maria Trompouki {Matina Maria Trompouki Dblpbhjxdaij}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+@talk SIMT Cores near Memory: Caching Outlives Proximity | Yuan He; Yusuke Kuragaki; Masaaki Kondo {Masaaki Kondo Dblphfxgghe}
+@poster OuterWeaver: Co-Design of Tensor Core and Microarchitectural Adaptations for Unstructured Sparsity in RISC-V GPUs | Giorgos Triantafyllou; Panagiotis-Eleftherios Eleftherakis {Panagiotis-Eleftherios Eleftherakis Dblpdidxdjjc}; Alexis Maras {Alexis Maras Dblpdidxhhai}; Konstantinos Iliakis {Konstantinos Iliakis Dblpccixdich}; Yanggon Kim; Chengxuan Wang {Chengxuan Wang Dblpbfcxggbj}; Nikhil Rout {Nikhil Rout Dblpecexaaih}; Blaise Tine {Blaise Tine Dblpcahxfdhd}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}
+@poster DTCU: A Cluster-Level Disaggregated Tensor Unit on Vortex | Chulhyung Park {Chulhyung Park Dblpeehxdajj}; Shinnung Jeong {Shinnung Jeong Dblpcfjxdhdc}; Hyesoon Kim {Hyesoon Kim Dblpihxfhed}

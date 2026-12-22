@@ -1,0 +1,21 @@
+# CWIDCA 2022 (8th CWIDCA), held with MICRO 2022
+# source: https://sites.google.com/colorado.edu/cwidca2022/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Valentina Salapura {Valentina Salapura Dblpafxdehi} [organizer]; Alan Bivens {Alan Bivens Dblpebxjbg} [organizer]; Hyeran Jeon {Hyeran Jeon Dblpfgxjbcc} [organizer]; Tamara Silbergleit Lehman {Tamara Silbergleit Lehman Dblpbjbxhhjc} [organizer]; Hoda Naghibijouybari {Hoda Naghibijouybari Dblpbfhxgdjf} [organizer]; Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh} [organizer]
+@session Programme | 
+@keynote Parallel Paths to Inclusion | Kelly A. Shaw {Kelly A. Shaw Dblpiexeeea}
+@talk Group mentoring session | Reetuparna Das {Reetuparna Das Dblpebxbcdb}; Amir Yazdanbakhsh {Amir Yazdanbakhsh Dblpeexihef}; Mahesh Madhav {Mahesh Madhav Dblpdfcxdjbi}; Elba Garza {Elba Garza Dblpbgfxcejc}
+@talk Was I hired because I was a minority? Does that really happen? | Alan Bivens {Alan Bivens Dblpebxjbg}
+@poster Toward Rethinking Management Techniques in Emerging Memory Systems | Maryam Babaie {Maryam Babaie Dblpgcxbbafe}
+@poster Gearbox: A Case for Supporting Accumulation Dispatching and Hybrid Partitioning in PIM-based Accelerators | Marzieh Lenjani {Marzieh Lenjani Dblpbefxfdjg}
+@poster LILLIPUT: A Lightweight Low-Latency Lookup-Table Decoder for Near-term Quantum Error Correction | Poulami Das {Poulami Das Dblpcdgxfagb}
+@poster Prefetch-Based Cache Side Channel Attacks | Yanan Guo {Yanan Guo Dblpbcaxfeigyc}
+@poster A Reinforcement-Learning-Based Framework for Robust Quantum Circuit Design | Narges Alavisamani {Narges Alavisamani Dblpddcxbccf}
+@poster Improving the Fidelity of Quantum Annealers by Injecting Controlled Perturbations | Ramin Ayanzadeh {Ramin Ayanzadeh Dblpahxjggh}
+@poster Optimizing a Superscalar Core for Driving ML Accelerators | Jennifer Zhou {Jennifer Zhou Dblpciixhbef}
+@poster Designing Equitable Data Center Scheduling Systems | Sahana Rangarajan
+@poster Designing Cloud Applications for Rural Communities | Zefeng Wang {Zefeng Wang Dblphfxbaici}
+@poster An ASIC implementation of an open-source AES engine | Phaedra Curlin
+@poster Betty: Enabling Large-Scale GNN Training with Batch-Level Graph Partitioning | Shuangyan Yang {Shuangyan Yang Dblpchgxbadh}

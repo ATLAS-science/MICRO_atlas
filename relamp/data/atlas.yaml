@@ -1,0 +1,23 @@
+# Settings of the ReLAMP atlas. It has no repository of its own: it lives in the folder relamp/ of the MICRO atlas,
+# and its page is docs/relamp/ (build: ATLAS_SUB=relamp).
+id: relamp
+short: "ReLAMP"
+name: "Workshop on Efficient Microarchitectures for Resilient Large Model Processing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/relamp/
+intro: >-
+  Every circle is a person who took part in ReLAMP, the Workshop on Efficient Microarchitectures for Resilient Large Model Processing:
+  a workshop on chips for large AI models that go on working when something inside fails.
+  It met with MICRO 2025.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://freddygabbay.github.io/ReLAMP-MICRO/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

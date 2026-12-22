@@ -1,0 +1,23 @@
+# Settings of the A3 atlas. It has no repository of its own: it lives in the folder a3/ of the MICRO atlas,
+# and its page is docs/a3/ (build: ATLAS_SUB=a3).
+id: a3
+short: "A3"
+name: "Workshop on Agentic Approaches for Architecture"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/a3/
+intro: >-
+  Every circle is a person who took part in A3, the Workshop on Agentic Approaches for Architecture:
+  a workshop on AI helpers that take part in designing processors.
+  It met with MICRO 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://agentic-arch.org/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: most of the papers of 2026: the programme named them "to be announced".
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

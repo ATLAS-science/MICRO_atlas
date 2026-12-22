@@ -1,0 +1,6 @@
+# One row per programme item of WNTC. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Papers		https://sigarch.org/call-contributions/wntc-2012-workshop-with-micro-2012
+2012	paper	Dynamic acceleration of multithreaded program critical paths in near-threshold systems	Hyoun Kyu Cho#11/11029;Scott A. Mahlke#m/SAMahlke	https://dblp.org/db/conf/micro/
+2012	paper	Low-Latency Mechanisms for Near-Threshold Operation of Private Caches in Shared Memory Multicores	Farrukh Hijaz#86/10504;Qingchuan Shi#130/3153;Omer Khan#10/5005	https://dblp.org/db/conf/micro/
+2012	paper	Performance and Power Solutions for Caches Using 8T SRAM Cells	Mostafa Farahani#94/7330;Amirali Baniasadi#15/3651	https://dblp.org/db/conf/micro/

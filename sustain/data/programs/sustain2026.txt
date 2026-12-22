@@ -1,0 +1,17 @@
+# Sustainable Architecture 2026 (1st Sustainable Architecture), held with MICRO 2026
+# source: https://sustain-microarch.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Timon Evenblij {Timon Evenblij Dblpcfixfiga} [organizer]; Udit Gupta {Udit Gupta Dblphjxihfjyb} [organizer]; Arindam Mallik {Arindam Mallik Dblphaxciif} [organizer]
+@session Programme | 
+@talk Overview of the Workshop | Arindam Mallik {Arindam Mallik Dblphaxciif}
+@talk Embrace the Chaos: Harnessing Variability for Large-Scale System Efficiency | Rutwik Jain {Rutwik Jain Dblpdchxdhbj}
+@talk Devices, Metrics, and Optimization Techniques for Future CO2-Efficient Computing Systems | Mariam Elgamal {Mariam Elgamal Dblpdcbxdfid}
+@talk Metrics for Energy-Efficient Server Design and Operation | August Ning {August Ning Dblpciexgjae}
+@talk Energy efficiency and Power management for AI accelerators - Tackling the MW rack challenge | Luca Benini {Luca Benini Dblpbxlucabenini}
+@talk Brain Computing Interfacing and the Life(time) Argument for Sustainable Computing | Abdulrahman Mahmoud {Abdulrahman Mahmoud Dblpbcgxahai}
+@talk Flexible Electronics for Sustainable Computing | Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}
+@talk Designing Data Foundations for Sustainability at Scale | Alex Bruefach
+@talk Out of sight, but no longer out of mind: tackling stored data's emissions footprint | Sara McAllister {Sara McAllister Dblphhxieej}
+@talk The impact of IC manufacturing on the sustainability of AI | Timon Evenblij {Timon Evenblij Dblpcfixfiga}

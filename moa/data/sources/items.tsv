@@ -1,0 +1,10 @@
+# One row per programme item of MOA. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://www.ai-bmt.com/micro2026-MOA/
+2026	talk	Organizing committee	Hyuk-Jae Lee [organizer]#65/1252;Soojung Ryu [organizer]#33/9419;Jeehoon Kang [organizer]#130/9065;Joohoon Lee [organizer]#169/2765;Jongsok Choi [organizer]#49/9240;Jun-Seok Park [organizer]#	https://www.ai-bmt.com/micro2026-MOA/
+2026	session	Programme		https://www.ai-bmt.com/micro2026-MOA/
+2026	invited	Open AI Benchmarking and Community-Driven Evaluation	Tom St. John#39/10957	https://www.ai-bmt.com/micro2026-MOA/
+2026	invited	MPI to Megakernels: Data Movement and Measurement in Accelerated Systems	Benjamin Glick#360/3359	https://www.ai-bmt.com/micro2026-MOA/
+2026	invited	Helion: A Kernel DSL for Heterogeneous Hardware with Agentic Compiler Hill-Climbing	Jongsok Choi#49/9240	https://www.ai-bmt.com/micro2026-MOA/
+2026	talk	Programming Furiosa RNGD	Jeehoon Kang#130/9065	https://www.ai-bmt.com/micro2026-MOA/
+2026	talk	AI-MicroBMT: Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks	Boryoung Kim#442/5330	https://www.ai-bmt.com/micro2026-MOA/

@@ -1,0 +1,12 @@
+# MOA 2026 (2nd MOA), held with MICRO 2026
+# source: https://www.ai-bmt.com/micro2026-MOA/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Hyuk-Jae Lee {Hyuk-Jae Lee Dblpgfxbcfc} [organizer]; Soojung Ryu {Soojung Ryu Dblpddxjebj} [organizer]; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf} [organizer]; Joohoon Lee {Joohoon Lee Dblpbgjxchgf} [organizer]; Jongsok Choi {Jongsok Choi Dblpejxjcea} [organizer]; Jun-Seok Park [organizer]
+@session Programme | 
+@invited Open AI Benchmarking and Community-Driven Evaluation | Tom St. John {Tom St. John Dblpdjxbajfh}
+@invited MPI to Megakernels: Data Movement and Measurement in Accelerated Systems | Benjamin Glick {Benjamin Glick Dblpdgaxddfj}
+@invited Helion: A Kernel DSL for Heterogeneous Hardware with Agentic Compiler Hill-Climbing | Jongsok Choi {Jongsok Choi Dblpejxjcea}
+@talk Programming Furiosa RNGD | Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+@talk AI-MicroBMT: Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks | Boryoung Kim {Boryoung Kim Dblpeecxfdda}

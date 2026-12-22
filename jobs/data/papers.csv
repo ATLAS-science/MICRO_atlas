@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Programme,,,,jobs2020.txt
+1,2020,talk,Invited talk,Caroline Trippel,Programme,,jobs2020.txt
+1,2020,talk,Invited talk,Rohan Padhye,Programme,,jobs2020.txt
+1,2020,talk,Invited talk,Remzi H. Arpaci-Dusseau,Programme,,jobs2020.txt
+1,2020,talk,Invited talk,James Mickens,Programme,,jobs2020.txt
+1,2020,talk,Invited talk,Kathryn S. McKinley,Programme,,jobs2020.txt
+1,2020,talk,Invited talk,Lisa Hsu,Programme,,jobs2020.txt
+2,2022,session,Organizers,,,,jobs2022.txt
+2,2022,talk,Organizing committee,Abdulrahman Mahmoud (organizer); Akshitha Sriraman (organizer); Elba Garza (organizer); Sihang Liu (organizer); Udit Gupta (organizer); Yueying Li (organizer),Organizers,,jobs2022.txt
+2,2022,session,Programme,,,,jobs2022.txt
+2,2022,talk,Invited talk,Sharad Malik,Programme,,jobs2022.txt
+2,2022,talk,Invited talk,Adrian Sampson,Programme,,jobs2022.txt
+2,2022,talk,Invited talk,Samira Khan,Programme,,jobs2022.txt
+2,2022,talk,Invited talk,Gilles Pokam,Programme,,jobs2022.txt
+3,2024,session,Organizers,,,,jobs2024.txt
+3,2024,talk,Organizing committee,Abdulrahman Mahmoud (organizer); Elba Garza (organizer); Yueying Li (organizer); Mariam Elgamal (organizer); Jianming Tong (organizer); Alenkruth Krishnan Murali (organizer),Organizers,,jobs2024.txt
+3,2024,session,Programme,,,,jobs2024.txt
+3,2024,talk,Department chair perspective,Diana Marculescu,Programme,,jobs2024.txt
+4,2026,session,Organizers,,,,jobs2026.txt
+4,2026,talk,Organizing committee,Mariam Elgamal (organizer); Shashank Nag (organizer); Alenkruth Krishnan Murali (organizer); Jianming Tong (organizer); Ryan Wong (organizer); Zishen Wan (organizer); Abdulrahman Mahmoud (organizer); Elba Garza (organizer),Organizers,,jobs2026.txt
+4,2026,session,Programme,,,,jobs2026.txt
+4,2026,panel,Tips from the Trenches,Jovan Stojkovic (panelist); Chris Kjellqvist (panelist); Bahar Asgari (panelist); Rahul Bera (panelist),Programme,,jobs2026.txt
+4,2026,keynote,Department Chair Perspective,Lizy K. John,Programme,,jobs2026.txt
+4,2026,panel,Architecture Globally,Aamer Jaleel (panelist); Gilles Pokam (panelist); Michail Maniatakos (panelist); Christina Giannoula (panelist),Programme,,jobs2026.txt

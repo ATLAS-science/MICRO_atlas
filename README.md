@@ -30,6 +30,7 @@ Every MICRO from 1972 to 2026 but 1983. The exact numbers of the current build a
 - **Posters** of the ACM Student Research Competition (2018-2022).
 - **Programmes** of 1996, 1997, 2000-2004 and 2006-2026: sessions and their chairs, keynotes, invited talks, tutorials
   and panels.
+- **Workshops** with organizers of their own are atlases of their own: see [WORKSHOPS.md](WORKSHOPS.md).
 
 ## Where the data come from
 
@@ -61,6 +62,8 @@ Do you know something that is missing or wrong? Press "Suggestions & corrections
 | `data/sources/kinds.tsv` | which records are industry papers, keynotes or panels |
 | `data/programme/`, `tools/add_programme.py` | the programmes, and the tool that adds them to the programme files |
 | `tools/import_dblp.py` | writes the programme files |
+| `<workshop>/data/`, `docs/<workshop>/` | the data and the page of one workshop |
+| `tools/import_items.py`, `tools/build_workshops.sh` | write and build the workshops |
 | `tools/build_atlas.py`, `tools/check_atlas.py` | build and check the atlas (the same in all [conference atlases](CONFERENCE-ATLAS.md)) |
 
 To rebuild: `pip install -r requirements.txt`, then `python3 tools/check_atlas.py && python3 tools/build_atlas.py`.

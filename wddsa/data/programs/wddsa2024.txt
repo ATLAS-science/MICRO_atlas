@@ -1,0 +1,12 @@
+# WDDSA 2024 (3rd WDDSA), held with MICRO 2024
+# source: https://www.escalab.org/wddsa2024/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Yufei Ding {Yufei Ding Dblpbchxjfjb} [organizer]; Harisankar Sadasivan {Harisankar Sadasivan Dblpdadxjjbd} [organizer]; Christopher Torng {Christopher Torng Dblpbdbxfbcd} [organizer]; Po-An Tsai {Po-An Tsai Dblpbgaxaffc} [organizer]; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb} [organizer]
+@session Programme | 
+@keynote Innovation Amidst Challenges: Deep Learning Hardware | Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}
+@talk FEATHER: A Reconfigurable Accelerator with Data Reordering Support for Low-Cost On-Chip Dataflow Switching | Jianming Tong {Jianming Tong Dblpchexafcb}; Anirudh Itagi {Anirudh Itagi Dblpcgaxajag}; Prasanth Chatarasi {Prasanth Chatarasi Dblpbhhxejcg}; Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+@talk In-Memory Data Processing Optimization with Domain-Specific Accelerators for Scientific Computing | Vijayalakshmi Saravanan {Vijayalakshmi Saravanan Dblpbdcxgfbh}; Sai Karthik Navuluru {Sai Karthik Navuluru Dblpdfexjeej}; Khaled Z. Ibrahim {Khaled Z. Ibrahim Dblpgcxdghg}
+@talk AuRORA: Virtualized Accelerator Orchestration for Multi-Tenant Workloads | Seah Kim {Seah Kim Dblpchgxdeha}; Jerry Zhao {Jerry Zhao Dblpaixfbic}; Krste Asanović {Krste Asanović Dblpaxkrsteasanovic}; Borivoje Nikolić {Borivoje Nikolić Dblpeaxgjji}; Yakun Sophia Shao {Yakun Sophia Shao Dblpbddxjjeb}
+@talk AMD's MI300 APU and GPU; Domain specific architectures targeted to accelerate HPC and AI | Vamsi Krishna {Vamsi Krishna Dblphixhach}; Anup Suggula

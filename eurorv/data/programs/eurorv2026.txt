@@ -1,0 +1,19 @@
+# Euro-RV 2026 (1st Euro-RV), held with MICRO 2026
+# source: https://euro-rv.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Julian Pavon {Julian Pavon Dblpcffxfaja} [organizer]; Nitesh Narayana GS {Nitesh Narayana GS Dblpdgbxbdfg} [organizer]; Negin Mahani {Negin Mahani Dblpcbxbbahb} [organizer]; Sourav Sengupta [organizer]; Arindam Mallik {Arindam Mallik Dblphaxciif} [organizer]; Pablo Balbi [organizer]
+@session Programme | 
+@talk Opening remarks | Dimitris Gizopoulos {Dimitris Gizopoulos Dblphjxbgjb}
+@keynote Towards efficient, virtualized, multi tenant reconfigurable accelerator deployment | Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}
+@demo Pre-silicon GPP development on emulators and simulators | Carl Shaw {Carl Shaw Dblpcicxdhfe}
+@talk SystemCXL: Enabling CXL Architecture Exploration with Functional and Timing Models | Shvan Haji Karim; Konstantinos Tovletoglou {Konstantinos Tovletoglou Dblpcaaxieej}; Kalliopi Tzimi {Kalliopi Tzimi Dblpefcxagih}; Vinay Kumar Baapanapalli Yadaiah {Vinay Kumar Baapanapalli Yadaiah Dblpefaxdbci}
+@talk When Long Vectors Are Not Enough: RVV Lessons from Atmospheric Physics Kernels | Carlos Peña {Carlos Peña Dblpigxiidg}
+@talk Making Heterogeneous Parallel Error Detection Practical in RISC-V Systems: Lessons from MEEK and PEEK | Tinglue Wang {Tinglue Wang Dblpeacxcdih}; Zhenghui Guo {Zhenghui Guo Dblpdjbxbhbb}; Bing Guo; Jiapeng Guan {Jiapeng Guan Dblpdhfxejaj}; Renshuang Jiang {Renshuang Jiang Dblpdifxbbhj}; Jie Zhang {Jie Zhang Dblpiexgiijyei}; Jing Li {Jing Li Dblplxjinglicb}; Xin Si {Xin Si Dblpcbgxdgig}; Sam Ainsworth {Sam Ainsworth Dblpbibxafej}; Zhe Jiang {Zhe Jiang Dblpfaxegcjye}
+@talk Lockstep RTL Co-Simulation for a Linux-capable RISC-V SoC: An Environment for ISS Evaluation | Iasonas Georgakas {Iasonas Georgakas Dblpebexecaj}; Nikolaos Dimou {Nikolaos Dimou Dblpcdexbeib}; Sotiris Totomis {Sotiris Totomis Dblpedhxjgfg}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}
+@demo TURBO: Tuning Utilities for Risc-V Benchmarking and Optimization | Harry van Haaren
+@demo How Well Does Your Code Run On Hardware That Doesn't Exist (Yet)? | Andrew Beggs {Andrew Beggs Dblpciixcjjg}; Ioan Hadade {Ioan Hadade Dblpbegxdacf}; Olivier Marsden {Olivier Marsden Dblpbdaxahea}
+@demo Automated Cross-Layer Analysis for AI and HPC Architectural Simulation | Baha Eddine Ouni; Subhomoy Bhattacharyya {Subhomoy Bhattacharyya Dblpcdexaagi}; Uras Tos {Uras Tos Dblpfbxbajca}; Timon Evenblij {Timon Evenblij Dblpcfixfiga}
+@panel Panel discussion | Osman Unsal {Osman Unsal Dblphjxbiaj} [moderator]; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi} [panelist]; Georgios Goumas {Georgios Goumas Dblphexdceg} [panelist]; Manu Perumkunnil {Manu Perumkunnil Dblpbeexegaa} [panelist]
+@poster Semi-Automated Workload Abstraction with a Static Analyzer | Hadi Sadeghi Taheri

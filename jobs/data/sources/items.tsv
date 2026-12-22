@@ -1,0 +1,26 @@
+# One row per programme item of JOBS. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Programme		https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	Caroline Trippel#162/9999	https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	Rohan Padhye#129/1434	https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	Remzi H. Arpaci-Dusseau#a/RemziHArpaciDusseau	https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	James Mickens#90/1843	https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	Kathryn S. McKinley#m/KSMcKinley	https://jobs.eecs.umich.edu/
+2020	talk	Invited talk	Lisa Hsu#03/11278	https://jobs.eecs.umich.edu/
+2022	session	Organizers		https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	talk	Organizing committee	Abdulrahman Mahmoud [organizer]#126/0708;Akshitha Sriraman [organizer]#178/3217;Elba Garza [organizer]#165/2492;Sihang Liu [organizer]#191/7789-1;Udit Gupta [organizer]#79/8759-1;Yueying Li [organizer]#254/0513	https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	session	Programme		https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	talk	Invited talk	Sharad Malik#79/6934	https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	talk	Invited talk	Adrian Sampson#25/4161	https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	talk	Invited talk	Samira Khan#405/4057	https://sites.google.com/cornell.edu/jobs-micro-2022
+2022	talk	Invited talk	Gilles Pokam#78/3196	https://sites.google.com/cornell.edu/jobs-micro-2022
+2024	session	Organizers		https://sites.google.com/cornell.edu/jobs-workshop-2024/home
+2024	talk	Organizing committee	Abdulrahman Mahmoud [organizer]#126/0708;Elba Garza [organizer]#165/2492;Yueying Li [organizer]#254/0513;Mariam Elgamal [organizer]#321/3583;Jianming Tong [organizer]#274/0521;Alenkruth Krishnan Murali [organizer]#407/9386	https://sites.google.com/cornell.edu/jobs-workshop-2024/home
+2024	session	Programme		https://sites.google.com/cornell.edu/jobs-workshop-2024/home
+2024	talk	Department chair perspective	Diana Marculescu#59/2715	https://sites.google.com/cornell.edu/jobs-workshop-2024/home
+2026	session	Organizers		https://www.comparchsa.org/jobs-workshop.github.io/
+2026	talk	Organizing committee	Mariam Elgamal [organizer]#321/3583;Shashank Nag [organizer]#340/7555;Alenkruth Krishnan Murali [organizer]#407/9386;Jianming Tong [organizer]#274/0521;Ryan Wong [organizer]#198/1917-1;Zishen Wan [organizer]#249/8047;Abdulrahman Mahmoud [organizer]#126/0708;Elba Garza [organizer]#165/2492	https://www.comparchsa.org/jobs-workshop.github.io/
+2026	session	Programme		https://www.comparchsa.org/jobs-workshop.github.io/
+2026	panel	Tips from the Trenches	Jovan Stojkovic [panelist]#252/3245;Chris Kjellqvist [panelist]#260/6347;Bahar Asgari [panelist]#193/7332;Rahul Bera [panelist]#250/2580	https://www.comparchsa.org/jobs-workshop.github.io/
+2026	keynote	Department Chair Perspective	Lizy K. John#j/LizyKurianJohn	https://www.comparchsa.org/jobs-workshop.github.io/
+2026	panel	Architecture Globally	Aamer Jaleel [panelist]#99/6904;Gilles Pokam [panelist]#78/3196;Michail Maniatakos [panelist]#56/1494;Christina Giannoula [panelist]#220/6773	https://www.comparchsa.org/jobs-workshop.github.io/

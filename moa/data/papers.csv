@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,moa2026.txt
+1,2026,talk,Organizing committee,Hyuk-Jae Lee (organizer); Soojung Ryu (organizer); Jeehoon Kang (organizer); Joohoon Lee (organizer); Jongsok Choi (organizer); Jun-Seok Park (organizer),Organizers,,moa2026.txt
+1,2026,session,Programme,,,,moa2026.txt
+1,2026,invited,Open AI Benchmarking and Community-Driven Evaluation,Tom St. John,Programme,,moa2026.txt
+1,2026,invited,MPI to Megakernels: Data Movement and Measurement in Accelerated Systems,Benjamin Glick,Programme,,moa2026.txt
+1,2026,invited,Helion: A Kernel DSL for Heterogeneous Hardware with Agentic Compiler Hill-Climbing,Jongsok Choi,Programme,,moa2026.txt
+1,2026,talk,Programming Furiosa RNGD,Jeehoon Kang,Programme,,moa2026.txt
+1,2026,talk,AI-MicroBMT: Deployment-Aware Benchmarking of Commercial Edge AI Accelerator Stacks,Boryoung Kim,Programme,,moa2026.txt

@@ -1,0 +1,15 @@
+# NoCArc 2014 (7th NoCArc), held with MICRO 2014
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Farhad Mehdipour {Farhad Mehdipour Dblpijxgjcb} [organizer]; Giorgos Dimitrakopoulos {Giorgos Dimitrakopoulos Dblpfgxdibh} [organizer]
+@session Papers | 
+Link Bandwidth Aware Backtracking Based Dynamic Task Mapping in NoC based MPSoCs | Changlin Chen {Changlin Chen Dblpbcdxijcf}; Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}
+Guaranteed Services of the NoC of a Manycore Processor | Benoît Dupont de Dinechin {Benoît Dupont de Dinechin Dblpehxggbb}; Yves Durand {Yves Durand Dblpchxfjja}; Duco van Amstel {Duco van Amstel Dblpbeexeicc}; Alexandre Ghiti {Alexandre Ghiti Dblpbgaxaege}
+Tree-Mesh Heterogeneous Topology for Low-Latency NoC | Sungju Han {Sungju Han Dblpbgaxafae}; Jinho Lee {Jinho Lee Dblpgcxhfhyb}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+The Connection-Then-Credit Flow Control Protocol for Networks-On-Chips: Implementation Trade-offs | Mohamed Sallam {Mohamed Sallam Dblpgexhhaf}; M. Watheq El-Kharashi {M. Watheq El-Kharashi Dblpbhxjbe}; Mohamed Dessouky {Mohamed Dessouky Dblpedxjee}
+An Energy Efficient Load Balancing Selection Strategy for Adaptive NoC Routers | John Jose {John Jose Dblpbcdxhaec}; Bivil M. Jacob {Bivil M. Jacob Dblpbgaxafaf}; Hashim P. Kamal {Hashim P. Kamal Dblpbgaxaeef}
+On RTL to TLM Abstraction to Benefit Simulation Performance and Modeling Productivity in NoC Design Exploration | Sven Alexander Horsinka {Sven Alexander Horsinka Dblpbgaxaehb}; Rolf Meyer {Rolf Meyer Dblpiaxdidb}; Jan Wagner {Jan Wagner Dblpbdhxjigd}; Rainer Buchty {Rainer Buchty Dblpfbxgegd}; Mladen Berekovic {Mladen Berekovic Dblpbxmladenberekovic}
+OpenSoC Fabric: On-Chip Network Generator: Using Chisel to Generate a Parameterizable On-Chip Interconnect Fabric | Farzad Fatollahi-Fard {Farzad Fatollahi-Fard Dblpbgaxafbg}; David Donofrio {David Donofrio Dblpefxhfid}; George Michelogiannakis {George Michelogiannakis Dblpchxcad}; John Shalf {John Shalf Dblpeaxcbjh}
+Evaluating the Feasibility of Wireless Networks-on-Chip Enabled by Graphene | Sergi Abadal {Sergi Abadal Dblpcdxbaiab}; Albert Mestres {Albert Mestres Dblpbfhxaccj}; Mario Iannazzo {Mario Iannazzo Dblpbgaxaegg}; Josep Solé-Pareta {Josep Solé-Pareta Dblpejxdhgh}; Eduard Alarcón {Eduard Alarcón Dblpcixgbhc}; Albert Cabellos-Aparicio {Albert Cabellos-Aparicio Dblpecxcccd}
+A Novel Partitioning Algorithm for Optimizing Neuron-to-Neuron Pathways through NoC in BMI | Jim Ng {Jim Ng Dblpbgaxaeej}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}

@@ -1,0 +1,23 @@
+# Settings of the ZKArch atlas. It has no repository of its own: it lives in the folder zkarch/ of the MICRO atlas,
+# and its page is docs/zkarch/ (build: ATLAS_SUB=zkarch).
+id: zkarch
+short: "ZKArch"
+name: "Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/zkarch/
+intro: >-
+  Every circle is a person who took part in ZKArch, the Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation:
+  a workshop on hardware for zero-knowledge proofs: a way to prove that you know a secret without showing it.
+  It meets with MICRO.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://wp.nyu.edu/baahl/zkarch-2025/, https://baahl-nyu.github.io/zkarch2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

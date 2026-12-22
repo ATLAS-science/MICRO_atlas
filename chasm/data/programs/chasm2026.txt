@@ -1,0 +1,12 @@
+# CHASM 2026 (1st CHASM), held with MICRO 2026
+# source: https://sites.google.com/view/chasm-micro26/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tom St. John {Tom St. John Dblpdjxbajfh} [organizer]; Ankita Nayak {Ankita Nayak Dblpcchxdedi} [organizer]; Christina Giannoula {Christina Giannoula Dblpccaxghhd} [organizer]; Qijing Huang {Qijing Huang Dblpbdbxeigi} [organizer]
+@session Programme | 
+@keynote Keynote | Neeraja J. Yadwadkar {Neeraja J. Yadwadkar Dblpdgxibec}
+@keynote Towards Compilers for Emerging Heterogeneous Systems | Jeronimo Castrillon {Jeronimo Castrillon Dblpaexfdch}
+Lift-and-Verify: Kernel-Transparent Equivalence-Based Verification in LLM Compilation | João Paulo Cardoso de Lima {João Paulo Cardoso de Lima Dblpbfgxfcdj}; Anderson Faustino da Silva; Guilherme de Oliveira Silva {Guilherme de Oliveira Silva Dblpebfxbffb}; Jeronimo Castrillon {Jeronimo Castrillon Dblpaexfdch}
+Toward Agent-Driven Pathfinding for Heterogeneous LLM Serving Systems | Wonung Kim {Wonung Kim Dblpdhcxehie}; Hyunmin Choi; Jongse Park {Jongse Park Dblpbbfxfjfc}
+@keynote Keynote | Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+@talk GPU Sharing with Latency Guarantees through Kernel-Level Inference Prediction | Foteini Strati {Foteini Strati Dblpcebxafaj}

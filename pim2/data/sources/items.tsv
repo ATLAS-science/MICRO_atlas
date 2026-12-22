@@ -1,0 +1,13 @@
+# One row per programme item of PIM2. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Programme		https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	keynote	Keynote 1	Ameen Akel#78/9134	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Historical perspective: Why PIM now and what happened in the past	Kevin Skadron#s/KevinSkadron	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Processing Using Memory	Saugata Ghose#94/7357	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Rethinking control, access, communication, and partitioning techniques for PIM-based accelerators	Marzieh Lenjani#145/5396	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	panel	Panel I: Industry Perspectives	Samira Khan [moderator]#405/4057;Ameen Akel [panelist]#78/9134;Nuwan Jayasena [panelist]#15/1892;Byeongho Kim [panelist]#223/4239	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	keynote	Keynote 2	Josep Torrellas#t/JosepTorrellas	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Bank-level in-memory processing	Anand Sivasubramaniam#72/3356	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Accelerating visual analytics across the memory and storage stack	Vijaykrishnan Narayanan#v/NarayananVijaykrishnan	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	talk	Spectrum of in-memory computing	Reetuparna Das#41/1231	https://sites.coecis.cornell.edu/micro55pimtwo/
+2022	panel	Panel II: Academic Perspectives	Ameen Akel [moderator]#78/9134;Samira Khan [panelist]#405/4057;Reetuparna Das [panelist]#41/1231;Josep Torrellas [panelist]#t/JosepTorrellas;Peter M. Kogge [panelist]#30/6540	https://sites.coecis.cornell.edu/micro55pimtwo/

@@ -22,11 +22,14 @@ import yaml  # noqa: E402
 from atlas_lib import DATA, name_key  # noqa: E402
 
 MARK = "# dblp ids, written by tools/import_items.py (do not edit by hand below this line)"
-HOSTS = {"isfpga": "ISFPGA (ACM/SIGDA International Symposium on Field-Programmable Gate Arrays)",
-         "fccm": "FCCM (IEEE International Symposium on Field-Programmable Custom Computing Machines)",
-         "fpl": "FPL (International Conference on Field-Programmable Logic and Applications)"}
+HOSTS = {"micro": "MICRO (IEEE/ACM International Symposium on Microarchitecture)",
+         "isca": "ISCA (International Symposium on Computer Architecture)",
+         "hpca": "HPCA (IEEE International Symposium on High-Performance Computer Architecture)",
+         "asplos": "ASPLOS (ACM International Conference on Architectural Support for Programming Languages and Operating Systems)",
+         "ispass": "ISPASS (IEEE International Symposium on Performance Analysis of Systems and Software)"}
 ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
-PREFIX = {"paper": "", "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
+PREFIX = {"paper": "", "poster": "@poster ", "demo": "@demo ", "industry": "@industry ",
+          "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
 
 
 def code(pid):

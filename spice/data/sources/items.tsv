@@ -1,0 +1,28 @@
+# One row per programme item of SPICE. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://spice.cs.umd.edu/2025/index.html
+2025	talk	Organizing committee	Bahar Asgari [organizer]#193/7332;Ramyad Hadidi [organizer]#199/7171;Ben Feinberg [organizer]#217/0635;Christina Giannoula [organizer]#220/6773;Olivia Hsu [organizer]#298/3557;Prashant J. Nair [organizer]#159/0073;Antonino Tumeo [organizer]#53/3654;Farzaneh Zokaee [organizer]#137/9186	https://spice.cs.umd.edu/2025/index.html
+2025	session	Programme		https://spice.cs.umd.edu/2025/index.html
+2025	keynote	Einsums, Fibertrees and Looptrees: Taking a Systematic Approach to Tensor Accelerator Design	Joel S. Emer#73/2231	https://spice.cs.umd.edu/2025/index.html
+2025	invited	Dataflow Optimizations in Sparse Accelerators: Loop Reordering and Loop Tiling	Mingyu Gao#61/7672-1	https://spice.cs.umd.edu/2025/index.html
+2025	paper	Taming the Tail: Sparsity-Aware NoI Topology Synthesis for Mixed DL Workloads on Chiplet-Based Accelerators	Arnav Shukla#420/0882;Harsh Sharma#;Srikant Bharadwaj#232/0137;Vinayak Abrol#136/4698;Sujay Deb#61/8572	https://spice.cs.umd.edu/2025/index.html
+2025	paper	MPI-over-CXL: Enhancing Communication Efficiency in Distributed HPC Systems	Miryeong Kwon#188/9926;Donghyun Gouk#225/1021;Hyein Woo#409/9538;Junhee Kim#84/2889;Jinwoo Baek#21/6063;Kyungkuk Nam#410/4109;Sangyoon Ji#410/4046;Jiseon Kim#252/5192;Hanyeoreum Bae#309/4533;Junhyeok Jang#255/6053;Hyunwoo You#410/4564;Junseok Moon#408/6053;Myoungsoo Jung#115/6279	https://spice.cs.umd.edu/2025/index.html
+2025	invited	The Compression Trinity: Navigating Sparsity, Quantization, and Low-Rank Approaches in Transformers	Amir Yazdanbakhsh#44/8745	https://spice.cs.umd.edu/2025/index.html
+2025	paper	FuseFlow: A Fusion-Centric Compilation Framework for Sparse Deep Learning on Streaming Dataflow	Rubens Lacouture#336/6494;Olivia Hsu#298/3557;Nathan Zhang#202/6677;Ritvik Sharma#283/0097;Marco Siracusa#243/1086;Fredrik Kjolstad#60/9656;Kunle Olukotun#o/KunleOlukotun	https://spice.cs.umd.edu/2025/index.html
+2025	paper	Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums	Jaeyeon Won#199/2833;Willow Ahrens#329/5497;Joel S. Emer#73/2231;Saman P. Amarasinghe#a/SPAmarasinghe	https://spice.cs.umd.edu/2025/index.html
+2025	paper	Zero-Overhead Sparsity Prediction for Dynamic Algorithm Selection in Deep Learning Models	Seungjun Lee#43/6770;Seungkwan Kang#290/9322;Miryeong Kwon#188/9926;Hyunkyu Choi#196/6088;Myoungsoo Jung#115/6279	https://spice.cs.umd.edu/2025/index.html
+2025	paper	Position-Adaptive Temporal Sparsity for KV Caches in Long-Context LLMs	Mahmoud Abumandour#427/3404;Alaa Alameldeen#419/7181	https://spice.cs.umd.edu/2025/index.html
+2025	paper	Fullex: A Full-dense Approach to Matrix Multiplication in Sparse Structures	Danial Farsi#;Mahdi Pazooki#;Parsa Bashari#;Hajar Falahati#165/8377;Negin Mahani#21/11071;Hakem Beitollahi#57/5665;Adrián Cristal#41/1128;Osman S. Unsal#79/1809	https://spice.cs.umd.edu/2025/index.html
+2026	session	Organizers		https://spice.cs.umd.edu/index.html
+2026	talk	Organizing committee	Bahar Asgari [organizer]#193/7332;Ramyad Hadidi [organizer]#199/7171;Antonino Tumeo [organizer]#53/3654;Ben Feinberg [organizer]#217/0635;Farzaneh Zokaee [organizer]#137/9186;Olivia Hsu [organizer]#298/3557;Prashant J. Nair [organizer]#159/0073;Helia Hosseini [organizer]#;Johnson Umeike [organizer]#350/2308	https://spice.cs.umd.edu/index.html
+2026	session	Programme		https://spice.cs.umd.edu/index.html
+2026	keynote	Speeding-Up Communication in Distributed Sparse Applications	Josep Torrellas#t/JosepTorrellas	https://spice.cs.umd.edu/index.html
+2026	invited	Architecture Research for DL Sparsity in the Large Model Era: Challenges and Opportunities	Po-An Tsai#160/0552	https://spice.cs.umd.edu/index.html
+2026	paper	Profiler-Gated Fusion of V:N:M Sparse Tensor-Core Kernels for By-Construction Non-Regressive CNN Speedups	Jayden Vap#;Peter Kogge#30/6540;Reem Shehayib#415/9073	https://spice.cs.umd.edu/index.html
+2026	paper	SpeedSparse: Exploiting Dense General Matrix Multiplication for Practical Sparse Neural Networks	Shreya Alladi#429/3265;Alberto Ros#82/3556;Alexandra Jimborean#66/10033	https://spice.cs.umd.edu/index.html
+2026	invited	Sparse LLM Inference through Algorithm–Compiler Co-Design	Maryam Mehri Dehnavi#132/8891	https://spice.cs.umd.edu/index.html
+2026	paper	Connectivity, Not Coordinates: Accelerating SpMM and High-Order Tensor Contractions via Graph Abstractions	Amir Ghazizadeh Ahsaei#364/0256;Fangzhou Ye#357/3601;Hao Zheng#31/6916-5	https://spice.cs.umd.edu/index.html
+2026	paper	Fractional-Exponent Floating-Point Numbers	Tianyun Zhang#181/7386;Franz Franchetti#53/6455	https://spice.cs.umd.edu/index.html
+2026	paper	Cross-Layer Execution under Sparsity: Joint Exploration of Fusion Depth and Spatial Granularity	Hajar Falahati#165/8377;Adrian Cristal#41/1128;Osman Sabri Unsal#79/1809	https://spice.cs.umd.edu/index.html
+2026	paper	SQuaRE: Sparsity-Quantization Resource-Efficient Optimization	Mehrshad Dehghani#;Nezam Rohbani#164/8041;Hamid Sarbazi-Azad#36/139;Adrian Cristal#41/1128;Osman Sabri Unsal#79/1809	https://spice.cs.umd.edu/index.html
+2026	paper	LATTIX: A Sparse Processing-In-Memory Accelerator for Speculative LLM Inference	Seungkwan Kang#290/9322;Hyungseok Ko#442/4852;Hyun Dong Lee#;Myoungsoo Jung#115/6279	https://spice.cs.umd.edu/index.html

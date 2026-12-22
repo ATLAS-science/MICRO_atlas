@@ -1,0 +1,5 @@
+# One row per edition of CAMS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2023	1	micro	October 28 - November 1, 2023	Toronto, ON, Canada	https://sarchlab.github.io/cams2023/
+2	2024	2	micro	November 2-6, 2024	Austin, TX, USA	https://sarchlab.org/cams24
+3	2025	3	micro	October 18-22, 2025	Seoul, Korea	https://sarchlab.org/cams25

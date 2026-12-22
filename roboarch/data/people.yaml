@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:alp-eren-yilmaz-dblpecgxcbcb, dblp: "426/2121"}
+  - {id: name:arijit-raychowdhury-dblpgaxeeea, dblp: "60/4440"}
+  - {id: name:bradley-denby-dblpccaxfdfh, dblp: "220/5357"}
+  - {id: name:brian-plancher-dblpcbaxjigh, dblp: "210/9867"}
+  - {id: name:christopher-batten-dblpcaxegab, dblp: "20/4601"}
+  - {id: name:derin-ozturk-dblpdejxfici, dblp: "349/5828"}
+  - {id: name:deval-shah-dblpcbhxajjh, dblp: "217/0997"}
+  - {id: name:dima-nikiforov-dblpdejxfafj, dblp: "349/5059"}
+  - {id: name:jinyeol-kim-dblpdgjxbjge, dblp: "369/1964"}
+  - {id: name:jongwon-oh-dblpdhaxbcgh, dblp: "370/1267"}
+  - {id: name:justin-ting-dblpbddxbdgc, dblp: "133/1362"}
+  - {id: name:lillian-pentecost-dblpbhexebih, dblp: "174/4187"}
+  - {id: name:mohamed-ibrahim-dblpcfcxiafh, dblp: "252/8057"}
+  - {id: name:mohammad-bakhshalipour-dblpcbcxbgfi, dblp: "212/1658"}
+  - {id: name:nick-cebry-dblpbgjxdchi, dblp: "169/3278"}
+  - {id: name:phillip-b-gibbons-dblpgxphillipbgibbons, dblp: "g/PhillipBGibbons"}
+  - {id: name:r-iris-bahar-dblpgixdici, dblp: "68/3828"}
+  - {id: name:radhika-ghosal-dblpcbexjica, dblp: "214/9820"}
+  - {id: name:raehyeong-kim-dblpdhaxbegd, dblp: "370/1463"}
+  - {id: name:sabrina-m-neuman-dblpbixbbegi, dblp: "18/11468"}
+  - {id: name:seah-kim-dblpchgxdeha, dblp: "276/3470"}
+  - {id: name:seung-eun-lee-dblpccxeiegyb, dblp: "22/4846-1"}
+  - {id: name:thomas-bourgeat-dblpbefxbgfc, dblp: "145/1652"}
+  - {id: name:tushar-krishna-dblpfaxcecb, dblp: "50/2421"}
+  - {id: name:vijay-janapa-reddi-dblpiixcgba, dblp: "88/2610"}
+  - {id: name:vivienne-sze-dblpejxdcaj, dblp: "49/3209"}
+  - {id: name:xuan-zhang-dblpdgxdbyb, dblp: "36/31-1"}
+  - {id: name:yang-zhao-dblpfaxcaicybd, dblp: "50/2082-13"}
+  - {id: name:yuhang-du-dblpejxjibj, dblp: "49/9819"}
+  - {id: name:yuhao-zhu-dblphcxidbeyb, dblp: "72/8314-1"}
+  - {id: name:zishen-wan-dblpcejxiaeh, dblp: "249/8047"}

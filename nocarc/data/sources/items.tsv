@@ -1,0 +1,174 @@
+# One row per programme item of NoCArc. Read by tools/import_items.py.
+year	kind	title	people	source
+2009	session	Organizers		https://www.nocarc.org/
+2009	talk	Organizing committee	Maurizio Palesi [organizer]#45/1025;Shashi Kumar [organizer]#68/5519	https://www.nocarc.org/
+2009	session	Papers		https://www.nocarc.org/
+2009	paper	Toward a science for future NoC design	Radu Marculescu#88/3494	https://dblp.org/db/conf/micro/
+2009	paper	Router microarchitecture and scalability of ring topology in on-chip networks	John Kim#39/6945-1;Hanjoon Kim#00/9135	https://dblp.org/db/conf/micro/
+2009	paper	Breaking adaptive multicast deadlock by virtual channel address/data FIFO decoupling	Ka-Ming Keung#08/1357;Akhilesh Tyagi#32/1851	https://dblp.org/db/conf/micro/
+2009	paper	Adaptive router architecture based on traffic behavior observability	Debora Matos#70/5033;Caroline Concatto#71/6401;Anelise Kologeski#45/8745;Luigi Carro#25/5214;Fernanda Lima Kastensmidt#l/FGdLimaKastensmidt;Altamiro Amadeu Susin#00/4529;Márcio Eduardo Kreutz#94/2009	https://dblp.org/db/conf/micro/
+2009	paper	Path-based, randomized, oblivious, minimal routing	Myong Hyon Cho#11/4393;Mieszko Lis#47/2451;Keun Sup Shim#07/7750;Michel A. Kinsy#73/7116;Srinivas Devadas#14/3973	https://dblp.org/db/conf/micro/
+2009	paper	Architecture design principles for the integration of synchronization interfaces into Network-on-Chip switches	Daniele Ludovici#35/597;Alessandro Strano#51/7939;Davide Bertozzi#48/5390	https://dblp.org/db/conf/micro/
+2009	paper	Yield enhancement by robust application-specific mapping on Network-on-Chips	A. Dutta Choudhury#138/9480;Gianluca Palermo#87/565;Cristina Silvano#86/903;Vittorio Zaccaria#82/5784	https://dblp.org/db/conf/micro/
+2009	paper	The era of many-modules SoC: revisiting the NoC mapping problem	Isask'har Walter#17/3876;Israel Cidon#58/2164;Avinoam Kolodny#k/AvinoamKolodny;Daniel Sigalov#35/9368	https://dblp.org/db/conf/micro/
+2009	paper	A performance evaluation of 2D-mesh, ring, and crossbar interconnects for chip multi-processors	Jesús Camacho Villanueva#138/9523;José Flich#87/1158;José Duato#76/2766;Hans Eberle#46/4152;Nils Gura#49/2203;Wladek Olesinski#84/4142	https://dblp.org/db/conf/micro/
+2009	paper	Segment gating for static energy reduction in Networks-on-Chip	Kyle C. Hale#138/9443;Boris Grot#78/50;Stephen W. Keckler#k/StephenWKeckler	https://dblp.org/db/conf/micro/
+2009	paper	System-level exploration of run-time clusterization for energy-efficient on-chip communication	Liang Guang#19/0;Ethiopia Nigussie#60/613;Hannu Tenhunen#68/5555	https://dblp.org/db/conf/micro/
+2009	paper	Hybrid wireless Network on Chip: a new paradigm in multi-core design	Partha Pratim Pande#17/7010;Amlan Ganguly#29/737;Kevin Chang#69/5103-2;Christof Teuscher#t/ChristofTeuscher	https://dblp.org/db/conf/micro/
+2009	paper	Scalable arbitration of partitioned bus interconnection networks in 3D-IC systems	Kelli Ireland#66/7960;Joseph Jezak#138/9048;Steven P. Levitan#82/5271;Donald M. Chiarulli#26/1312	https://dblp.org/db/conf/micro/
+2009	paper	Wire cost and communication analysis of self-assembled interconnect models for Networks-on-Chip	Christof Teuscher#t/ChristofTeuscher;Neha Parashar#120/2751;Mrugesh Mote#138/9522;Nolan Hergert#138/9360;Jonathan Aherne#138/9486	https://dblp.org/db/conf/micro/
+2010	session	Organizers		https://www.nocarc.org/
+2010	talk	Organizing committee	Maurizio Palesi [organizer]#45/1025;Shashi Kumar [organizer]#68/5519;Zhonghai Lu [organizer]#57/5135;Ümit Y. Ogras [organizer]#63/628	https://www.nocarc.org/
+2010	session	Papers		https://www.nocarc.org/
+2010	paper	Evolution of the server processor/platform architecture and the critical role of interconnect and future challenges	Ganapati Srinivasa#04/11098	https://dblp.org/db/conf/micro/
+2010	paper	Thread criticality support in on-chip networks	Yuho Jin#22/69;Ruisheng Wang#42/5211-1;Woojin Choi#57/2310;Timothy Mark Pinkston#10/2904	https://dblp.org/db/conf/micro/
+2010	paper	A reconfigurable fault-tolerant deflection routing algorithm based on reinforcement learning for network-on-chip	Chaochao Feng#98/9978;Zhonghai Lu#57/5135;Axel Jantsch#38/5744;Jinwen Li#45/1250;Minxuan Zhang#81/3147	https://dblp.org/db/conf/micro/
+2010	paper	Enabling dynamic and programmable QoS in SoCs	Daniele Mangano#30/4854;Giovanni Strano#09/6151	https://dblp.org/db/conf/micro/
+2010	paper	A monitoring system for NoCs	Leandro Fiorin#86/4319;Gianluca Palermo#87/565;Cristina Silvano#86/903	https://dblp.org/db/conf/micro/
+2010	paper	Netrace: dependency-driven trace-based network-on-chip simulation	Joel Hestness#60/3063;Boris Grot#78/50;Stephen W. Keckler#k/StephenWKeckler	https://dblp.org/db/conf/micro/
+2010	paper	Contrasting topologies for regular interconnection networks under the constraints of nanoscale silicon technology	Daniele Ludovici#35/597;Georgi Nedeltchev Gaydadjiev#g/GeorgiGaydadjiev;Francisco Gilabert Villamón#04/1366;María Engracia Gómez#18/79;Davide Bertozzi#48/5390	https://dblp.org/db/conf/micro/
+2010	paper	A framework for designing congestion-aware deterministic routing	Abbas Eslami Kiasari#25/2909;Axel Jantsch#38/5744;Zhonghai Lu#57/5135	https://dblp.org/db/conf/micro/
+2010	paper	An efficient energy- and bandwidth- aware mapping algorithm for regular NoC architecture	Saurabh Agrawal#92/9943;Dhawal Sant#138/9415;G. K. Sharma#78/5874	https://dblp.org/db/conf/micro/
+2010	paper	A variable-pipeline on-chip router optimized to traffic pattern	Yuto Hirata#44/11061;Hiroki Matsutani#60/6814;Michihiro Koibuchi#66/4132;Hideharu Amano#59/1558	https://dblp.org/db/conf/micro/
+2011	session	Organizers		https://www.nocarc.org/
+2011	talk	Organizing committee	Maurizio Palesi [organizer]#45/1025;Shashi Kumar [organizer]#68/5519	https://www.nocarc.org/
+2011	session	Papers		https://www.nocarc.org/
+2011	paper	Floodgate: application-driven flow control in network-on-chip for many-core architectures	Yoshi Shih-Chieh Huang#07/8313;Huan-Yu Liu#28/7868;Yuan-Ying Chang#63/9300;Chung-Ta King#k/ChungTaKing;Shau-Yin Tseng#25/1707	https://dblp.org/db/conf/micro/
+2011	paper	ROBUST: a new self-healing fault-tolerant NoC router	Jacques Henri Collet#73/5103;Ahmed Louri#17/5827;Vivek Tulsidas Bhat#138/9327;Pavan Poluri#65/8283	https://dblp.org/db/conf/micro/
+2011	paper	B2RAC: a physical express link addition methodology for network on chip	Jiajia Jiao#51/11301;Yuzhuo Fu#50/1476	https://dblp.org/db/conf/micro/
+2011	paper	BOFAR: buffer occupancy factor based adaptive router for mesh NoCs	John Jose#123/7042;J. Shiva Shankar#00/3751;K. V. Mahathi#123/7034;Damarla Kranthi Kumar#138/9059;Madhu Mutyam#m/MadhuMutyam	https://dblp.org/db/conf/micro/
+2011	paper	Floorplanning-aware design space exploration for application-specific hierarchical networks on-chip	Debora Matos#70/5033;Gianluca Palermo#87/565;Vittorio Zaccaria#82/5784;Cezar Reinbrecht#84/1043;Altamiro Amadeu Susin#00/4529;Cristina Silvano#86/903;Luigi Carro#25/5214	https://dblp.org/db/conf/micro/
+2011	paper	Contrasting multi-synchronous MPSoC design styles for fine-grained clock domain partitioning: the full-HD video playback case study	Hervé Tatenguem#117/6973;Daniele Ludovici#35/597;Alessandro Strano#51/7939;Davide Bertozzi#48/5390;Helmut Reinig#80/332	https://dblp.org/db/conf/micro/
+2011	paper	Selecting the optimal system: automated design of application-specific systems-on-chip	Oscar Almer#79/9143;Miles Gould#23/10928;Björn Franke#56/4341;Nigel P. Topham#38/4020	https://dblp.org/db/conf/micro/
+2011	paper	Partitioning and mapping on NoC-Based MPSoC: an energy consumption saving approach	Eduardo Antunes#15/11243;Alexandra Aguiar#87/7808;Sergio Johann Filho#12/927;Marcos Sartori#15/11242;Fabiano Hessel#33/5648;César A. M. Marcon#13/6510	https://dblp.org/db/conf/micro/
+2011	paper	Enhancing the security of time-division-multiplexing networks-on-chip through the use of multipath routing	Radu Andrei Stefan#143/9725;Kees Goossens#g/KeesGoossens	https://dblp.org/db/conf/micro/
+2011	paper	Dynamic clustering for distinct parallel programming models on NoC-based MPSoCs	Gustavo Girão#13/3554;Thiago Santini#129/7670;Flávio Rech Wagner#r/FlavioRechWagner	https://dblp.org/db/conf/micro/
+2012	session	Organizers		https://www.nocarc.org/
+2012	talk	Organizing committee	Maurizio Palesi [organizer]#45/1025;Terrence S. T. Mak [organizer]#46/5280	https://www.nocarc.org/
+2012	session	Papers		https://www.nocarc.org/
+2012	paper	Developing survival instincts in computing systems	Alex Yakovlev#83/4837	https://dblp.org/db/conf/micro/
+2012	paper	Network on metachip architectures	Ismo Hänninen#30/6165;Wayne Buckhanan#138/9061;Michael T. Niemier#62/3778;Gary H. Bernstein#91/3819	https://dblp.org/db/conf/micro/
+2012	paper	Surface wave communication system for on-chip and off-chip interconnects	Ammar Karkar#138/9162;Ra'ed Al-Dujaily#41/10052;Alex Yakovlev#83/4837;Kenneth Tong#92/10924;Terrence S. T. Mak#46/5280	https://dblp.org/db/conf/micro/
+2012	paper	A structural analysis of evolved complex networks-on-chip	Haera Chung#36/1278;Anusha Pai Asnodkar#138/9255;Christof Teuscher#t/ChristofTeuscher	https://dblp.org/db/conf/micro/
+2012	paper	Power efficiency of wavelength-routed optical NoC topologies for global connectivity of 3D multi-core processors	Luca Ramini#129/7560;Davide Bertozzi#48/5390	https://dblp.org/db/conf/micro/
+2012	paper	Deadlock-free and plane-balanced adaptive routing for 3D networks-on-chip	Nizar Dahir#30/10512;Ra'ed Al-Dujaily#41/10052;Alex Yakovlev#83/4837;Petros Missailidis#77/9850;Terrence S. T. Mak#46/5280	https://dblp.org/db/conf/micro/
+2012	paper	A high-efficiency low-cost heterogeneous 3D network-on-chip design	Thomas Canhao Xu#03/8405;Pasi Liljeberg#22/660;Juha Plosila#37/5831;Hannu Tenhunen#68/5555	https://dblp.org/db/conf/micro/
+2012	paper	Junction based routing: a scalable technique to support source routing in large NoC platforms	Shabnam Badri#138/9139;Rickard Holsmark#78/3841;Shashi Kumar#68/5519	https://dblp.org/db/conf/micro/
+2012	paper	Position-based weighted round-robin arbitration for equality of service in many-core network-on-chips	Hanmin Park#138/9331;Kiyoung Choi#53/2459	https://dblp.org/db/conf/micro/
+2012	paper	Variability-tolerant NoC link design	Eman Kamel Gawish#138/9226;M. Watheq El-Kharashi#17/914;Mohamed Fathy Abu-ElYazeed#76/9314	https://dblp.org/db/conf/micro/
+2012	paper	Low power flitwise routing in an unidirectional torus with minimal buffering	Jörg Mische#04/655;Theo Ungerer#u/TheoUngerer	https://dblp.org/db/conf/micro/
+2013	session	Organizers		https://www.nocarc.org/
+2013	talk	Organizing committee	Maurizio Palesi [organizer]#45/1025;Terrence S. T. Mak [organizer]#46/5280;Masoud Daneshtalab [organizer]#53/771	https://www.nocarc.org/
+2013	session	Papers		https://www.nocarc.org/
+2013	paper	Millimeter (mm)-wave wireless NoC as interconnection backbone for multicore chips: promises and challenges	Partha Pratim Pande#17/7010	https://dblp.org/db/conf/micro/
+2013	paper	LEF: long edge first routing for two-dimensional mesh network on chip	Ryosuke Sasakawa#90/10871;Kenji Kise#00/3787	https://dblp.org/db/conf/micro/
+2013	paper	User satisfaction aware routing decisions in NOC	Swamy D. Ponpandi#42/10300;Akhilesh Tyagi#32/1851	https://dblp.org/db/conf/micro/
+2013	paper	On multicast for dynamic and irregular on-chip networks using dynamic programming method	Wen Zong#138/9537;Xiaohang Wang#13/4318-1;Terrence S. T. Mak#46/5280	https://dblp.org/db/conf/micro/
+2013	paper	Towards optimal adaptive routing in 3D NoC with limited vertical bandwidth	Gunhee Lee#18/3078;Jinho Lee#62/757-1;Kiyoung Choi#53/2459	https://dblp.org/db/conf/micro/
+2013	paper	On heterogeneous network-on-chip design based on constraint programming	Ayhan Demiriz#21/6307;Nader Bagherzadeh#27/6919	https://dblp.org/db/conf/micro/
+2013	paper	Design space exploration for streaming applications on multiprocessors with guaranteed service NoC	Usman Mazhar Mirza#138/9370;Flavius Gruian#63/6577;Krzysztof Kuchcinski#78/1283	https://dblp.org/db/conf/micro/
+2013	paper	Costs and benefits of flexibility in spatial division circuit switched networks-on-chip	Ahsen Ejaz#138/9084;Axel Jantsch#38/5744	https://dblp.org/db/conf/micro/
+2013	paper	Empirical and theoretical lower bounds on energy consumption for networks on chip	George B. P. Bezerra#45/6338;Dorian C. Arnold#27/4450;Stephanie Forrest#24/2144	https://dblp.org/db/conf/micro/
+2013	paper	Exploiting emerging technologies for nanoscale photonic networks-on-chip	Jun Pang#p/JunPang;Christopher Dwyer#68/2321;Alvin R. Lebeck#l/ARLebeck	https://dblp.org/db/conf/micro/
+2013	paper	A first effort for a distributed segment-based approach on self-assembled nano networks	Vincenzo Catania#12/529;Andrea Mineo#135/7892;Salvatore Monteleone#119/9556;Davide Patti#97/589	https://dblp.org/db/conf/micro/
+2013	paper	Modeling and analyzing timing faults in transaction level SystemC programs	Reza Hajisheykhi#58/7584;Ali Ebnenasir#21/4670;Sandeep S. Kulkarni#k/SandeepSKulkarni	https://dblp.org/db/conf/micro/
+2014	session	Organizers		https://www.nocarc.org/
+2014	talk	Organizing committee	Farhad Mehdipour [organizer]#89/6921;Giorgos Dimitrakopoulos [organizer]#56/3817	https://www.nocarc.org/
+2014	session	Papers		https://www.nocarc.org/
+2014	paper	Link Bandwidth Aware Backtracking Based Dynamic Task Mapping in NoC based MPSoCs	Changlin Chen#123/8925;Sorin Cotofana#c/SorinCotofana	https://dblp.org/db/conf/micro/
+2014	paper	Guaranteed Services of the NoC of a Manycore Processor	Benoît Dupont de Dinechin#47/6611;Yves Durand#27/5990;Duco van Amstel#144/4822;Alexandre Ghiti#160/0464	https://dblp.org/db/conf/micro/
+2014	paper	Tree-Mesh Heterogeneous Topology for Low-Latency NoC	Sungju Han#160/0504;Jinho Lee#62/757-1;Kiyoung Choi#53/2459	https://dblp.org/db/conf/micro/
+2014	paper	The Connection-Then-Credit Flow Control Protocol for Networks-On-Chips: Implementation Trade-offs	Mohamed Sallam#64/7705;M. Watheq El-Kharashi#17/914;Mohamed Dessouky#43/944	https://dblp.org/db/conf/micro/
+2014	paper	An Energy Efficient Load Balancing Selection Strategy for Adaptive NoC Routers	John Jose#123/7042;Bivil M. Jacob#160/0505;Hashim P. Kamal#160/0445	https://dblp.org/db/conf/micro/
+2014	paper	On RTL to TLM Abstraction to Benefit Simulation Performance and Modeling Productivity in NoC Design Exploration	Sven Alexander Horsinka#160/0471;Rolf Meyer#80/3831;Jan Wagner#137/9863;Rainer Buchty#51/6463;Mladen Berekovic#b/MladenBerekovic	https://dblp.org/db/conf/micro/
+2014	paper	OpenSoC Fabric: On-Chip Network Generator: Using Chisel to Generate a Parameterizable On-Chip Interconnect Fabric	Farzad Fatollahi-Fard#160/0516;David Donofrio#45/7583;George Michelogiannakis#27/203;John Shalf#40/2197	https://dblp.org/db/conf/micro/
+2014	paper	Evaluating the Feasibility of Wireless Networks-on-Chip Enabled by Graphene	Sergi Abadal#23/10801;Albert Mestres#157/0229;Mario Iannazzo#160/0466;Josep Solé-Pareta#49/3767;Eduard Alarcón#28/6172;Albert Cabellos-Aparicio#42/2223	https://dblp.org/db/conf/micro/
+2014	paper	A Novel Partitioning Algorithm for Optimizing Neuron-to-Neuron Pathways through NoC in BMI	Jim Ng#160/0449;Terrence S. T. Mak#46/5280	https://dblp.org/db/conf/micro/
+2015	session	Organizers		https://www.nocarc.org/
+2015	talk	Organizing committee	Masoumeh Ebrahimi [organizer]#74/7355;Riccardo Locatelli [organizer]#15/6022	https://www.nocarc.org/
+2015	session	Papers		https://www.nocarc.org/
+2015	paper	Rethinking Memory System Design (along with Interconnects)	Onur Mutlu#m/OnurMutlu	https://dblp.org/db/conf/micro/
+2015	paper	System-Level Analysis of Network Interfaces for Hierarchical MPSoCs	Johannes Ax#116/1083;Gregor Sievers#92/8380;Martin Flasskamp#155/7495;Wayne Kelly#38/1711;Thorsten Jungeblut#00/8121;Mario Porrmann#37/4663	https://dblp.org/db/conf/micro/
+2015	paper	A Low-Latency and High-Throughput Multiple-Level Arbitration Scheme Supporting Quality-of-Service in Optical On-chip Network	Jie Jian#68/2777;Mingche Lai#175/0538;Liquan Xiao#16/1442	https://dblp.org/db/conf/micro/
+2015	paper	Design of TSV-Sharing Topologies for Cost-Effective 3D Networks-on-Chip	Poona Bahrebar#18/9259;Dirk Stroobandt#14/2499	https://dblp.org/db/conf/micro/
+2015	paper	NoCVision: A Network-on-Chip Dynamic Visualization Solution	Vaibhav Gogte#175/0549;Doowon Lee#14/7198;Ritesh Parikh#06/7689;Valeria Bertacco#51/4859	https://dblp.org/db/conf/micro/
+2015	paper	Task mapping and communication routing model for minimizing power consumption in multi-cores	Sergiu Carpov#57/8724	https://dblp.org/db/conf/micro/
+2015	paper	Automated Power and Latency Management in Heterogeneous 3D NoCs	Awet Yemane Weldezion#33/7939;Masoumeh Ebrahimi#74/7355;Masoud Daneshtalab#53/771;Hannu Tenhunen#68/5555	https://dblp.org/db/conf/micro/
+2015	paper	Methodology to verify, debug and evaluate performances of NoC based interconnects	Patrick Oury#175/0540;Nick Heaton#158/5806;Stewart Penman#175/0541	https://dblp.org/db/conf/micro/
+2016	session	Papers		https://www.nocarc.org/
+2016	paper	Extending Gem5-Garnet for Efficient and Accurate Trace-driven NoC Simulation	Ren-Min Li#192/6654;Chung-Ta King#k/ChungTaKing;Bhaskar Das#67/4163	https://dblp.org/db/conf/micro/
+2016	paper	Improved Flow Control for Minimal Fully Adaptive Routing in 2D Mesh NoC	Alireza Monemi#132/2980;Chia Yee Ooi#32/4223;Muhammad Nadzir Marsono#44/4018;Maurizio Palesi#45/1025	https://dblp.org/db/conf/micro/
+2016	paper	Reconfigurable Links for Self-Timed On-Chip Communication	Shomit Das#15/7539;Greg Sadowski#135/8456	https://dblp.org/db/conf/micro/
+2016	paper	A MAC protocol for Reliable Broadcast Communications in Wireless Network-on-Chip	Albert Mestres#157/0229;Sergi Abadal#23/10801;Josep Torrellas#t/JosepTorrellas;Eduard Alarcón#28/6172;Albert Cabellos-Aparicio#42/2223	https://dblp.org/db/conf/micro/
+2016	paper	On Improving the Performance of Hybrid Wired-Wireless Network-on-Chip Architectures	Wen Zong#138/9537;Michael Opoku Agyeman#82/9609	https://dblp.org/db/conf/micro/
+2016	paper	Thermal-Aware Adaptive Fault-Tolerant Routing for Hybrid Photonic-Electronic NoC	Mo Yang#91/7667;Paul Ampadu#33/5010	https://dblp.org/db/conf/micro/
+2016	paper	UCA: An Energy-efficient Hybrid Uncore Architecture in 3D Chip-Multiprocessors to minimize crosstalk	Pooneh Safayenikoo#192/6820;Arghavan Asad#01/7647;Kaamran Raahemifar#27/338;Mahmood Fathy#84/299	https://dblp.org/db/conf/micro/
+2016	paper	Reliability-Aware Task Scheduling using Clustered Replication for Multi-core Real-Time systems	Alireza Namazi#58/7554;Meisam Abdollahi#62/9944;Saeed Safari#26/4851;Siamak Mohammadi#00/1192;Masoud Daneshtalab#53/771	https://dblp.org/db/conf/micro/
+2017	session	Organizers		https://www.nocarc.org/
+2017	talk	Organizing committee	Susanna Spinsante [organizer]#81/3887;Grazia Iadarola [organizer]#249/4785	https://www.nocarc.org/
+2017	session	Papers		https://www.nocarc.org/
+2017	paper	Lightweight Emulation of Virtual Channels using Swaps	Mayank Parasar#194/3017;Tushar Krishna#50/2421	https://dblp.org/db/conf/micro/
+2017	paper	On Error Injection for NoC Platforms: A UVM-based Practical Case Study	Sameh El-Ashry#141/5031;Hala Ibrahim#194/7924;Moamen A. Ibrahem#204/9256;Mostafa Khamis#194/7929;Ahmed Shalaby#42/10697;Mohamed Abdelsalam#123/8927;M. Watheq El-Kharashi#17/914	https://dblp.org/db/conf/micro/
+2017	paper	Intra-chip Wireless Interconnect: The Road Ahead	Amlan Ganguly#29/737;Naseef Mansoor#136/8526;Md Shahriar Shamim#145/7525;M. Meraj Ahmed#206/7324;Rounak Singh Narde#194/8702;Abhishek Vashist#218/2162;Jayanti Venkataraman#38/7034	https://dblp.org/db/conf/micro/
+2017	paper	An Efficient Self-Routing and Non-Blocking Interconnection Network on Chip	Tripti Jain#130/1996;Klaus Schneider#180/3233-1;Ankesh Jain#16/10352	https://dblp.org/db/conf/micro/
+2017	paper	Improving Scalability in Thermally Resilient Hybrid Photonic-Electronic NoCs	Keyvan Ramezanpour#04/10063;Xingye Liu#218/1987;Paul Ampadu#33/5010	https://dblp.org/db/conf/micro/
+2017	paper	Thermal/Traffic Mutual-Coupling Co-simulation Platform for 3D Network-on-Chip (NoC) Designs	An-Yeu Andy Wu#94/2234;Kun-Chih Jimmy Chen#16/7595;Chih-Hao Chao#17/896	https://dblp.org/db/conf/micro/
+2017	paper	Performance Evaluation of Mesh-based 3D NoCs	Jesus Gardea#218/2209;Yuho Jin#22/69;Abdel-Hameed A. Badawy#86/6737;Jonathan E. Cook#52/4021	https://dblp.org/db/conf/micro/
+2017	paper	Modeling and Validation of a Mixed-Criticality NoC Router Using the IF Language	Mourad Dridi#173/8972;Mounir Lallali#36/5296;Stéphane Rubini#56/4743;Frank Singhoff#17/6957;Jean-Philippe Diguet#07/493	https://dblp.org/db/conf/micro/
+2017	paper	Game-based Congestion-aware Adaptive Routing (GCAR) for Proactive Thermal-aware 3D Network-on-Chip Systems	Kun-Chih Jimmy Chen#16/7595	https://dblp.org/db/conf/micro/
+2017	paper	Feed-Forward Routing for the Wormhole Switching Network-on-Chip of the Kalray MPPA2 Processor	Benoît Dupont de Dinechin#47/6611;Amaury Graillat#218/1111	https://dblp.org/db/conf/micro/
+2018	session	Papers		https://www.nocarc.org/
+2018	paper	3D MAX: A Maximally Adaptive Routing Method for VC-less 3D Mesh-based Networks-on-Chip	Poona Bahrebar#18/9259;Dirk Stroobandt#14/2499	https://dblp.org/db/conf/micro/
+2018	paper	NN-Noxim: High-Level Cycle-Accurate NoC-based Neural Networks Simulator	Kun-Chih Jimmy Chen#16/7595;Ting-Yi Wang#230/6833	https://dblp.org/db/conf/micro/
+2018	paper	Codesign of energy and resource efficient contention-free Network-on Chip for real-time embedded systems	Stanislaw Deniziak#77/5407;Robert Tomaszewski#26/2504	https://dblp.org/db/conf/micro/
+2018	paper	Keynote Talk: 3D Core-based SoC Testing for Low Power and TSV Count Minimization	Shih-Hsu Huang#33/4837	https://dblp.org/db/conf/micro/
+2018	paper	Hierarchical and Dependency-Aware Task Mapping for NoC-based Systems	Chun-Hsian Huang#45/4118;Ching-Yen Chen#230/6835;Hung-Yu Huang#180/5177	https://dblp.org/db/conf/micro/
+2018	paper	A Configurable RISC-V for NoC-Based MPSoCs: A Framework for Hardware Emulation	Mostafa Khamis#194/7929;Sameh El-Ashry#141/5031;Ahmed Shalaby#42/10697;Mohamed Abdelsalam#123/8927;M. Watheq El-Kharashi#17/914	https://dblp.org/db/conf/micro/
+2018	paper	Value-Based Deep Learning Hardware Acceleration	Andreas Moshovos#m/AndreasMoshovos	https://dblp.org/db/conf/micro/
+2018	paper	LRTM: Life-time and Reliability-aware Task Mapping Approach for Heterogeneous Multi-core Systems	Alireza Namazi#58/7554;Meisam Abdollahi#62/9944;Saeed Safari#26/4851;Siamak Mohammadi#00/1192;Masoud Daneshtalab#53/771	https://dblp.org/db/conf/micro/
+2018	paper	Efficient Router Bypass via Hybrid Flow Control	Ivan Perez#230/6834;Enrique Vallejo#63/6915-1;Ramón Beivide#24/5270	https://dblp.org/db/conf/micro/
+2018	paper	Fault Adaptive Routing in Metasurface Controller Networks	Taqwa Saeed#182/6403;Constantinos Skitsas#228/8067;Dimitrios Kouzapas#40/8244;Marios Lestas#62/5789;Vassos Soteriou#32/2757;Anna Philippou#75/3000;Sergi Abadal#23/10801;Christos Liaskos#31/8282;Loukas Petrou#54/1341;Julius Georgiou#87/6588;Andreas Pitsillides#37/2147	https://dblp.org/db/conf/micro/
+2018	paper	A General, Fault tolerant, Adaptive, Deadlock-free Routing Protocol for Network-on-chip	Pieter Stroobant#225/7625;Sergi Abadal#23/10801;Wouter Tavernier#24/7459;Eduard Alarcón#28/6172;Didier Colle#78/6705;Mario Pickavet#47/6293	https://dblp.org/db/conf/micro/
+2019	session	Organizers		https://www.nocarc.org/
+2019	talk	Organizing committee	Kun-Chih Jimmy Chen [organizer]#16/7595;Sergi Abadal [organizer]#23/10801;Salvatore Monteleone [organizer]#119/9556	https://www.nocarc.org/
+2019	session	Papers		https://www.nocarc.org/
+2019	paper	On-chip wireless interconnect paradigm	Baris Taskin#90/4900	https://dblp.org/db/conf/micro/
+2019	paper	Compute cache for data parallel acceleration	Reetu Das#41/1231	https://dblp.org/db/conf/micro/
+2019	paper	Challenges and opportunities of wireless network-on-chip for manycore architectures	Antonio Franques#163/6108	https://dblp.org/db/conf/micro/
+2019	paper	Asymmetric routing in 3D NoC using interleaved edge routers	Rose George Kunthara#240/4827;Rekha K. James#46/1819;Simi Zerine Sleeba#145/7519;John Jose#123/7042	https://dblp.org/db/conf/micro/
+2019	paper	Research problems and opportunities in NoC-based side channel attacks and defenses: lessons learned from cache-based side channels	Mengjia Yan#137/0590	https://dblp.org/db/conf/micro/
+2019	paper	A communication-centric approach for designing flexible DNN accelerators	Tushar Krishna#50/2421	https://dblp.org/db/conf/micro/
+2019	paper	Your hardware is all wired up!: attacking network-on-chips via crosstalk channel	Ahmad Patooghy#25/5234;Maral Filvan Torkaman#252/4837;Mehdi Elahi#94/5701	https://dblp.org/db/conf/micro/
+2019	paper	S4NOC: a minimalistic network-on-chip for real-time multicores	Martin Schoeberl#29/3006;Luca Pezzarossa#184/5248;Jens Sparsø#42/2580	https://dblp.org/db/conf/micro/
+2019	paper	Scalability analysis of optical Beneš networks based on thermally/electrically tuned Mach-Zehnder interferometers	Markos Kynigos#223/9659;Jose Antonio Pascual#77/6767;Javier Navaridas#66/5660;Mikel Luján#32/3102;John Goodacre#18/4702-1	https://dblp.org/db/conf/micro/
+2019	paper	Dynamic and scalable runtime block-based multicast routing for networks on chips	Nidhi Anantharajaiah#179/4347;Fabian Kempf#06/2582;Leonard Masing#84/9991;Fabian Marc Lesniak#169/2391;Jürgen Becker#b/JurgenBecker	https://dblp.org/db/conf/micro/
+2019	paper	Virtual circuit switch based orderly delivery of packets in adaptive NoC routing	Tuhin Subhra Das#116/4699;Prasun Ghosal#88/5404;Navonil Chatterjee#116/4849	https://dblp.org/db/conf/micro/
+2019	paper	Study on logic-based routing for 3D NOCs	Minghua Tang#35/1725;Maurizio Palesi#45/1025	https://dblp.org/db/conf/micro/
+2021	session	Organizers		https://sites.google.com/view/nocarc2021/
+2021	talk	Organizing committee	Amlan Ganguly [organizer]#29/737;Salvatore Monteleone [organizer]#119/9556;Diana Göhringer [organizer]#13/2844;Cristinel Ababei [organizer]#82/4856	https://sites.google.com/view/nocarc2021/
+2021	session	Programme		https://sites.google.com/view/nocarc2021/
+2021	keynote	Reconfigurable Wireless Multi-chiplet Networking: A "Transformer" to Exascale AI Chips	Danella Zhao#11/6855	https://sites.google.com/view/nocarc2021/
+2021	keynote	Light Speed Deep Learning in Manycore Network-on-Chip Platforms	Sudeep Pasricha#68/2349	https://sites.google.com/view/nocarc2021/
+2021	panel	Machine Learning and Networks on Chip	Diana Göhringer [moderator]#13/2844;Cristinel Ababei [moderator]#82/4856;Davide Bertozzi [panelist]#48/5390;Sujay Deb [panelist]#61/8572;Masoumeh Ebrahimi [panelist]#74/7355;Prabhat Mishra [panelist]#m/PrabhatMishra	https://sites.google.com/view/nocarc2021/
+2021	session	Papers		https://sites.google.com/view/nocarc2021/
+2021	paper	A scalable NoC topology targeting network performance	Avik Bose#151/4571;Prasun Ghosal#88/5404	https://dblp.org/db/conf/micro/
+2021	paper	Dead flit attack on NoC by hardware trojan and its impact analysis	Mohammad Humam Khan#306/9992;Ruchika Gupta#32/8009;John Jose#123/7042;Sukumar Nandi#20/4077	https://dblp.org/db/conf/micro/
+2021	paper	Performance analysis of application-specific instruction-set routers in networks-on-chip	Jens Rettkowski#159/2575;Julian Haase#32/9396;Sven Primus#306/9986;Michael Hübner#56/2900;Diana Göhringer#13/2844	https://dblp.org/db/conf/micro/
+2021	paper	Loopback strategy for in-vehicle network processing in automotive gateway network on chip	Angela Gonzalez Mariño#295/2362;Francesc Fons#79/2340;Haigang Zhang#26/1931;Juan-Manuel Moreno Aróstegui#90/4815	https://dblp.org/db/conf/micro/
+2021	paper	Machine learning for design and optimization challenges in multi/many-core network-on-chip	Md Farhadur Reza#179/7921	https://dblp.org/db/conf/micro/
+2023	session	Organizers		https://sites.google.com/view/nocarc2023/
+2023	talk	Organizing committee	Poona Bahrebar [organizer]#18/9259;Abhijit Das [organizer]#73/1871-2;Md Farhadur Reza [organizer]#179/7921	https://sites.google.com/view/nocarc2023/
+2023	session	Papers		https://sites.google.com/view/nocarc2023/
+2023	paper	Disintegrating Manycores: Which Applications Lose and Why?	Isidor R. Brkic#359/2516;Mark C. Jeffrey#38/7914	https://dblp.org/db/conf/micro/
+2023	paper	Network-On-Chip Performance Evaluation by Synchronous Circuit Simulation	Leon Werner#359/2517;Julius Roob#322/4184;Klaus Schneider#180/3233-1	https://dblp.org/db/conf/micro/
+2023	paper	TRINE: A Tree-Based Silicon Photonic Interposer Network for Energy-Efficient 2.5D Machine Learning Acceleration	Ebadollah Taheri#188/5347;Mohammad Amin Mahdian#359/2515;Sudeep Pasricha#68/2349;Mahdi Nikdast#07/8314	https://dblp.org/db/conf/micro/
+2023	paper	NoxyGen: A Network-On-Chip RTL Generator and Validation Tool	Madhur Kumar#329/9732;Deepank Grover#359/2514;Tarun Sharma#28/6106;Sujay Deb#61/8572	https://dblp.org/db/conf/micro/
+2023	paper	OpenPiton Optimizations Towards High Performance Manycores	Neiel Leyva#280/2385;Alireza Monemi#132/2980;Noelia Oliete-Escuín#359/2518;Guillem López-Paradís#280/2104;Xabier Abancens#355/2128;Jonathan Balkind#157/2812;Enrique Vallejo#63/6915-1;Miquel Moretó#80/1904;Lluc Alvarez#06/2988	https://dblp.org/db/conf/micro/
+2023	paper	Interconnect Fabrics for Multi-Core Quantum Processors: A Context Analysis	Pau Escofet#356/9946;Sahar Ben Rached#357/0188;Santiago Rodrigo#274/7375;Carmen G. Almudéver#118/7680;Eduard Alarcón#28/6172;Sergi Abadal#23/10801	https://dblp.org/db/conf/micro/
+2023	paper	OCRA: An Oblivious Congested Region Avoiding Routing Algorithm for 3D NoCs	Maede Safari#228/9006;Nezam Rohbani#164/8041;Mohammad Arman Soleimani#327/2113;Hamid Sarbazi-Azad#36/139	https://dblp.org/db/conf/micro/
+2023	paper	ASDR: An Application-Specific Deadlock-Free Routing for Chiplet-Based Systems	Yaoyao Ye#55/7960;Zixuan Liu#254/3346;Jungan Liu#353/2931;Li Jiang#45/4954-2	https://dblp.org/db/conf/micro/
+2024	session	Organizers		https://www.nocarc.org/
+2024	talk	Organizing committee	Abhijit Das [organizer]#73/1871-2;Md Farhadur Reza [organizer]#179/7921;José L. Abellán [organizer]#05/5416;Alireza Monemi [organizer]#132/2980	https://www.nocarc.org/
+2024	session	Programme		https://www.nocarc.org/
+2024	keynote	Rethinking Network Fabric Architectures for Distributed AI/ML Platforms	Tushar Krishna#50/2421	https://www.nocarc.org/
+2024	keynote	Opportunity NoCs: Forging New Paths for NoC	John Kim#39/6945-1	https://www.nocarc.org/

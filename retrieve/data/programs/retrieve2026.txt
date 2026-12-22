@@ -1,0 +1,12 @@
+# RETRIEVE 2026 (1st RETRIEVE), held with MICRO 2026
+# source: https://research.ece.cornell.edu/retrieve/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mohammad Alian {Mohammad Alian Dblpbibxihhg} [organizer]; José F. Martínez {José F. Martínez Dblpmxjfmartinez} [organizer]; Jinkwon Kim {Jinkwon Kim Dblpcbbxbagc} [organizer]
+@session Programme | 
+@keynote The Cloud-Native Era: Architecture–System Co-Design's Time Has Come | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+Characterizing and Exploiting Dense Retrieval on High Bandwidth Flash | Seoyoung Ko {Seoyoung Ko Dblpcihxgfbj}; Wanju Doh {Wanju Doh Dblpcjjxhgje}; Dongho Choi; Sungmin Yun {Sungmin Yun Dblpbhexgdaiyb}; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}
+Playmaker: Socket-Aware Page Allocation for Bandwidth Scaling in CXL Memory Systems | Jaehyeok Ryu {Jaehyeok Ryu Dblpeahxeedh}; Rakie Kim {Rakie Kim Dblpbbixcdih}; Sungsu Ahn {Sungsu Ahn Dblpedaxghag}; Wonjung Jeong {Wonjung Jeong Dblpedaxgicd}; Kyungbin Kim {Kyungbin Kim Dblpedaxgfcb}; Yunjeong Mun {Yunjeong Mun Dblpeaexhedi}; Honggyu Kim {Honggyu Kim Dblphdxiabh}; Woosuk Chung {Woosuk Chung Dblpcccxdfhj}; Yunho Oh {Yunho Oh Dblpbcixgheb}
+FlowIVF: Restructuring ANN Search for Spatial Dataflow Accelerators | Seongkyu Lee {Seongkyu Lee Dblpbcdxecja}; Gangmin Lee {Gangmin Lee Dblpedexcibb}; Sue Moon {Sue Moon Dblpmxsuebmoon}; Gyuyeong Kim {Gyuyeong Kim Dblpgfxbabdh}
+@keynote Filtered Vector Search: State of the Art and Open Challenges | Yannis Chronis {Yannis Chronis Dblpbhgxejjb}
+Exploring Predicate-Agnostic Search on cuVS CAGRA | Nam Anh Dang {Nam Anh Dang Dblpdjexiibd}; Ben Landrum {Ben Landrum Dblpdghxhbag}; Ken Birman {Ken Birman Dblpbxkpbirman}; Jianguo Wang {Jianguo Wang Dblpgexbahbyb}

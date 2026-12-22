@@ -1,0 +1,16 @@
+# NoCArc 2017 (10th NoCArc), held with MICRO 2017
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Susanna Spinsante {Susanna Spinsante Dblpibxdiih} [organizer]; Grazia Iadarola {Grazia Iadarola Dblpcejxehif} [organizer]
+@session Papers | 
+Lightweight Emulation of Virtual Channels using Swaps | Mayank Parasar {Mayank Parasar Dblpbjexdabh}; Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+On Error Injection for NoC Platforms: A UVM-based Practical Case Study | Sameh El-Ashry {Sameh El-Ashry Dblpbebxfadb}; Hala Ibrahim {Hala Ibrahim Dblpbjexhjce}; Moamen A. Ibrahem {Moamen A. Ibrahem Dblpcaexjcfg}; Mostafa Khamis {Mostafa Khamis Dblpbjexhjcj}; Ahmed Shalaby {Ahmed Shalaby Dblpecxbagjh}; Mohamed Abdelsalam {Mohamed Abdelsalam Dblpbcdxijch}; M. Watheq El-Kharashi {M. Watheq El-Kharashi Dblpbhxjbe}
+Intra-chip Wireless Interconnect: The Road Ahead | Amlan Ganguly {Amlan Ganguly Dblpcjxhdh}; Naseef Mansoor {Naseef Mansoor Dblpbdgxifcg}; Md Shahriar Shamim {Md Shahriar Shamim Dblpbefxhfcf}; M. Meraj Ahmed {M. Meraj Ahmed Dblpcagxhdce}; Rounak Singh Narde {Rounak Singh Narde Dblpbjexihac}; Abhishek Vashist {Abhishek Vashist Dblpcbixcbgc}; Jayanti Venkataraman {Jayanti Venkataraman Dblpdixhade}
+An Efficient Self-Routing and Non-Blocking Interconnection Network on Chip | Tripti Jain {Tripti Jain Dblpbdaxbjjg}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}; Ankesh Jain {Ankesh Jain Dblpbgxbadfc}
+Improving Scalability in Thermally Resilient Hybrid Photonic-Electronic NoCs | Keyvan Ramezanpour {Keyvan Ramezanpour Dblpaexbaagd}; Xingye Liu {Xingye Liu Dblpcbixbjih}; Paul Ampadu {Paul Ampadu Dblpddxfaba}
+Thermal/Traffic Mutual-Coupling Co-simulation Platform for 3D Network-on-Chip (NoC) Designs | An-Yeu Andy Wu {An-Yeu Andy Wu Dblpjexccde}; Kun-Chih Jimmy Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}; Chih-Hao Chao {Chih-Hao Chao Dblpbhxijg}
+Performance Evaluation of Mesh-based 3D NoCs | Jesus Gardea {Jesus Gardea Dblpcbixccaj}; Yuho Jin {Yuho Jin Dblpccxgj}; Abdel-Hameed A. Badawy {Abdel-Hameed A. Badawy Dblpigxghdh}; Jonathan E. Cook {Jonathan E. Cook Dblpfcxeacb}
+Modeling and Validation of a Mixed-Criticality NoC Router Using the IF Language | Mourad Dridi {Mourad Dridi Dblpbhdxijhc}; Mounir Lallali {Mounir Lallali Dblpdgxfcjg}; Stéphane Rubini {Stéphane Rubini Dblpfgxehed}; Frank Singhoff {Frank Singhoff Dblpbhxgjfh}; Jean-Philippe Diguet {Jean-Philippe Diguet Dblpahxejd}
+Game-based Congestion-aware Adaptive Routing (GCAR) for Proactive Thermal-aware 3D Network-on-Chip Systems | Kun-Chih Jimmy Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}
+Feed-Forward Routing for the Wormhole Switching Network-on-Chip of the Kalray MPPA2 Processor | Benoît Dupont de Dinechin {Benoît Dupont de Dinechin Dblpehxggbb}; Amaury Graillat {Amaury Graillat Dblpcbixbbbb}

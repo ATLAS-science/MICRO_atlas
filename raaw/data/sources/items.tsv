@@ -1,0 +1,10 @@
+# One row per programme item of RAAW. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	session	Organizers		http://www.microarch.org/micro39/
+2006	talk	Organizing committee	Aneesh Aggarwal [organizer]#72/4182;Pradip Bose [organizer]#21/4612;Mohamed Zahran [organizer]#z/MMZahran	http://www.microarch.org/micro39/
+2006	session	Programme		http://www.microarch.org/micro39/
+2006	keynote	Adaptive Multi-threaded Microprocessors	David H. Albonesi#44/1649	http://www.microarch.org/micro39/
+2006	paper	Mapping Streaming Architectures on Reconfigurable Platforms	Nikolaos Bellas#01/5833;Sek M. Chai#00/257;Malcolm Dwyer#72/6281;Dan Linzmeier#59/5366	http://www.microarch.org/micro39/
+2006	paper	Custom Code Generation for Soft Processors	Martin Labrecque#94/4954;Peter Yiannacouras#61/3852;J. Gregory Steffan#s/JGregorySteffan	http://www.microarch.org/micro39/
+2006	paper	Improving Instruction Level Parallelism through Reconfigurable Units in Superscalar Processors	Tameesh Suri#68/1376	http://www.microarch.org/micro39/
+2006	paper	Architectural Contesting: Exposing and Exploiting Temperamental Behavior	Hashem Hashemi Najaf-abadi#71/5049;Eric Rotenberg#87/6036	http://www.microarch.org/micro39/

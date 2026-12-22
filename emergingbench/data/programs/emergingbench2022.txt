@@ -1,0 +1,13 @@
+# EmergingBench 2022 (1st EmergingBench), held with MICRO 2022
+# source: https://adacenter.org/micro-workshop-2022/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Programme | 
+@talk ML Metrics: The Past, Present, and Future of Benchmarking ML Systems, Datasets, and Use Cases | Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}
+@talk Genomics Bench: A benchmark suite of modern genomics workloads | Reetuparna Das {Reetuparna Das Dblpebxbcdb}
+@talk DeepRecSys: A System for Optimizing End-To-End At-scale Neural Recommendation Inference | Udit Gupta {Udit Gupta Dblphjxihfjyb}
+@talk VIP-Bench: A Benchmark Suite for Evaluating Privacy-Enhanced Computation Frameworks | Todd Austin {Todd Austin Dblpaxtoddmaustin}
+@talk Datacenter Applications: Past, Present, Future | Baris Kasikci {Baris Kasikci Dblpdbxbbacj}
+@talk DyGraph: A Dynamic Graph Generator and Benchmark Suite | Andrew McCrabb {Andrew McCrabb Dblpcebxedbc}
+@talk Benchmarking HPC systems for Mixed-Analytic Workloads | Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe}
+@panel Benchmarks Panel | Sharad Malik {Sharad Malik Dblphjxgjde} [moderator]; Todd Austin {Todd Austin Dblpaxtoddmaustin} [panelist]; Reetuparna Das {Reetuparna Das Dblpebxbcdb} [panelist]; Udit Gupta {Udit Gupta Dblphjxihfjyb} [panelist]; Baris Kasikci {Baris Kasikci Dblpdbxbbacj} [panelist]; Andrew McCrabb {Andrew McCrabb Dblpcebxedbc} [panelist]; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe} [panelist]; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba} [panelist]

@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,spice2025.txt
+1,2025,talk,Organizing committee,Bahar Asgari (organizer); Ramyad Hadidi (organizer); Ben Feinberg (organizer); Christina Giannoula (organizer); Olivia Hsu (organizer); Prashant J. Nair (organizer); Antonino Tumeo (organizer); Farzaneh Zokaee (organizer),Organizers,,spice2025.txt
+1,2025,session,Programme,,,,spice2025.txt
+1,2025,keynote,"Einsums, Fibertrees and Looptrees: Taking a Systematic Approach to Tensor Accelerator Design",Joel S. Emer,Programme,,spice2025.txt
+1,2025,invited,Dataflow Optimizations in Sparse Accelerators: Loop Reordering and Loop Tiling,Mingyu Gao,Programme,,spice2025.txt
+1,2025,paper,Taming the Tail: Sparsity-Aware NoI Topology Synthesis for Mixed DL Workloads on Chiplet-Based Accelerators,Arnav Shukla; Harsh Sharma; Srikant Bharadwaj; Vinayak Abrol; Sujay Deb,Programme,,spice2025.txt
+1,2025,paper,MPI-over-CXL: Enhancing Communication Efficiency in Distributed HPC Systems,Miryeong Kwon; Donghyun Gouk; Hyein Woo; Junhee Kim; Jinwoo Baek; Kyungkuk Nam; Sangyoon Ji; Jiseon Kim; Hanyeoreum Bae; Junhyeok Jang; Hyunwoo You; Junseok Moon; Myoungsoo Jung,Programme,,spice2025.txt
+1,2025,invited,"The Compression Trinity: Navigating Sparsity, Quantization, and Low-Rank Approaches in Transformers",Amir Yazdanbakhsh,Programme,,spice2025.txt
+1,2025,paper,FuseFlow: A Fusion-Centric Compilation Framework for Sparse Deep Learning on Streaming Dataflow,Rubens Lacouture; Olivia Hsu; Nathan Zhang; Ritvik Sharma; Marco Siracusa; Fredrik Kjolstad; Kunle Olukotun,Programme,,spice2025.txt
+1,2025,paper,Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums,Jaeyeon Won; Willow Ahrens; Joel S. Emer; Saman P. Amarasinghe,Programme,,spice2025.txt
+1,2025,paper,Zero-Overhead Sparsity Prediction for Dynamic Algorithm Selection in Deep Learning Models,Seungjun Lee; Seungkwan Kang; Miryeong Kwon; Hyunkyu Choi; Myoungsoo Jung,Programme,,spice2025.txt
+1,2025,paper,Position-Adaptive Temporal Sparsity for KV Caches in Long-Context LLMs,Mahmoud Abumandour; Alaa Alameldeen,Programme,,spice2025.txt
+1,2025,paper,Fullex: A Full-dense Approach to Matrix Multiplication in Sparse Structures,Danial Farsi; Mahdi Pazooki; Parsa Bashari; Hajar Falahati; Negin Mahani; Hakem Beitollahi; Adrian Cristal; Osman Sabri Unsal,Programme,,spice2025.txt
+2,2026,session,Organizers,,,,spice2026.txt
+2,2026,talk,Organizing committee,Bahar Asgari (organizer); Ramyad Hadidi (organizer); Antonino Tumeo (organizer); Ben Feinberg (organizer); Farzaneh Zokaee (organizer); Olivia Hsu (organizer); Prashant J. Nair (organizer); Helia Hosseini (organizer); Johnson Umeike (organizer),Organizers,,spice2026.txt
+2,2026,session,Programme,,,,spice2026.txt
+2,2026,keynote,Speeding-Up Communication in Distributed Sparse Applications,Josep Torrellas,Programme,,spice2026.txt
+2,2026,invited,Architecture Research for DL Sparsity in the Large Model Era: Challenges and Opportunities,Po-An Tsai,Programme,,spice2026.txt
+2,2026,paper,Profiler-Gated Fusion of V:N:M Sparse Tensor-Core Kernels for By-Construction Non-Regressive CNN Speedups,Jayden Vap; Peter Kogge; Reem Shehayib,Programme,,spice2026.txt
+2,2026,paper,SpeedSparse: Exploiting Dense General Matrix Multiplication for Practical Sparse Neural Networks,Shreya Alladi; Alberto Ros; Alexandra Jimborean,Programme,,spice2026.txt
+2,2026,invited,Sparse LLM Inference through Algorithm–Compiler Co-Design,Maryam Mehri Dehnavi,Programme,,spice2026.txt
+2,2026,paper,"Connectivity, Not Coordinates: Accelerating SpMM and High-Order Tensor Contractions via Graph Abstractions",Amir Ghazizadeh Ahsaei; Fangzhou Ye; Hao Zheng,Programme,,spice2026.txt
+2,2026,paper,Fractional-Exponent Floating-Point Numbers,Tianyun Zhang; Franz Franchetti,Programme,,spice2026.txt
+2,2026,paper,Cross-Layer Execution under Sparsity: Joint Exploration of Fusion Depth and Spatial Granularity,Hajar Falahati; Adrian Cristal; Osman Sabri Unsal,Programme,,spice2026.txt
+2,2026,paper,SQuaRE: Sparsity-Quantization Resource-Efficient Optimization,Mehrshad Dehghani; Nezam Rohbani; Hamid Sarbazi-Azad; Adrian Cristal; Osman Sabri Unsal,Programme,,spice2026.txt
+2,2026,paper,LATTIX: A Sparse Processing-In-Memory Accelerator for Speculative LLM Inference,Seungkwan Kang; Hyungseok Ko; Hyun Dong Lee; Myoungsoo Jung,Programme,,spice2026.txt

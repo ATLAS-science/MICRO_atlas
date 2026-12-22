@@ -1,0 +1,31 @@
+# MICRO 1998
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Bandwidth-efficient Architecture for Media Processing | Scott Rixner {Scott Rixner Dblpeexfbgb}; William J. Dally {William J. Dally Dblpdxwjdally}; Ujval J. Kapasi {Ujval J. Kapasi Dblpghxedig}; Brucek Khailany {Brucek Khailany Dblpcjxdfia}; Abelardo López-Lagunas {Abelardo López-Lagunas Dblpchxfehe}; Peter R. Mattson {Peter R. Mattson Dblpjixbahj}; John D. Owens {John D. Owens Dblpjhxbdgh}
+Exploiting Instruction Level Parallelism in Geometry Processing for Three Dimensional Graphics Applications | Chia-Lin Yang {Chia-Lin Yang Dblpadxhbb}; Barton Sano {Barton Sano Dblpdaxgfcd}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+Simple Vector Microprocessors for Multimedia Applications | Corinna G. Lee {Corinna G. Lee Dblpbfxdec}; Mark G. Stoodley {Mark G. Stoodley Dblpefxegci}
+Evaluating MMX Technology Using DSP and Multimedia Applications | Ravi Bhargava {Ravi Bhargava Dblpedxdaaa}; Lizy Kurian John {Lizy Kurian John Dblpjxlizykurianjohn}; Brian L. Evans {Brian L. Evans Dblpeexcfh}; Ramesh Radhakrishnan {Ramesh Radhakrishnan Dblpagxbheb}
+Analyzing the Working Set Characteristics of Branch Execution | Sangwook P. Kim {Sangwook P. Kim Dblpajxbeba}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Dataflow Analysis of Branch Mispredictions and Its Application to Early Resolution of Branch Outcomes | Alexandre Farcy {Alexandre Farcy Dblpfcxcegh}; Olivier Temam {Olivier Temam Dblpdfxbbdj}; Roger Espasa {Roger Espasa Dblpdixgdgb}; Toni Juan {Toni Juan Dblpeixdhae}
+The YAGS Branch Prediction Scheme | Avinoam N. Eden {Avinoam N. Eden Dblpbcxjhj}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Task Selection for a Multiscalar Processor | T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Split-path Enhanced Pipeline Scheduling for Loops with Control Flows | SangMin Shim {SangMin Shim Dblpcfxhgh}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}
+Effective Cluster Assignment for Modulo Scheduling | Erik Nystrom {Erik Nystrom Dblpiexbfjj}; Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}
+Better Global Scheduling Using Path Profiles | Cliff Young {Cliff Young Dblpgexbcei}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+Predictive Techniques for Aggressive Load Speculation | Glenn Reinman {Glenn Reinman Dblpjcxeahb}; Brad Calder {Brad Calder Dblpcxbradcalder}
+Compiler-Directed Early Load-Address Generation | Ben-Chung Cheng {Ben-Chung Cheng Dblpahxebdh}; Daniel A. Connors {Daniel A. Connors Dblpcxdanielaconnors}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Load Latency Tolerance in Dynamically Scheduled Processors | Srikanth T. Srinivasan {Srikanth T. Srinivasan Dblpcbxeahd}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+Improving I/O Performance with a Conditional Store Buffer | Lambert Schaelicke {Lambert Schaelicke Dblpicxfghi}; Al Davis {Al Davis Dblpdxaldavis}
+Putting the Fill Unit to Work: Dynamic Optimizations for Trace Cache Microprocessors | Daniel H. Friendly {Daniel H. Friendly Dblpddxbceb}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Cooperative Prefetching: Compiler and Hardware Support for Effective Instruction Prefetching in Modern Processors | Chi-Keung Luk {Chi-Keung Luk Dblpjaxhhi}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}
+Code Compression Based on Operand Factorization | Guido Araujo {Guido Araujo Dblpaxguidoaraujo}; Paulo Centoducatte {Paulo Centoducatte Dblpfjxbfbb}; Mario Lúcio Côrtes {Mario Lúcio Côrtes Dblpdbxbaij}; Ricardo Pannain {Ricardo Pannain Dblpcaxcjic}
+Understanding the Differences Between Value Prediction and Instruction Reuse | Avinash Sodani {Avinash Sodani Dblpfjxfgbd}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+A Novel Renaming Scheme to Exploit Value Temporal Locality Through Physical Register Reuse and Unification | Stéphan Jourdan {Stéphan Jourdan Dblpejxddgi}; Ronny Ronen {Ronny Ronen Dblpacxecji}; Michael Bekerman {Michael Bekerman Dblpacxdfhi}; Bishara Shomar {Bishara Shomar Dblpfbxccfa}; Adi Yoaz {Adi Yoaz Dblpigxghid}
+A Dynamic Multithreading Processor | Haitham Akkary {Haitham Akkary Dblpdbxbjfc}; Michael A. Driscoll {Michael A. Driscoll Dblpgaxgbe}
+Widening Resources: A Cost-effective Technique for Aggressive ILP Architectures | David López {David López Dblpafxcgjyb}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+The Cascaded Predictor: Economical and Adaptive Branch Target Prediction | Karel Driesen {Karel Driesen Dblpfixghcf}; Urs Hölzle {Urs Hölzle Dblphxursholzle}
+Improving Prediction for Procedure Returns with Return-address-stack Repair Mechanisms | Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}; Pritpal S. Ahuja {Pritpal S. Ahuja Dblpehxffhh}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}
+Predicting Indirect Branches via Data Compression | John Kalamatianos {John Kalamatianos Dblpadxbdfh}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Improving Locality Using Loop and Data Transformations in an Integrated Framework | Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Alok N. Choudhary {Alok N. Choudhary Dblpcxaloknchoudhary}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Precise Register Allocation for Irregular Architectures | Timothy Kong {Timothy Kong Dblphcxgfgf}; Kent D. Wilken {Kent D. Wilken Dblpgjxchig}
+Unified Assign and Schedule: A New Approach to Scheduling for Clustered Register File Microarchitectures | Emre Özer {Emre Ozer Dblpdfxegdhyb}; Sanjeev Banerjia {Sanjeev Banerjia Dblpcaxbehi}; Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}

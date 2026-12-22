@@ -1,0 +1,35 @@
+# Records that are not research papers. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# industry: shown in the industry session of the programme; skip: the programme of the year says it better, or it is not a work (a correction).
+# key, kind, year, pages, title
+conf/micro/WearJRST74	panel	1974	267	Teaching microprogramming(Panel Discussion).
+conf/micro/ShriverEFRW75	panel	1975	45	Significance, benefits and pitfalls of microprogramming (Panel Session).
+conf/micro/Wilkes82	keynote	1982	3-5	Keynote address - the processor instruction set.
+conf/micro/Pollack99	keynote	1999	2-	New Microarchitecture Challenges in the Coming Generations of CMOS Process Technologies.
+conf/micro/Shriver99	keynote	1999	194-	Core Technologies in Hardware and Software.
+conf/micro/Baker00	skip	2000	3	A whole new ballgame - supercomputing on two AA batteries (keynote session).
+conf/micro/Boggs00	skip	2000	5	Breathing life into a paper tiger (keynote session).
+conf/micro/Keukes00	skip	2000	7	Defect tolerant molecular electronics: algorithms, architectures, and atoms.
+conf/micro/CragonC01	skip	2001	2	Fifty years of microarchitecture.
+conf/micro/Wolfe01	skip	2001	136	Emerging applications for the connected home.
+conf/micro/Bernstein03	skip	2003	3-6	Microarchitecture on the MOSFET Diet.
+conf/micro/Borkar04	skip	2004	3	Microarchitecture and Design Challenges for Gigascale Integration.
+conf/micro/Sohi04	skip	2004	143	Single-Chip Multiprocessors: The Next Wave of Computer Architecture Innovation.
+conf/micro/X05	skip	2005		Message from the General Chairs.
+conf/micro/X05a	skip	2005		Message from the Program Co-Chairs.
+conf/micro/Kahle05	keynote	2005	3	The Cell Processor Architecture.
+conf/micro/Jouppi05	keynote	2005	155	The Future Evolution of High-Performance Microprocessors.
+conf/micro/Moore08	skip	2008		Microarchitecture in the system-level integration era.
+conf/micro/Shaw08	skip	2008		Architectures and algorithms for millisecond-scale molecular dynamics simulations of proteins.
+conf/micro/Sinharoy09	skip	2009	1	POWER7 multi-core processor design.
+conf/micro/Horowitz09	skip	2009	267	Why design must change: rethinking digital design.
+conf/micro/Martonosi16	skip	2016	1-2	Keynotes: Internet of Things: History and hype, technology and policy.
+conf/micro/YanCS0FT19	skip	2019	1076	InvisiSpec: Making Speculative Execution Invisible in the Cache Hierarchy (Corrigendum).
+conf/micro/JimenezA24	skip	2024	xxvi-xxvii	Message from the MICRO 2024 Program Chairs.
+conf/micro/Johnson24	skip	2024	xxiii-xxv	Message from the MICRO 2024 General Chairs: "Hi, How Are you?" - "Jeremiah The Innocent" Mural.
+microarch:2026-015	industry	2026	15	AIPerf: Meta's Performance Modeling and HW/SW Co-design Framework for Datacenter-Scale LLM Training
+microarch:2026-016	industry	2026	16	Architecting for Hardware Diversity: Meta's End-to-End Co-Design for High-Performance AI Training on AMD GPUs
+microarch:2026-017	industry	2026	17	MTIA-RT: Enabling a Native PyTorch Experience on Custom AI ASICs
+microarch:2026-018	industry	2026	18	DMA-Latte: Expanding the Reach of DMA Offloads to Latency-bound ML Communication
+microarch:2026-019	industry	2026	19	BoostX-RNIC: Fast, Scalable and Flexible AI RNIC
+microarch:2026-020	industry	2026	20	Performance Verification of the AmpereOne® CPU Core
+microarch:2026-021	industry	2026	21	Practical Prefetching of a MAC Scheduler on ARM Neoverse

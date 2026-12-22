@@ -1,0 +1,276 @@
+{
+ "year": 2001,
+ "source": "https://www.microarch.org/micro34/advance_program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "50 Years of Microarchitecture",
+     "authors": [
+      "Harvey Cragon {Harvey G. Cragon Dblpiaxhabj}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Emerging Applications for the Connected Home",
+     "authors": [
+      "Andrew Wolfe {Andrew Wolfe Dblpaexcef}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Novel Ideas",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Skipper: a microarchitecture for exploiting control-flow independence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using variable-MHz microprocessors to efficiently handle uncertainty in real-time systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A design space evaluation of grid processor architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance characterization of a hardware mechanism for dynamic optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Memory Hierarchies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A code decompression architecture for VLIW processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct load: dependence-linked dataflow resolution of load address and cache coordinate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing set-associative cache energy via way-prediction and selective direct-mapping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Energy Efficient Architectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing power requirements of instruction scheduling through dynamic allocation of multiple datapath resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing power with dynamic critical path information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct addressed caches for reduced power consumption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emerging applications for the connected home",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting VLIW schedule slacks for dynamic and leakage energy reduction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Modulo Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graph-partitioning based instruction scheduling for clustered processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modulo scheduling with integrated register spilling for clustered VLIW architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modulo schedule buffers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Compilation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient static single assignment form for predication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of if-conversion and branch prediction on program execution on the Intel Itanium processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mapping reference code to irregular DSPs within the retargetable, optimizing compiler COGEN(T)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Superscalar Architectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Select-free instruction scheduling logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing the complexity of the register file in dynamic superscalar processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual use of superscalar datapath for transient-fault detection and recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A high-speed dynamic instruction scheduling scheme for superscalar processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Multimedia and Graphics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Saving energy with architectural and frequency adaptations for multimedia applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing loop buffering of media and telecommunications applications using low-overhead predication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cool-cache for hot multimedia",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ZR: a 3D API transparent technology for chunk rendering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Multithreading and Value Prediction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speculative lock elision: enabling highly concurrent multithreaded execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic speculative precomputation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Handling long-latency loads in a simultaneous multithreading processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correctly implementing value prediction in microprocessors that support multithreading or multiprocessing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Architectural Exploration with Liberty (tutorial)",
+     "authors": [
+      "David August {David I. August Dblpbjxfacf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Open Research Compiler (ORC) for the Itanium Processor Family (tutorial)",
+     "authors": [
+      "Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}",
+      "Sun Chan {Sun Chan Dblphjxdihc}",
+      "Chengyong Wu {Chengyong Wu Dblpehxdic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SimpleScalar Version 4.0 Release (tutorial)",
+     "authors": [
+      "Todd Austin {Todd M. Austin Dblpaxtoddmaustin}",
+      "Doug Burger {Doug Burger Dblpbxdougburger}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Network Processing: Applications, Architectures and Examples (tutorial)",
+     "authors": [
+      "William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}",
+      "Gokhan Memik {Gokhan Memik Dblpbaxcdig}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpiaxhabj": "80/7019",
+  "Dblpaexcef": "04/245",
+  "Dblpbjxfacf": "19/5025",
+  "Dblpjxroydzchingju": "j/RoyDzChingJu",
+  "Dblphjxdihc": "79/3872",
+  "Dblpehxdic": "47/382",
+  "Dblpaxtoddmaustin": "a/ToddMAustin",
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblpbaxcdig": "10/2386"
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "year": 2012,
+ "source": "https://www.microarch.org/micro45/tprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Next Era of Enterprise Processor Design",
+     "authors": [
+      "Charles Webb {Charles Webb Dblpbcixhdgi}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Architectures for Smart Displays",
+     "authors": [
+      "Turner Whitted {Turner Whitted Dblpifxdjgj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bob Rau Award",
+   "chairs": [
+    "Rich Belgard {Rich Belgard Dblpbbixibhc}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Bob Rau Award talk",
+     "authors": [
+      "Josh Fisher {Joseph A. Fisher Dblpjcxbhba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session IA: Memory Systems I",
+   "chairs": [
+    "Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPB: Fine-grained Power Budgeting to Improve Write Throughput of Multi-level Cell Phase Change Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Heterogeneity in DRAM Main Memories to Accelerate Critical Word Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional Memory Architecture and Implementation for IBM System Z",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IB: Fault Tolerance",
+   "chairs": [
+    "Ahmed Louri {Ahmed Louri Dblpbhxfich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Warped-DMR: Light-weight Error Detection for GPGPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Performance Vulnerability of Architectural and Non-architectural Arrays to Permanent Faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NoCAlert: An On-Line and Real-Time Fault Detection Mechanism for Network-on-Chip Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IIA: GPUs and SIMD",
+   "chairs": [
+    "Hyesoon Kim {Hyesoon Kim Dblpihxfhed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cache-Conscious Wavefront Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Libra: Tailoring SIMD Execution Using Heterogeneous Hardware and Dynamic Configurability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unifying Primary Cache, Scratch, and Register File Memories in a Throughput Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernel Weaver: Automatically Fusing Database Primitives for Efficient GPU Computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IIB: Energy I",
+   "chairs": [
+    "Boris Grot {Boris Grot Dblphixfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "KnightShift: Scaling the Energy Proportionality Wall through Server-Level Heterogeneity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rethinking DRAM Power Modes for Energy Proportionality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoScale: Coordinating CPU and Memory System DVFS in Server Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Performance Impact of DVFS for Realistic Memory Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IIIA: Big Data",
+   "chairs": [
+    "Yoav Etsion {Yoav Etsion Dblpijxgbaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Vector Extensions for Decision Support DBMS Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NOC-Out: Microarchitecting a Scale-Out Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SLICC: Self-Assembly of Instruction Cache Collectives for OLTP Workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IIIB: Energy II",
+   "chairs": [
+    "Niti Madan {Niti Madan Dblpbhxfhcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Systematic Energy Characterization of CMP/SMT Processor Systems via Automated Micro-Benchmarks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AUDIT: Stress Testing the Automatic Way",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Fine-Grained Processor Power Proxies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IVA: Memory Systems II",
+   "chairs": [
+    "Eiman Ebrahimi {Eiman Ebrahimi Dblpifxgjbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Mostly-Clean DRAM Cache for Effective Hit Speculation and Self-Balancing Dispatch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoLT: Coalesced Large-Reach TLBs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fundamental Latency Trade-off in Architecting DRAM Caches: Outperforming Impractical SRAM-Tags with a Simple and Practical Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IVB: Interconnects",
+   "chairs": [
+    "Avinash Kodi {Avinash Karanth Kodi Dblpfjxgdie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NoRD: Node-Router Decoupling for Effective Power-gating of On-Chip Routers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Reconfiguration of 3D Photonic Networks-on-Chip for Maximizing Performance and Improving Fault Tolerance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Addressing End-to-End Memory Access Latency in NoC-Based Multicores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VA: Core Design",
+   "chairs": [
+    "Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MorphCore: An Energy-Efficient Microarchitecture for High Performance ILP and High Throughput TLP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composite Cores: Pushing Heterogeneity Into a Core",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control-Flow Decoupling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VB: Coherence and Consistency",
+   "chairs": [
+    "Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spatiotemporal Coherence Tracking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Coherence Communication by Tracking Synchronization Points at Run Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vulcan: Hardware Support for Detecting Sequential Consistency Violations Dynamically",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIA: Caching",
+   "chairs": [
+    "Gabriel Loh {Gabriel H. Loh Dblpadxchic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Amoeba-Cache: Adaptive Blocks for Eliminating Waste in the Memory Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Cache Management Policies Using Dynamic Reuse Distances",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIB: Modeling and Partitioning",
+   "chairs": [
+    "Dam Sunwoo {Dam Sunwoo Dblpdfxgebd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kernel Partitioning of Streaming Applications: A Statistical Approach to an NP-complete Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferred Models for Dynamic and Sparse Hardware-Software Spaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIIA: Dynamic Optimization and Parallelization",
+   "chairs": [
+    "David Hansquine {David Hansquine Dblpbfdxjiad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SMARQ: Software-Managed Alias Register Queue for Dynamic Optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profiling Data-Dependence to Assist Parallelization: Framework, Scope, and Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VIIB: Accelerators",
+   "chairs": [
+    "Reetuparna Das {Reetuparna Das Dblpebxbcdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neural Acceleration for General-Purpose Approximate Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing a Programmable Wire-Speed Regular-Expression Matching Accelerator",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcixhdgi": "128/7368",
+  "Dblpifxdjgj": "85/3969",
+  "Dblpjcxbhba": "92/1710",
+  "Dblpbbixibhc": "118/8172",
+  "Dblpmxandreasmoshovos": "m/AndreasMoshovos",
+  "Dblpbhxfich": "17/5827",
+  "Dblpihxfhed": "87/5743",
+  "Dblphixfa": "78/50",
+  "Dblpijxgbaf": "89/6105",
+  "Dblpbhxfhcj": "17/5729",
+  "Dblpifxgjbi": "85/6918",
+  "Dblpfjxgdie": "59/6384",
+  "Dblpbixcigd": "18/2863",
+  "Dblpchxdica": "27/3820",
+  "Dblpadxchic": "03/2782",
+  "Dblpdfxgebd": "35/6413",
+  "Dblpbfdxjiad": "153/9803",
+  "Dblpebxbcdb": "41/1231"
+ }
+}

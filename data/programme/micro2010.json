@@ -1,0 +1,408 @@
+{
+ "year": 2010,
+ "source": "https://www.microarch.org/micro43/pages/advanceprogram.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The State of the Future",
+     "authors": [
+      "Krisztian Flautner {Krisztián Flautner Dblpbgxbiei}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Gary Lauterbach {Gary Lauterbach Dblpjhxcbgd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Transactional Systems",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable Speculative Parallelization on Commodity Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Support for Relaxed Concurrency Control in Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Dynamically Adaptable Hardware Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASF: AMD64 Extension for Lock-Free Data Structures and Transactional Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Scheduling",
+   "chairs": [
+    "Tor Aamodt {Tor M. Aamodt Dblpaxtormaamodt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory Latency Reduction via Thread Throttling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thread Cluster Memory Scheduling: Exploiting Differences in Memory Access Behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Voltage Smoothing: Characterizing and Mitigating Voltage Noise in Production Processors via Software-Guided Thread Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task Superscalar: An Out-of-Order Task Pipeline",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Reliability/Scheduling",
+   "chairs": [
+    "Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combating Aging with the Colt Duty Cycle Equalizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAFER: Stuck-At-Fault Error Recovery for Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AVF Stressmark: Towards an Automated Methodology for Bounding the Worst-Case Vulnerability to Soft Errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible and Efficient Instruction-Grained Run-Time Monitoring Using On-Chip Reconfigurable Fabric",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Caching",
+   "chairs": [
+    "Vijayalakshmi Srinivasan {Vijayalakshmi Srinivasan Dblpafxgcae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sampling Dead Block Prediction for Last-Level Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The ZCache: Decoupling Ways and Associativity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "STEM: Spatiotemporal Management of Capacity for Intra-core Last Level Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving Non-Inclusive Cache Performance with Inclusive Caches: Temporal Locality Aware (TLA) Cache Management Policies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Data Parallelism",
+   "chairs": [
+    "John Kim {John Kim Dblpdjxgjefyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Selection of Vector Instructions Using Dynamic Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many-Thread Aware Prefetching Mechanisms for GPGPU Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single-Chip Heterogeneous Computing: Does the Future Include Custom Logic, FPGAs, and GPGPUs?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving SIMT Efficiency of Global Rendering Algorithms with Architectural Support for Dynamic Micro-Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Concurrency",
+   "chairs": [
+    "Sanjay Patel {Sanjay Patel Dblpffxbici}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "InstantCheck: Checking the Determinism of Parallel Programs Using On-the-Fly Incremental Hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tolerating Concurrency Bugs Using Transactions as Lifeguards",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural Support for Fair Reader-Writer Locking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AtomTracker: A Comprehensive Approach to Atomic Region Inference and Violation Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Microarchitecture I",
+   "chairs": [
+    "Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Register Cache System Not for Latency Reduction Purpose",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synergistic TLBs for High Performance Address Translation in Chip Multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Erasing Core Boundaries for Robust and Configurable Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimal Multi-threading: Finding and Removing Redundant Instructions in Multi-threaded Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Memories",
+   "chairs": [
+    "Hsien-Hsin Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parichute: Generalized Turbocode-Based Error Correction for Near-Threshold Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the Energy Consumption of Dynamic Random Access Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elastic Refresh: Techniques to Mitigate Refresh Penalties in High Density Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Moneta: A High-Performance Storage Array Architecture for Next-Generation, Non-volatile Memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: NoCs",
+   "chairs": [
+    "Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudo-Circuit: Accelerating Communication for On-Chip Interconnection Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LOFT: A High Performance Network-on-Chip Providing Quality-of-Service Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Throughput-Effective On-Chip Networks for Manycore Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Flow Control for Robust Performance and Energy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Coherence",
+   "chairs": [
+    "Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ScalableBulk: Scalable Cache Coherence for Atomic Blocks in a Lazy Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual Snooping: Filtering Snoops in Virtualized Multi-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fractal Coherence: Scalably Verifiable Cache Coherence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Microarchitecture II",
+   "chairs": [
+    "Hyesoon Kim {Hyesoon Kim Dblpihxfhed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Predictive Model for Dynamic Microarchitectural Adaptivity Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReMAP: A Reconfigurable Heterogeneous Multicore Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic Distance-Based Arbitration: Providing Equality of Service for Many-Core CMPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Tools",
+   "chairs": [
+    "Milos Prvulovic {Milos Prvulovic Dblphhxebif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive and Speculative Slack Simulations of CMPs on CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SD3: A Scalable Approach to Dynamic Data-Dependence Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Parallelization in a Binary Rewriter",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "ILDJIT: A Compilation Framework for Program Analysis, Optimization and Microarchitectural Design (tutorial)",
+     "authors": [
+      "Simone Campanoni {Simone Campanoni Dblpdjxcjbh}",
+      "Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}",
+      "Glenn Holloway {Glenn H. Holloway Dblphcxgigd}",
+      "Gu-Yeon Wei {Gu-Yeon Wei Dblpcbxffid}",
+      "David Brooks {David M. Brooks Dblpdaxbdf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Phase Change Memories: A Systems Perspective (tutorial)",
+     "authors": [
+      "Moinuddin Qureshi {Moinuddin K. Qureshi Dblpgaxgjde}",
+      "Sudhanva Gurumurthi {Sudhanva Gurumurthi Dblpghxbafb}",
+      "Bipin Rajendran {Bipin Rajendran Dblpeexdcdc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Performance Analysis and Tuning for GPUs (tutorial)",
+     "authors": [
+      "Hyesoon Kim {Hyesoon Kim Dblpihxfhed}",
+      "Richard Vuduc {Richard W. Vuduc Dblpvxrvuduc}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxbiei": "16/1848",
+  "Dblpjhxcbgd": "97/2163",
+  "Dblpmxsamahlke": "m/SAMahlke",
+  "Dblpaxtormaamodt": "a/TorMAamodt",
+  "Dblpjixedhbyc": "98/4371-2",
+  "Dblpafxgcae": "05/6204",
+  "Dblpdjxgjefyb": "39/6945-1",
+  "Dblpffxbici": "55/1828",
+  "Dblpjbxdbbb": "91/3111",
+  "Dblpbgixfjjc": "168/5992",
+  "Dblpbexfcda": "14/5230",
+  "Dblpmxandreasmoshovos": "m/AndreasMoshovos",
+  "Dblpihxfhed": "87/5743",
+  "Dblphhxebif": "77/4185",
+  "Dblpdjxcjbh": "39/2917",
+  "Dblpiixcgba": "88/2610",
+  "Dblphcxgigd": "72/6863",
+  "Dblpcbxffid": "21/5583",
+  "Dblpdaxbdf": "30/135",
+  "Dblpgaxgjde": "60/6934",
+  "Dblpghxbafb": "67/1051",
+  "Dblpeexdcdc": "44/3232",
+  "Dblpvxrvuduc": "v/RVuduc"
+ }
+}

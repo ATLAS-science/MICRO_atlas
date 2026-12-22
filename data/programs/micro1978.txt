@@ -1,0 +1,31 @@
+# MICRO 1978
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Our machine, a microcoded LSI processor | Dave Johannsen {Dave Johannsen Dblpgexbajhd}
+Microprogrammed implementation of a single chip microprocessor | Skip Stritter {Skip Stritter Dblpbfbxdfci}; Nick Tredennick {Nick Tredennick Dblpeexgehg}
+Improving the performance of interpretive hierarchies by the introduction of local hardware | Michael J. Manthey {Michael J. Manthey Dblpgdxdbcg}
+EMMY/360: An emulation of System/360 for the Stanford EMMY | Walter A. Wallach Jr. {Walter A. Wallach Jr. Dblpbfbxdfei}
+The LASS hardware processor | Paul F. Kunz {Paul F. Kunz Dblpbfbxdfbd}; Richard N. Fall {Richard N. Fall Dblpbfbxdfbc}; Michael F. Gravina {Michael F. Gravina Dblpbfbxdfcc}; Hanoch Brafman {Hanoch Brafman Dblpedxgdib}
+MICOS: A microprogrammed hierarchical operating system nucleus and its performance comparison | Walter H. Burkhardt {Walter H. Burkhardt Dblpgexdeah}; Helmut E. Maier {Helmut E. Maier Dblpbfbxdfbf}
+Implementation of high speed data sets with microprogrammable data processors | Glenn N. Caplin {Glenn N. Caplin Dblpbfbxdfbe}; Anne R. Clayton {Anne R. Clayton Dblpbfbxdffg}; Richard L. Stuart {Richard L. Stuart Dblpbfbxdfgb}
+Proposal on efficient address allocation algorithm for horizontal microprograms | Tadashi Tanaka {Tadashi Tanaka Dblpgixfgch}; Tadamichi Kawada {Tadamichi Kawada Dblpbfbxdffi}; Teiji Emori {Teiji Emori Dblpbfbxdfbh}
+A technique of global optimization of microprograms | Mario Tokoro {Mario Tokoro Dblptxmariotokoro}; Takashi Takizuka {Takashi Takizuka Dblpjixhab}; Eiji Tamura {Eiji Tamura Dblphcxbajgj}; Ichiro Yamaura {Ichiro Yamaura Dblpbfbxdfdb}
+On the packing of micro-operations into micro-instruction words | Graham Wood {Graham Wood Dblpfexegdg}
+A comparison of the code space and execution time required for FORTRAN assignment statements on six computer architectures | Rich Belgard {Rich Belgard Dblpbbixibhc}; Victor B. Schneider {Victor B. Schneider Dblpagxciad}
+Design considerations for a QM-1 based multimicroprocessor emulation system | Steve Crocker {Steve Crocker Dblpejxghee}
+Design of an emulator oriented microprogrammable computer | Jin W. Soh {Jin W. Soh Dblpbfbxdfga}; Ron Marko {Ron Marko Dblpbfbxdfdj}
+Levels of representation of programs and the architecture of universal host machines | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+Experience with an interactive basic machine implemented using the Burroughs B1700 | John M. Hemphill {John M. Hemphill Dblpeixfdjd}; Richard T. Thomas {Richard T. Thomas Dblpbfbxdfbj}
+PASC-HLL: An experience in design techniques for firmware and the supporting hardware | Jean-Pierre Schoellkopf {Jean-Pierre Schoellkopf Dblpaaxbdjh}
+A methodology for programming a pipeline array processor | Danny Cohen {Danny Cohen Dblpjgxfib}
+Microprogrammed spectrum analysis | Timothy J. Mulrooney {Timothy J. Mulrooney Dblpebxdifc}
+A micro signal processing module | David M. Bell {David M. Bell Dblpbfbxdfca}; Larry E. Hand {Larry E. Hand Dblpbfbxdffa}
+Programming a microcoded processor for speech waveform generation | Gary E. Kopec {Gary E. Kopec Dblpdaxddbc}; Glen S. Miranker {Glen S. Miranker Dblpfaxfecd}
+Automatic synthesis of microcontrollers | Andrew W. Nagle {Andrew W. Nagle Dblpaixgdeb}
+Verification of the FTSC microprogram | Dono Van-Mierop {Dono Van-Mierop Dblpcfxbgei}; Leo Marcus {Leo Marcus Dblpagxbibf}; Steve Crocker {Steve Crocker Dblpejxghee}
+Firmware versus software verification | Stanislaw Budkowski {Stanislaw Budkowski Dblphbxdhib}; Piotr Dembinski {Piotr Dembinski Dblpbbxfgae}
+Experience with a microprogrammed Interlisp system | L. Peter Deutsch {L. Peter Deutsch Dblpdxlpeterdeutsch}
+REDUCE/1700: A micro-coded Algebra system | Martin L. Griss {Martin L. Griss Dblpdbxc}; Robert R. Kessler {Robert R. Kessler Dblpkxrobertrkessler}
+An introduction to the verification oriented microprogramming language "MIDDLE" | Piotr Dembinski {Piotr Dembinski Dblpbbxfgae}; Stanislaw Budkowski {Stanislaw Budkowski Dblphbxdhib}
+Towards a microprogramming language schema | Subrata Dasgupta {Subrata Dasgupta Dblpcixdbgb}
+Design objectives for high level microprogramming languages | Kamran Malik {Kamran Malik Dblphfxfije}; Ted G. Lewis {Ted G. Lewis Dblpagxdeg}

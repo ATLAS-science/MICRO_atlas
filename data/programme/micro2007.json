@@ -1,0 +1,386 @@
+{
+ "year": 2007,
+ "source": "https://www.microarch.org/micro40/micro40-tp.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Tiled Multicore Processors: The Four Stages of Reality",
+     "authors": [
+      "Anant Agarwal {Anant Agarwal Dblpaxaagarwal}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Harnessing the Global Brain: Models for Network-Centric Innovation",
+     "authors": [
+      "Mohanbir Sawhney {Mohanbir Sawhney Dblphbxbaagd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Computing Beyond Von Neumann",
+     "authors": [
+      "Mark Hill {Mark D. Hill Dblphxmarkdhill} [moderator]",
+      "Doug Burger {Doug Burger Dblpbxdougburger} [panelist]",
+      "Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda} [panelist]",
+      "Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc} [panelist]",
+      "Mark Oskin {Mark Oskin Dblpoxmarkoskin} [panelist]",
+      "Yale Patt {Yale N. Patt Dblppxyalenpatt} [panelist]",
+      "James Shapiro {James Shapiro Dblpbjxbfha} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Technology Issues",
+   "chairs": [
+    "Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing NUCA Organizations and Wiring Alternatives for Large Caches with CACTI 6.0",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Process Variation Tolerant 3T1D-Based Cache Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating Parameter Variation with Dynamic Fine-Grain Body Biasing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Parallelism in CMPs and Instruction/Code Scheduling",
+   "chairs": [
+    "Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal versus Heuristic Global Code Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Multi-Threaded Instruction Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting the Sequential Programming Model for Multi-Core",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Wear-Out Aware Architectures",
+   "chairs": [
+    "David Brooks {David M. Brooks Dblpdaxbdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Penelope: The NBTI-Aware Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software-Based Online Detection of Hardware Defects Mechanisms, Architectural Support, and Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-calibrating Online Wearout Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Memory",
+   "chairs": [
+    "Milos Prvulovic {Milos Prvulovic Dblphhxebif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementing Signatures for Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smart Refresh: An Enhanced Memory Controller Design for Reducing Energy in Conventional and 3D Die-Stacked DRAMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stall-Time Fair Memory Access Scheduling for Chip Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Networking and Security",
+   "chairs": [
+    "Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Impact of Cache Coherence Protocols on the Processing of Network Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flattened Butterfly Topology for On-Chip Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Address Independent Seed Encryption and Bonsai Merkle Trees to Make Secure Processors OS- and Performance-Friendly",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Reliability",
+   "chairs": [
+    "Russ Joseph {Russ Joseph Dblpjhxdhgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-bit Error Tolerant Caches Using Two-Dimensional Error Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Argus: Low-Cost, Comprehensive Error Detection in Simple Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging 3D Technology for Improved Reliability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Optimistic-Checker Tandem Core Design through Architectural Pruning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Simulation/Workload Analysis",
+   "chairs": [
+    "Murali Annavaram {Murali Annavaram Dblpacxfibc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA-Accelerated Simulation Technologies (FAST): Fast, Full-System, Cycle-Accurate Simulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microarchitectural Design Space Exploration Using an Architecture-Centric Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Informed Microarchitecture Design Space Exploration Using Workload Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time Interpolation: So Many Metrics, So Few Registers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Prefetching and Snooping",
+   "chairs": [
+    "Anne Bracy {Anne Bracy Dblpcexdgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-Cost Epoch-Based Correlation Prefetching for Commercial Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Coarse-Grain Optimizations in the On-Chip Memory Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncorq: Unconstrained Snoop Request Delivery in Embedded-Ring Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Parallelism and QoS in CMPs",
+   "chairs": [
+    "Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Providing Quality of Service in Chip Multi-Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Approach to Exploiting Coarse-Grained Pipeline Parallelism in C Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Access Partitioning for Fine-grain Parallelism on Multicore Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Parallel Architectures",
+   "chairs": [
+    "José F. Martínez {José F. Martínez Dblpmxjfmartinez}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Composable Lightweight Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Art of Deception: Adaptive Precision Reduction for Area Efficient Physics Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Cache Replacement Policies",
+   "chairs": [
+    "Gabriel Loh {Gabriel H. Loh Dblpadxchic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scavenger: A New Last Level Cache Architecture with Global Block Priority",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guaranteeing Hits to Improve the Efficiency of a Small Instruction Cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emulating Optimal Replacement with a Shepherd Cache",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Reconfigurable computing: platforms, compilation and applications (tutorial)",
+     "authors": [
+      "Walid Najjar {Walid A. Najjar Dblpnxwalidanajjar}",
+      "Fadi Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Transactional Memory in Managed Runtimes: Hardware/Software View (tutorial)",
+     "authors": [
+      "Dan Grossman {Dan Grossman Dblpgxdangrossman}",
+      "Vijay Menon {Vijay Menon Dblpcbxbbdiyb}",
+      "Suresh Srinivas {Suresh Srinivas Dblpchxdbff}",
+      "Craig Zilles {Craig B. Zilles Dblpzxcraigbzilles}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Microprocessor Memory Array Circuits for Architects (tutorial)",
+     "authors": [
+      "Steven Hsu {Steven Hsu Dblpcbxehaj}",
+      "Dinesh Somasekhar {Dinesh Somasekhar Dblpfdxfidg}",
+      "Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "OpenSPARC: A Scalable Chip Multi-Threading Design (tutorial)",
+     "authors": [
+      "Paul Jordan {Paul Jordan Dblpgcxjhdh}",
+      "David Weaver {David Weaver Dblpbdaxegbj}",
+      "Jhy-Chun Wang {Jhy-Chun Wang Dblpfcxeeee}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxaagarwal": "a/AAgarwal",
+  "Dblphbxbaagd": "71/10063",
+  "Dblphxmarkdhill": "h/MarkDHill",
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpadxegda": "03/4630",
+  "Dblpacxbhdc": "02/1732",
+  "Dblpoxmarkoskin": "o/MarkOskin",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpbjxbfha": "19/1570",
+  "Dblpfbxeifj": "51/4859",
+  "Dblpmxandreasmoshovos": "m/AndreasMoshovos",
+  "Dblpdaxbdf": "30/135",
+  "Dblphhxebif": "77/4185",
+  "Dblpjaxcjfe": "90/2954",
+  "Dblpjhxdhgd": "97/3763",
+  "Dblpacxfibc": "02/5812",
+  "Dblpcexdgd": "24/363",
+  "Dblpjixedhbyc": "98/4371-2",
+  "Dblpmxjfmartinez": "m/JFMartinez",
+  "Dblpadxchic": "03/2782",
+  "Dblpnxwalidanajjar": "n/WalidANajjar",
+  "Dblpbjxfbbf": "19/5115",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpcbxbbdiyb": "21/1138-1",
+  "Dblpchxdbff": "27/3155",
+  "Dblpzxcraigbzilles": "z/CraigBZilles",
+  "Dblpcbxehaj": "21/4709",
+  "Dblpfdxfidg": "53/5836",
+  "Dblpdfxfcjc": "35/5292",
+  "Dblpgcxjhdh": "62/9737",
+  "Dblpbdaxegbj": "130/4619",
+  "Dblpfcxeeee": "52/4444"
+ }
+}

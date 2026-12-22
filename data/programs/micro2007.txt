@@ -1,0 +1,60 @@
+# MICRO 2007
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.microarch.org/micro40/micro40-tp.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 35 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Tiled Multicore Processors: The Four Stages of Reality | Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+@keynote Harnessing the Global Brain: Models for Network-Centric Innovation | Mohanbir Sawhney {Mohanbir Sawhney Dblphbxbaagd}
+@session Panel | 
+@panel Computing Beyond Von Neumann | Mark Hill {Mark D. Hill Dblphxmarkdhill} [moderator]; Doug Burger {Doug Burger Dblpbxdougburger} [panelist]; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda} [panelist]; Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc} [panelist]; Mark Oskin {Mark Oskin Dblpoxmarkoskin} [panelist]; Yale Patt {Yale N. Patt Dblppxyalenpatt} [panelist]; James Shapiro {James Shapiro Dblpbjxbfha} [panelist]
+@session Session 1: Technology Issues | Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+Optimizing NUCA Organizations and Wiring Alternatives for Large Caches with CACTI 6.0 | Naveen Muralimanohar {Naveen Muralimanohar Dblphexchig}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}
+Process Variation Tolerant 3T1D-Based Cache Architectures | Xiaoyao Liang {Xiaoyao Liang Dblpiixgedg}; Ramon Canal {Ramon Canal Dblpcbxeigg}; Gu-Yeon Wei {Gu-Yeon Wei Dblpcbxffid}; David M. Brooks {David M. Brooks Dblpdaxbdf}
+Mitigating Parameter Variation with Dynamic Fine-Grain Body Biasing | Radu Teodorescu {Radu Teodorescu Dblpaexdahe}; Jun Nakano {Jun Nakano Dblpgixggea}; Abhishek Tiwari {Abhishek Tiwari Dblpjbxbigbyc}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+@session Session 2A: Parallelism in CMPs and Instruction/Code Scheduling | Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+Optimal versus Heuristic Global Code Scheduling | Sebastian Winkel {Sebastian Winkel Dblpafxdbbh}
+Global Multi-Threaded Instruction Scheduling | Guilherme Ottoni {Guilherme Ottoni Dblpaaxbhdf}; David I. August {David I. August Dblpbjxfacf}
+Revisiting the Sequential Programming Model for Multi-Core | Matthew J. Bridges {Matthew J. Bridges Dblpbcxfaag}; Neil Vachharajani {Neil Vachharajani Dblpeaxbbjh}; Yun Zhang {Yun Zhang Dblpacxgeciyf}; Thomas B. Jablin {Thomas B. Jablin Dblpecxeebi}; David I. August {David I. August Dblpbjxfacf}
+@session Session 2B: Wear-Out Aware Architectures | David Brooks {David M. Brooks Dblpdaxbdf}
+Penelope: The NBTI-Aware Processor | Jaume Abella {Jaume Abella Dblpjhxffee}; Xavier Vera {Xavier Vera Dblpdexdffj}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Software-Based Online Detection of Hardware Defects Mechanisms, Architectural Support, and Evaluation | Kypros Constantinides {Kypros Constantinides Dblpdgxeib}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}; Valeria Bertacco {Valeria Bertacco Dblpfbxeifj}
+Self-calibrating Online Wearout Detection | Jason A. Blome {Jason A. Blome Dblpgjxceaf}; Shuguang Feng {Shuguang Feng Dblpcbxcghd}; Shantanu Gupta {Shantanu Gupta Dblpjhxbife}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+@session Session 3A: Memory | Milos Prvulovic {Milos Prvulovic Dblphhxebif}
+Implementing Signatures for Transactional Memory | Daniel Sánchez {Daniel Sánchez Dblpghxcadayd}; Luke Yen {Luke Yen Dblpgexcgje}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}
+Smart Refresh: An Enhanced Memory Controller Design for Reducing Energy in Conventional and 3D Die-Stacked DRAMs | Mrinmoy Ghosh {Mrinmoy Ghosh Dblpcdxgdga}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}
+Stall-Time Fair Memory Access Scheduling for Chip Multiprocessors | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}; Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}
+@session Session 3B: Networking and Security | Bill Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+Impact of Cache Coherence Protocols on the Processing of Network Traffic | Amit Kumar {Amit Kumar Dblpbebxecjdyi}; Ram Huggahalli {Ram Huggahalli Dblphjxggci}
+Flattened Butterfly Topology for On-Chip Networks | John Kim {John Kim Dblpdjxgjefyb}; James D. Balfour {James D. Balfour Dblpdhxgcii}; William J. Dally {William J. Dally Dblpdxwjdally}
+Using Address Independent Seed Encryption and Bonsai Merkle Trees to Make Secure Processors OS- and Performance-Friendly | Brian Rogers {Brian Rogers Dblpafxbdhe}; Siddhartha Chhabra {Siddhartha Chhabra Dblpcexdfha}; Milos Prvulovic {Milos Prvulovic Dblphhxebif}; Yan Solihin {Yan Solihin Dblpbbxcgce}
+@session Session 4A: Reliability | Russ Joseph {Russ Joseph Dblpjhxdhgd}
+Multi-bit Error Tolerant Caches Using Two-Dimensional Error Coding | Jangwoo Kim {Jangwoo Kim Dblpaexcbih}; Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}; Ken Mai {Ken Mai Dblpcaxfbd}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; James C. Hoe {James C. Hoe Dblpddxdjga}
+Argus: Low-Cost, Comprehensive Error Detection in Simple Cores | Albert Meixner {Albert Meixner Dblpefxfcdg}; Michael E. Bauer {Michael E. Bauer Dblpjfxegjj}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}
+Leveraging 3D Technology for Improved Reliability | Niti Madan {Niti Madan Dblpbhxfhcj}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}
+Effective Optimistic-Checker Tandem Core Design through Architectural Pruning | Francisco J. Mesa-Martinez {Francisco J. Mesa-Martinez Dblpcjxfjed}; Jose Renau {Jose Renau Dblpibxgajh}
+@session Session 4B: Simulation/Workload Analysis | Murali Annavaram {Murali Annavaram Dblpacxfibc}
+FPGA-Accelerated Simulation Technologies (FAST): Fast, Full-System, Cycle-Accurate Simulators | Derek Chiou {Derek Chiou Dblpagxfcjf}; Dam Sunwoo {Dam Sunwoo Dblpdfxgebd}; Joonsoo Kim {Joonsoo Kim Dblpacxhhh}; Nikhil A. Patil {Nikhil A. Patil Dblpdhxeadi}; William H. Reinhart {William H. Reinhart Dblpffxbech}; Darrel Eric Johnson {Darrel Eric Johnson Dblpifxdfic}; Jebediah Keefe {Jebediah Keefe Dblpjexfdaa}; Hari Angepat {Hari Angepat Dblpjexdhjd}
+Microarchitectural Design Space Exploration Using an Architecture-Centric Approach | Christophe Dubach {Christophe Dubach Dblpfexeaea}; Timothy M. Jones {Timothy M. Jones Dblpgcxbbdb}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+Informed Microarchitecture Design Space Exploration Using Workload Dynamics | Chang-Burm Cho {Chang-Burm Cho Dblpgfxbecj}; Wangyuan Zhang {Wangyuan Zhang Dblpdjxehjg}; Tao Li {Tao Li Dblphfxegabyg}
+Time Interpolation: So Many Metrics, So Few Registers | Todd Mytkowicz {Todd Mytkowicz Dblpajxbchg}; Peter F. Sweeney {Peter F. Sweeney Dblpijxbdfd}; Matthias Hauswirth {Matthias Hauswirth Dblphxmatthiashauswirth}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}
+@session Session 5: Prefetching and Snooping | Anne Bracy {Anne Bracy Dblpcexdgd}
+Low-Cost Epoch-Based Correlation Prefetching for Commercial Applications | Yuan Chou {Yuan Chou Dblpbdxfgcg}
+A Framework for Coarse-Grain Optimizations in the On-Chip Memory Hierarchy | Jason Zebchuk {Jason Zebchuk Dblpbgxcdji}; Elham Safi {Elham Safi Dblpeixfifi}; Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+Uncorq: Unconstrained Snoop Request Delivery in Embedded-Ring Multiprocessors | Karin Strauss {Karin Strauss Dblpgaxehcj}; Xiaowei Shen {Xiaowei Shen Dblpbexgibb}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+@session Session 6: Parallelism and QoS in CMPs | Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}
+A Framework for Providing Quality of Service in Chip Multi-Processors | Fei Guo {Fei Guo Dblpifxdgdj}; Yan Solihin {Yan Solihin Dblpbbxcgce}; Li Zhao {Li Zhao Dblpjhxehaiyc}; Ravishankar R. Iyer {Ravi R. Iyer Dblpixraviriyer}
+A Practical Approach to Exploiting Coarse-Grained Pipeline Parallelism in C Programs | William Thies {William Thies Dblpcexbegc}; Vikram Chandrasekhar {Vikram Chandrasekhar Dblpcgxfcfg}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Data Access Partitioning for Fine-grain Parallelism on Multicore Architectures | Michael L. Chu {Michael L. Chu Dblpebxficd}; Rajiv A. Ravindran {Rajiv A. Ravindran Dblpcjxdjae}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+@session Session 7: Parallel Architectures | José F. Martínez {José F. Martínez Dblpmxjfmartinez}
+Composable Lightweight Processors | Changkyu Kim {Changkyu Kim Dblpfgxbieg}; Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}; M. S. Govindan {M. S. Govindan Dblpfjxbaca}; Nitya Ranganathan {Nitya Ranganathan Dblpfgxbbe}; Divya Gulati {Divya Gulati Dblpaaxgjja}; Doug Burger {Doug Burger Dblpbxdougburger}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}
+The Art of Deception: Adaptive Precision Reduction for Area Efficient Physics Acceleration | Thomas Y. Yeh {Thomas Y. Yeh Dblpfixdjia}; Petros Faloutsos {Petros Faloutsos Dblpfxpetrosfaloutsos}; Milos D. Ercegovac {Milos D. Ercegovac Dblpexmdercegovac}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Glenn Reinman {Glenn Reinman Dblpjcxeahb}
+Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow | Wilson W. L. Fung {Wilson W. L. Fung Dblpdbxgaag}; Ivan Sham {Ivan Sham Dblpbcxecef}; George L. Yuan {George L. Yuan Dblpfaxghgf}; Tor M. Aamodt {Tor M. Aamodt Dblpaxtormaamodt}
+@session Session 8: Cache Replacement Policies | Gabriel Loh {Gabriel H. Loh Dblpadxchic}
+Scavenger: A New Last Level Cache Architecture with Global Block Priority | Arkaprava Basu {Arkaprava Basu Dblpbcxgaeb}; Nevin Kirman {Nevin Kirman Dblpiaxghib}; Meyrem Kirman {Meyrem Kirman Dblpfjxcbfi}; Mainak Chaudhuri {Mainak Chaudhuri Dblpdexdahb}; José F. Martínez {José F. Martínez Dblpmxjfmartinez}
+Guaranteeing Hits to Improve the Efficiency of a Small Instruction Cache | Stephen Hines {Stephen Hines Dblphxstephenroderickhines}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Emulating Optimal Replacement with a Shepherd Cache | Kaushik Rajan {Kaushik Rajan Dblpcaxfcca}; Ramaswamy Govindarajan {Ramaswamy Govindarajan Dblpefxdfjc}
+@session Tutorials | 
+@talk Reconfigurable computing: platforms, compilation and applications (tutorial) | Walid Najjar {Walid A. Najjar Dblpnxwalidanajjar}; Fadi Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}
+@talk Transactional Memory in Managed Runtimes: Hardware/Software View (tutorial) | Dan Grossman {Dan Grossman Dblpgxdangrossman}; Vijay Menon {Vijay Menon Dblpcbxbbdiyb}; Suresh Srinivas {Suresh Srinivas Dblpchxdbff}; Craig Zilles {Craig B. Zilles Dblpzxcraigbzilles}
+@talk Microprocessor Memory Array Circuits for Architects (tutorial) | Steven Hsu {Steven Hsu Dblpcbxehaj}; Dinesh Somasekhar {Dinesh Somasekhar Dblpfdxfidg}; Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}
+@talk OpenSPARC: A Scalable Chip Multi-Threading Design (tutorial) | Paul Jordan {Paul Jordan Dblpgcxjhdh}; David Weaver {David Weaver Dblpbdaxegbj}; Jhy-Chun Wang {Jhy-Chun Wang Dblpfcxeeee}

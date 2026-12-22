@@ -1,0 +1,52 @@
+# MICRO 2000
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# taken from the programme, or a correction: A whole new ballgame - supercomputing on two AA batteries (keynote session)
+# taken from the programme, or a correction: Breathing life into a paper tiger (keynote session)
+# taken from the programme, or a correction: Defect tolerant molecular electronics: algorithms, architectures, and atoms
+# programme: https://www.microarch.org/micro33/advance_program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 31 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 1 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Breathing Life Into a Paper Tiger | Darrell Boggs {Darrell Boggs Dblpjcxbech}
+@keynote Defect Tolerant Molecular Electronics: Algorithms, Architectures, and Atoms | Phil Kuekes {Philip Kuekes Dblpehxjhi}
+@keynote A Whole New Ballgame - Supercomputing on Two AA Batteries | David Baker {David Baker Dblpdihxciia}
+@session Session 1: Memory Hierarchy I | Ronny Ronen {Ronny Ronen Dblpacxecji}
+Eager writeback - a technique for improving bandwidth utilization | Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}
+Silent stores for free | Kevin M. Lepak {Kevin M. Lepak Dblphfxhadb}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+A permutation-based page interleaving scheme to reduce row-buffer conflicts and exploit data locality | Zhao Zhang {Zhao Zhang Dblpihxgifdyba}; Zhichun Zhu {Zhichun Zhu Dblpeaxbebg}; Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+Predictor-directed stream buffers | Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}; Suleyman Sair {Suleyman Sair Dblpcaxhaab}; Brad Calder {Brad Calder Dblpcxbradcalder}
+@session Session 2: Superscalar Architecture | Gary Tyson {Gary S. Tyson Dblpjjxbcd}
+On pipelining dynamic instruction scheduling logic | Jared Stark {Jared Stark Dblpaixbgbc}; Mary D. Brown {Mary D. Brown Dblpdjxeec}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+The impact of delay on the design of branch predictors | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}; Calvin Lin {Calvin Lin Dblpgfxbacg}
+Improving BTB performance in the presence of DLLs | Stevan A. Vlaovic {Stevan A. Vlaovic Dblpiexedac}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}
+Efficient checker processor design | Saugata Chatterjee {Saugata Chatterjee Dblphbxicc}; Christopher T. Weaver {Christopher T. Weaver Dblpjdxfecj}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+@session Session 3: Compilation | Carol Thompson {Carol Thompson Dblpejxgdae}
+An integrated approach to accelerate data and predicate computations in hyperblocks | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Waleed Meleis {Waleed Meleis Dblpmxwaleedmeleis}; Suman Maradani {Suman Maradani Dblpcexgfdh}
+Accurate and efficient predicate analysis with binary decision diagrams | John W. Sias {John W. Sias Dblpdfxchg}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; David I. August {David I. August Dblpbjxfacf}
+Modulo scheduling for a fully-distributed clustered VLIW architecture | F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+@session Session 4: Accelerator Architecture | Tom Conte {Thomas M. Conte Dblpjbxbffh}
+Two-level hierarchical register file organization for VLIW processors | Javier Zalamea {Javier Zalamea Dblpdexbgfi}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+PipeRench implementation of the instruction path coprocessor | Yuan C. Chou {Yuan C. Chou Dblpcixgjee}; Pazhani Pillai {Pazhani Pillai Dblpidxbjbg}; Herman Schmit {Herman Schmit Dblpsxhermanschmit}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Efficient conditional operations for data-parallel architectures | Ujval J. Kapasi {Ujval J. Kapasi Dblpghxedig}; William J. Dally {William J. Dally Dblpdxwjdally}; Scott Rixner {Scott Rixner Dblpeexfbgb}; Peter R. Mattson {Peter R. Mattson Dblpjixbahj}; John D. Owens {John D. Owens Dblpjhxbdgh}; Brucek Khailany {Brucek Khailany Dblpcjxdfia}
+Flexible hardware acceleration for multimedia oriented microprocessors | Frederik Vermeulen {Frederik Vermeulen Dblpacxejia}; Lode Nachtergaele {Lode Nachtergaele Dblpehxgaca}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Diederik Verkest {Diederik Verkest Dblpjdxhgd}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+@session Session 5: Low-Power Design | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Very low power pipelines using significance compression | Ramon Canal {Ramon Canal Dblpcbxeigg}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+A static power model for architects | J. Adam Butts {J. Adam Butts Dblpchxciej}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+A framework for dynamic energy efficiency and temperature management | Michael C. Huang {Michael C. Huang Dblpeaxbife}; Jose Renau {Jose Renau Dblpibxgajh}; Seung-Moon Yoo {Seung-Moon Yoo Dblpdfxgcbb}; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+Dynamic zero compression for cache energy reduction | Luis Villa {Luis Villa Dblpgexdic}; Michael Zhang {Michael Zhang Dblphcxfcac}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
+@session Session 6: Memory Hierarchy II | Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Register integration: a simple and efficient implementation of squash reuse | Amir Roth {Amir Roth Dblpbjxejah}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+The store-load address table and speculative register promotion | Matt Postiff {Matt Postiff Dblpabxgija}; David A. Greene {David A. Greene Dblpafxegjf}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Memory hierarchy reconfiguration for energy and performance in general-purpose processor architectures | Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}; David H. Albonesi {David H. Albonesi Dblpeexbgej}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}
+Frequent value compression in data caches | Jun Yang {Jun Yang Dblpyxjunyangc}; Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+@session Session 7: Dynamic Translation and Multithreading | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+A study of slipstream processors | Zachary Purser {Zachary Purser Dblphaxehif}; Karthik Sundaramoorthy {Karthik Sundaramoorthy Dblpaexcgah}; Eric Rotenberg {Eric Rotenberg Dblpihxgadg}
+Relational profiling: enabling thread-level parallelism in virtual machines | Timothy H. Heil {Timothy H. Heil Dblpeixjci}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Calpa: a tool for automating selective dynamic compilation | Markus Mock {Markus Mock Dblpadxfaab}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+Increasing the size of atomic instruction blocks using control flow assertions | Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Tony Tung {Tony Tung Dblpfexbajh}; Satarupa Bose {Satarupa Bose Dblpaixffid}; Matthew M. Crum {Matthew M. Crum Dblpbgxfjed}
+@session Session 8: Superscalar Architecture II | Bob Colwell {Robert P. Colwell Dblpcxrobertpcolwell}
+Reducing wire delay penalty through value prediction | Joan-Manuel Parcerisa {Joan-Manuel Parcerisa Dblpgixgffa}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Compiler controlled value prediction using branch predictor based confidence | Eric Larson {Eric Larson Dblpidxciia}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Instruction distribution heuristics for quad-cluster, dynamically-scheduled, superscalar processors | Amirali Baniasadi {Amirali Baniasadi Dblpbfxdgfb}; Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+Performance improvement with circuit-level speculation | Tong Liu {Tong Liu Dblpdgxfffi}; Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}
+@session Tutorial | 
+@talk Dynamic Binary Translation and Optimization (tutorial) | Erik Altman {Erik R. Altman Dblphfxfhbe}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}

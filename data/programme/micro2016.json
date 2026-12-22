@@ -1,0 +1,536 @@
+{
+ "year": 2016,
+ "source": "https://www.microarch.org/micro49/program.php",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Internet of Things: History and Hype, Technology and Policy",
+     "authors": [
+      "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Hsien-Hsin Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Low Power CPU: From Mobile to Wearable & IoT",
+     "authors": [
+      "Uming Ko {Uming Ko Dblpiaxbbga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1a: Microarchitecture",
+   "chairs": [
+    "Minsoo Rhu {Minsoo Rhu Dblpacxibaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dictionary sharing: An efficient cache compression scheme for compressed caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Perceptron learning for reuse prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "pTask: A smart prefetching scheme for OS intensive applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Register sharing for equality prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-centric execution of speculative parallel programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1b: Cloud & Storage",
+   "chairs": [
+    "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SABRes: Atomic object reads for in-memory rack-scale computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A cloud-scale acceleration architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards efficient server architecture for virtualized network function deployment: Implications and implementations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bridging the I/O performance gap for big data workloads: A new NVDIMM-based approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NeSC: Self-virtualizing nested storage controller",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2a: GPU",
+   "chairs": [
+    "Hyeran Jeon {Hyeran Jeon Dblpfgxjbcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MIMD synchronization on SIMT architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient kernel synthesis for performance portable programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KLAP: Kernel launch aggregation and promotion for optimizing dynamic parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-emulated register file: An integrated on-chip memory architecture for high performance GPGPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zorua: A holistic approach to resource virtualization in GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GRAPE: Minimizing energy for GPU applications with performance requirements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2b: Neural Networks",
+   "chairs": [
+    "Emre Ozer {Emre Ozer Dblpdfxegdhyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From high-level deep neural models to FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vDNN: Virtualized deep neural networks for scalable, memory-efficient neural network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stripes: Bit-serial deep neural network computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cambricon-X: An accelerator for sparse neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NEUTRAMS: Neural network transformation and co-design under neuromorphic hardware constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fused-layer CNN accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3a: Compilation & Memory",
+   "chairs": [
+    "Samira Khan {Samira Khan Dblpeafxeafh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Continuous shape shifting: Enabling loop co-optimization via near-free dynamic code rewriting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CrystalBall: Statically analyzing runtime behavior via deep sequence learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-cost soft error resilience with unified data verification and fine-grained recovery for acoustic sensor based detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lazy release consistency for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving energy efficiency of DRAM by exploiting half page row access",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3b: Interconnect",
+   "chairs": [
+    "Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OSCAR: Orchestrating STT-RAM cache traffic for heterogeneous CPU-GPU architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A unified memory network architecture for in-memory computing in commodity servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contention-based congestion management in large-scale networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic error mitigation in NoCs using intelligent prediction techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing data movement energy via online data clustering and encoding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4a: Multicore",
+   "chairs": [
+    "Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Racer: TSO consistency via race detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting semantic commutativity in hardware speculation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CANDY: Enabling coherent DRAM caches for multi-node systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "C3D: Mitigating the NUMA bottleneck via coherent DRAM caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4b: Security",
+   "chairs": [
+    "Koji Inoue {Koji Inoue Dblpgcxifc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantifying and improving the efficiency of hardware-based mobile malware detectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PoisonIvy: Safe speculation for secure memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReplayConfusion: Detecting cache-based covert channel attacks using record and replay",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jump over ASLR: Attacking branch predictors to bypass ASLR",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5a: Approximate Computing",
+   "chairs": [
+    "Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Concise loads and stores: The case for an asymmetric compute-memory architecture for approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approxilyzer: Towards a systematic framework for instruction-level approximate computing and its application to hardware resiliency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Bunker Cache for spatio-value approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5b: Accelerators 1",
+   "chairs": [
+    "Tao Li {Tao Li Dblphfxegabyg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HARE: Hardware accelerator for regular expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The microarchitecture of a real-time robot motion planning accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient data supply for hardware accelerators with prefetching and access/execute decoupling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6a: Accelerators 2",
+   "chairs": [
+    "Ren-Shuo Liu {Ren-Shuo Liu Dblpbcexcagb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An ultra low-power hardware accelerator for automatic speech recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-designing accelerators and SoC interfaces using gem5-Aladdin",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chainsaw: Von-neumann accelerators to leverage fused instruction chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chameleon: Versatile and practical near-DRAM acceleration architecture for large memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6b: Mobile & Power Mgmt",
+   "chairs": [
+    "Jaewoong Sim {Jaewoong Sim Dblpcfxbajff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A patch memory system for image processing and computer vision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating programmable architectures for imaging and vision applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Redefining QoS and customizing the power management policy to satisfy individual mobile users",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Snatch: Opportunistically reassigning power allocation between processor and memory in 3D stacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ti-states: Processor power management in the temperature inversion region",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Best Paper Candidates",
+   "chairs": [
+    "Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc}",
+    "Hsien-Hsin Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graphicionado: A high-performance and energy-efficient accelerator for graph analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving bank-level parallelism for irregular applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delegated persist ordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral profiling: Observer-effect-free profiling by monitoring EM emanations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Path confidence based lookahead prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous runahead: Transparent hardware acceleration for memory intensive workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Rapid Exploration of Accelerator-rich Architectures: Automation from Concept to Prototyping (tutorial)",
+     "authors": [
+      "Jason Cong {Jason Cong Dblpcxjasoncong}",
+      "Zhenman Fang {Zhenman Fang Dblpeexbaadc}",
+      "Yakun Sophia Shao {Yakun Sophia Shao Dblpbddxjjeb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Intel Graphics Architecture: ISA and Microarchitecture (tutorial)",
+     "authors": [
+      "Subramaniam Maiyuran {Subramaniam Maiyuran Dblpbcxbajhj}",
+      "Jason Ross {Jason Ross Dblpbiaxfdfb}",
+      "Ken Lueh {Guei-Yuan Lueh Dblpbexggcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tejas: a versatile Java based architectural simulator (tutorial)",
+     "authors": [
+      "Prathmesh Kallurkar {Prathmesh Kallurkar Dblpbefxhijf}",
+      "Smruti Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Hardware Architectures for Deep Neural Networks (tutorial)",
+     "authors": [
+      "Joel Emer {Joel S. Emer Dblphdxccdb}",
+      "Vivienne Sze {Vivienne Sze Dblpejxdcaj}",
+      "Yu-Hsin Chen"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Existing and Emerging Memory Technologies and Circuits (tutorial)",
+     "authors": [
+      "Meng-Fan Chang {Meng-Fan Chang Dblpijxgjde}",
+      "Yue-Der Chih {Yue-Der Chih Dblpceaxadjb}",
+      "Helia Naeimi {Helia Naeimi Dblpcexdife}",
+      "Darsen Lu",
+      "Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}",
+      "Dinesh Somasekhar {Dinesh Somasekhar Dblpfdxfidg}",
+      "Shigeki Tomishima {Shigeki Tomishima Dblpccxecdh}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxmargaretmartonosi": "m/MargaretMartonosi",
+  "Dblpacxbhdc": "02/1732",
+  "Dblpiaxbbga": "80/1160",
+  "Dblpbgixfjjc": "168/5992",
+  "Dblpacxibaf": "02/8105",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblpfgxjbcc": "56/9122",
+  "Dblpdfxegdhyb": "35/4637-1",
+  "Dblpeafxeafh": "405/4057",
+  "Dblpdgxbdia": "36/1380",
+  "Dblpcgxjgff": "26/9655",
+  "Dblpgcxifc": "62/852",
+  "Dblpmxandreasmoshovos": "m/AndreasMoshovos",
+  "Dblphfxegabyg": "75/4601-6",
+  "Dblpbcexcagb": "124/2061",
+  "Dblpcfxbajff": "25/10955",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpeexbaadc": "44/10032",
+  "Dblpbddxjjeb": "133/9941",
+  "Dblpbcxbajhj": "12/10979",
+  "Dblpbiaxfdfb": "180/5351",
+  "Dblpbexggcj": "14/6629",
+  "Dblpbefxhijf": "145/7895",
+  "Dblpsxsmrutirsarangi": "s/SmrutiRSarangi",
+  "Dblphdxccdb": "73/2231",
+  "Dblpejxdcaj": "49/3209",
+  "Dblpijxgjde": "89/6934",
+  "Dblpceaxadjb": "240/0391",
+  "Dblpcexdife": "24/3854",
+  "Dblpdfxfcjc": "35/5292",
+  "Dblpfdxfidg": "53/5836",
+  "Dblpccxecdh": "22/4237"
+ }
+}

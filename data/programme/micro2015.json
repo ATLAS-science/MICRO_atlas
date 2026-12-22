@@ -1,0 +1,501 @@
+{
+ "year": 2015,
+ "source": "https://www.microarch.org/micro48/files/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Moinuddin Qureshi {Moinuddin K. Qureshi Dblpgaxgjde}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Human Intranet - Where Swarms and Humans Meet",
+     "authors": [
+      "Jan Rabaey {Jan M. Rabaey Dblprxjmrabaey}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Preparing for a Post Moore's Law World",
+     "authors": [
+      "Todd Austin {Todd M. Austin Dblpaxtoddmaustin}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 3",
+   "chairs": [
+    "Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Future Processor/Memory System Architecture",
+     "authors": [
+      "J. Thomas Pawlowski {J. Thomas Pawlowski Dblpbfdxfjia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Joel Emer {Joel S. Emer Dblphdxccdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large pages and lightweight memory management in virtualized environments: can you have it both ways?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting commutativity to reduce the cost of updates to shared data in cache-coherent systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CCICheck: using µhb graphs to verify the coherence-consistency interface",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session A1: Cache",
+   "chairs": [
+    "Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HyComp: a hybrid cache compression method for selection of data-type-specific compression methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Doppelgänger: a cache for approximate computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The application slowdown model: quantifying and controlling the impact of inter-application interference at shared caches and main memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MORC: a manycore-oriented compressed cache",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session A2: Security",
+   "chairs": [
+    "Edward Suh {Edward Suh Dblpdixgfei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Avoiding information leakage in the memory controller with fixed service policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fork path: improving efficiency of ORAM by removing redundant memory accesses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locking down insecure indirection with hardware-based control-data isolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Authenticache: harnessing cache ECC for system authentication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session B1: Prefetching",
+   "chairs": [
+    "Aamer Jaleel {Aamer Jaleel Dblpjjxgjae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficiently prefetching complex address patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-contained, accurate precomputation prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confluence: unified instruction supply for scale-out servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IMP: indirect memory prefetcher",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session B2: Concurrency",
+   "chairs": [
+    "Nam Sung Kim {Nam Sung Kim Dblpbixbeac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DeSC: decoupled supply-compute communication management for heterogeneous architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient warp execution in presence of divergence with collaborative context collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control flow coalescing on a hybrid dataflow/von Neumann GPGPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable architecture for ordered parallelism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session C1: DRAM",
+   "chairs": [
+    "Daniel Sanchez {Daniel Sánchez Dblpghxcadayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "More is less: improving the energy efficiency of data movement via opportunistic use of sparse codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving DRAM latency with dynamic asymmetric subarray",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gather-scatter DRAM: in-DRAM address translation to improve the spatial locality of non-unit strided accesses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session C2: Voltage",
+   "chairs": [
+    "Murali Annavaram {Murali Annavaram Dblpacxfibc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The CRISP performance model for dynamic voltage and frequency scaling in a GPGPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe limits on voltage reduction efficiency in GPUs: a direct measurement approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive guardband scheduling to improve system-level efficiency of the POWER7+",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session D1: Micro-architecture",
+   "chairs": [
+    "Uri Weiser {Uri C. Weiser Dblpdfxbced}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DynaMOS: dynamic schedule migration for heterogeneous cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Long term parking (LTP): criticality-aware resource allocation in OOO processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The inner most loop iteration counter: a new dimension in branch history",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Filtered runahead execution with a runahead buffer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bungee jumps: accelerating indirect branches through HW/SW co-design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session D2: GPU",
+   "chairs": [
+    "Tor Aamodt {Tor M. Aamodt Dblpaxtormaamodt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SAWS: synchronization aware GPGPU warp scheduling for multiple independent warp schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling coordinated register allocation and thread-level parallelism optimization for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Free launch: optimizing GPU dynamic kernel launches through thread reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU register file virtualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WarpPool: sharing requests with inter-warp coalescing for throughput processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session E1: Accelerator",
+   "chairs": [
+    "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ultra-low power render-based collision detection for CPU/GPU systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Execution time prediction for energy-efficient hardware accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Border control: sandboxing accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural acceleration for GPU throughput processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neuromorphic accelerators: a comparison between neuroscience and machine-learning approaches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session E2: Mobile & Emerging Systems",
+   "chairs": [
+    "Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prediction-guided performance-energy trade-off for interactive applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture-aware automatic computation offload for native applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast support for unstructured data processing: the unified automata processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling interposer-based disintegration of multi-core processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DCS: a fast and scalable device-centric server architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session F1: Datacenter",
+   "chairs": [
+    "Mike Ferdman {Michael Ferdman Dblpegxedhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling the implications of DRAM failures and protection techniques on datacenter TCO",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TimeTrader: exploiting latency tail to save datacenter energy for online search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rubik: fast analytical power management for latency-critical systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session F2: Memory Systems",
+   "chairs": [
+    "Andre Seznec {André Seznec Dblpaixgaee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CLEAN-ECC: high reliability ECC for adaptive granularity memory system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vCache: architectural support for transparent and isolated virtual LLCs in virtualized environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integrated concurrency and core-ISA architectural envelope definition, and test oracle, for IBM POWER multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session G1: Coherence, Consistency, Persistency",
+   "chairs": [
+    "Thomas Wenisch {Thomas F. Wenisch Dblpabxbcic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient GPU synchronization without scopes: saying no to complex consistency models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient persist barriers for multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ThyNVM: enabling software-transparent crash consistency in persistent memory systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coherence domain restriction on large scale systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently enforcing strong memory ordering in GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session G2: Modeling & Characterisation",
+   "chairs": [
+    "Hsien-Hsin Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing, modeling, and improving the QoE of mobile devices with low battery level",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-architecture performance prediction (XAPP) using CPU code to predict GPU performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fast and accurate analytical technique to compute the AVF of sequential bits in a processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling portable energy efficiency with memory accelerated library",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microarchitectural implications of event-driven server-side web applications",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxjmrabaey": "r/JMRabaey",
+  "Dblpgaxgjde": "60/6934",
+  "Dblpaxtoddmaustin": "a/ToddMAustin",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblpbfdxfjia": "153/5980",
+  "Dblpdfxfcjc": "35/5292",
+  "Dblphdxccdb": "73/2231",
+  "Dblpjjxhgj": "99/769",
+  "Dblpdixgfei": "38/6548",
+  "Dblpjjxgjae": "99/6904",
+  "Dblpbixbeac": "18/1402",
+  "Dblpghxcadayd": "67/2030-3",
+  "Dblpacxfibc": "02/5812",
+  "Dblpdfxbced": "35/1243",
+  "Dblpaxtormaamodt": "a/TorMAamodt",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblpiixcgba": "88/2610",
+  "Dblpegxedhh": "46/4377",
+  "Dblpaixgaee": "08/6044",
+  "Dblpabxbcic": "01/1282",
+  "Dblpbgixfjjc": "168/5992"
+ }
+}

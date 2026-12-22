@@ -1,0 +1,242 @@
+{
+ "year": 1996,
+ "source": "https://www.microarch.org/micro29/final2.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Featured speakers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Overcoming Superscalar Limitations",
+     "authors": [
+      "Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Migration of Functions to the Main CPU",
+     "authors": [
+      "Robert Montoye {Robert K. Montoye Dblpjbxfdfh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Persistent Rescheduled-page Cache for Low Overhead Object Code Compatibility in VLIW Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating a Misprediction Recovery Cache (MRC) into a Superscalar Pipeline",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trace Cache: A Low Latency Approach to High Bandwidth Instruction Fetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accurate and Practical Profile-driven Compilation Using the Profile Buffer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Path Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profile-driven Instruction Level Parallel Scheduling with Application to Super Blocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speculative Hedge: Regulating Compile-time Speculation Against Profile Variations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hot Cold Optimization of Large Windows/NT Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Java Bytecode to Native Code Translation: The Caffeine Prototype and Preliminary Results",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis Techniques for Predicated Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Predicate Analysis and Its Application to Register Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modulo Scheduling of Loops in Control-intensive Non-numeric Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Assigning Confidence to Conditional Branch Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler Synthesized Dynamic Branch Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wrong-path Instruction Prefetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design Decisions Influencing the UltraSPARC's Instruction Fetch Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increasing the Instruction Fetch Rate via Block-structured Instruction Set Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instruction Fetch Mechanisms for VLIW Architectures with Compressed Encodings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tango: A Hardware-Based Data Prefetching Technique for Superscalar Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exceeding the Dataflow Limit via Value Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Performance Potential of Data Dependence Speculation & Collapsing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Heuristics for Register-Constrained Software Pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software Pipelining Loops with Conditional Branches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Loop Transformations Considering Caches and Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Instruction Scheduling and Executable Editing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instruction Scheduling for the HP PA-8000",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meld Scheduling: Relaxing Scheduling Constraints Across Region Boundaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Custom-fit Processors: Letting Applications Define Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization for a Superscalar Out-of-Order Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of Machine Descriptions for Efficient Use",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpvxsvassiliadis": "v/SVassiliadis",
+  "Dblpjbxfdfh": "91/5357"
+ }
+}

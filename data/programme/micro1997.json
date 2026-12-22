@@ -1,0 +1,283 @@
+{
+ "year": 1997,
+ "source": "https://www.microarch.org/micro30/ap30.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote Speech",
+     "authors": [
+      "Bob Colwell {Robert P. Colwell Dblpcxrobertpcolwell}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Some Reflections on Computer Engineering: 30 Years After the 360 Model 91",
+     "authors": [
+      "Mike Flynn {Michael J. Flynn Dblpfxmichaeljflynn}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Instruction Fetch",
+   "chairs": [
+    "Brad Calder {Brad Calder Dblpcxbradcalder}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The bi-Mode Branch Predictor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Path-Based Next Trace Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing the Performance Impact of Instruction Cache Misses by Writing Instructions into the Reservation Stations Out-of-Order",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Data cache improvements",
+   "chairs": [
+    "Jim Bondi {James O. Bondi Dblpfbxcieh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On High-Bandwidth Data Cache Design for Multi-Issue Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Run-Time Spatial Locality Detection and Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparison of Data Prefetching on an Access Decoupled and Superscalar Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Design and Performance of a Conflict-Avoiding Cache",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prediction Caches for Superscalar Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: ILP Compiler Techniques I",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Balancing Control Flow and Predication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Scheduling Techniques on a SPARC-based VLIW Testbed",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tuning Compiler Optimizations for Simultaneous Multithreading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Dead Value Information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Novel Microarchitectures",
+   "chairs": [
+    "Ilan Spillinger {Ilan Y. Spillinger Dblpeexdfia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trace Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Multicluster Architecture: Reducing Cycle Time Through Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Out-of-Order Vector Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Initial Results on the Performance and Cost of Vector Microprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Memory for Embedded Processors",
+   "chairs": [
+    "Andy Wolfe {Andy Wolfe Dblpbgjxigeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Filter Cache: An Energy Efficient Memory Structure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Code Density Using Compression Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Procedure Based Program Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Load/Store Tuning",
+   "chairs": [
+    "Dean Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving the Accuracy and Performance of Memory Communication Through Renaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microarchitecture Support for Improving the Performance of Load Target Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Streamlining Inter-Operation Memory Communication via Data Dependence Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Value Prediction",
+   "chairs": [
+    "Nancy Warter-Perez {Nancy J. Warter-Perez Dblpffxcdag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Predictability of Data Values",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Value Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can Program Profiling Support Value Prediction?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly Accurate Data Value Prediction Using Hybrid Predictors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Profiling and Benchmarking",
+   "chairs": [
+    "Steve Beaty {Steven J. Beaty Dblpafxcfje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ProfileMe: Hardware Support for Instruction-Level Profiling on Out-of-Order Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Procedure Placement Using Temporal Ordering Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Data Cache Misses in Non-Numeric Applications through Correlation Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Available Parallelism in Video Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MediaBench: A Tool for Evaluating and Synthesizing Multimedia and Communicatons Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: ILP Compiler Techniques II",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cache Sensitive Modulo Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unroll-and-Jam Using Uniformly Generated Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource-Sensitive Profile-Directed Data Flow Analysis for Code Optimization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxrobertpcolwell": "c/RobertPColwell",
+  "Dblpfxmichaeljflynn": "f/MichaelJFlynn",
+  "Dblpcxbradcalder": "c/BradCalder",
+  "Dblpfbxcieh": "51/2847",
+  "Dblpicxigg": "82/866",
+  "Dblpeexdfia": "44/3580",
+  "Dblpbgjxigeg": "169/8646",
+  "Dblptxdeanmtullsen": "t/DeanMTullsen",
+  "Dblpffxcdag": "55/2306",
+  "Dblpafxcfje": "05/2594",
+  "Dblpmxsamahlke": "m/SAMahlke"
+ }
+}

@@ -1,0 +1,36 @@
+# MICRO 1973
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Correctness and equivalence of straight line microprograms | C. V. Ramamoorthy {C. V. Ramamoorthy Dblpibxfbhh}; K. S. Shankar {K. S. Shankar Dblpijxeafh}
+Main memory for user microprogram residence - an analysis | Richard T. Thomas {Richard T. Thomas Dblpbfbxdfbj}
+A microprogramming language for the B-1726 | David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}; Daniel E. Atkins {Daniel E. Atkins Dblpcjxfdfh}
+Controlled graphs and instructions | Guy G. Boulaye {Guy G. Boulaye Dblpjcxda}; Louise H. Jones {Louise H. Jones Dblpcjxeiea}
+Three ECL designs for microprogrammable Writable Control Stores | John F. McDonald {John F. McDonald Dblphhxebheyb}; Ronald G. Harris {Ronald G. Harris Dblpbfxhhfe}; James E. Sustman {James E. Sustman Dblpifxhhff}
+Asynchronous network of specific microprocessors | François Dromard {François Dromard Dblpgbxedfj}; Gérard L. M. Noguez {Gérard L. M. Noguez Dblpbfbxfeec}
+An APL microprogramming structure | Stanley M. Nissen {Stanley M. Nissen Dblpbfbxfefa}; Steven J. Wallach {Steven J. Wallach Dblpchxgefa}
+Architectural flexibility in microprogramming | Piero A. Biga {Piero A. Biga Dblpbfbxfeef}; Enrico C. Grillo {Enrico C. Grillo Dblpbfbxfefh}; A. E. Werbrouck {A. E. Werbrouck Dblpbfbxfdje}
+Organizing computer systems for learnability and useability | Paul Constantine Anagnostopoulos {Paul Constantine Anagnostopoulos Dblpbcfxdicg}
+Experiences in asynchrony | Jean Suchard {Jean Suchard Dblpdhxcaej}
+Microprogramming in large scale architecture | J. R. Douglas {J. R. Douglas Dblpbfbxfege}
+A microprogrammed data communications procedure controller | Danièle Dromard {Danièle Dromard Dblpcaxcejg}; O. Gibergues {O. Gibergues Dblpbfbxfefg}
+Memory utilization for a dynamically microprogrammed computer | Paul D. Stigall {Paul D. Stigall Dblpihxeihc}
+The heuristic synthesis of applications-oriented microcode | Abd-Elfattah Mohamed Abd-alla {Abd-Elfattah Mohamed Abd-alla Dblpbfbxdfea}; David Carl Karlgaard {David Carl Karlgaard Dblpbfbxfdgg}
+Recursive microprogramming in a syntax recognizer | Yaohan Chu {Yaohan Chu Dblpcxyaohanchu}
+Name resolutions using a microprogrammed interpretive technique | Stanley Habib {Stanley Habib Dblpbhxgjj}
+PRIME - a processor design for character recognition | M. J. Kimmel {M. J. Kimmel Dblpbfbxfdji}
+An interactive debugger for software and firmware | Morrie Gasser {Morrie Gasser Dblpjgxfahi}
+Microdiagnostics for minicomputers | Michael Andrews {Michael Andrews Dblpgbxgagb}
+A micro controlled peripheral processor | E. T. Barron {E. T. Barron Dblpbfbxfeeg}; Robert M. Glorioso {Robert M. Glorioso Dblphdxeeeg}
+A microprogrammable display processor concept | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Klaus D. Mueller {Klaus D. Mueller Dblpbfbxfdjb}
+Microprogrammed multiprocessor graphic controller | André Bernardy {André Bernardy Dblpbfbxfeeh}
+The application of programming language techniques to the design and development of microprogramming languages | Ashok K. Agrawala {Ashok K. Agrawala Dblpaxashokkagrawala}; Tomlinson Gene Rauscher {Tomlinson Gene Rauscher Dblpffxgdbc}
+A higher level language for micro-programming | C. V. Ramamoorthy {C. V. Ramamoorthy Dblpibxfbhh}; M. Tabandeh {M. Tabandeh Dblphdxccij}; Masahiro Tsuchiya {Masahiro Tsuchiya Dblpjbxcafd}
+Design of a microprogramming language | Gérard L. M. Noguez {Gérard L. M. Noguez Dblpbfbxfeec}
+FORTRAN enhancement | Han Park {Han Park Dblpaexgejb}
+Development of courses in microprogramming | Masahiro Tsuchiya {Masahiro Tsuchiya Dblpjbxcafd}
+Microprogramming in the educational environment | Larry L. Wear {Larry L. Wear Dblphfxjfch}
+Teaching basic computer organization through "microprogramming" | Miriam R. Tausner {Miriam R. Tausner Dblphcxfbdb}
+Architecture trade-offs in programmable signal processing | John C. Murtha {John C. Murtha Dblpjfxgcgb}
+The SPS-41 and SPS-81 programmable digital signal processors | Joseph R. Fisher {Joseph R. Fisher Dblpbebxdhfa}
+Pipelined microprogrammed control of a real-time signal processor | David D. Lynch {David D. Lynch Dblpbfbxfeee}; Lee W. Tower {Lee W. Tower Dblpbfbxfdid}
+Micro emulation: When to do it and when not to do it | Lee W. Hoevel {Lee W. Hoevel Dblpedxejfc}

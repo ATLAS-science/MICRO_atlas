@@ -1,0 +1,17 @@
+# MICRO 1972
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Initialization of microprogrammed machines | Helmut Painke {Helmut Painke Dblpgixccjb}
+Optimal selection of functional components for microprogrammable central processing units | David Hinshaw {David Hinshaw Dblpbfbxfeed}; Keki B. Irani {Keki B. Irani Dblpixkekibirani}
+A microprogrammed implementation of a block structured architecture | Michael J. Lutz {Michael J. Lutz Dblpafxefdi}; Michael J. Manthey {Michael J. Manthey Dblpgdxdbcg}
+Microprogrammed implementation of computer measurement techniques | Harry J. Saal {Harry J. Saal Dblpgexccad}; Leonard J. Shustek {Leonard J. Shustek Dblpacxbchd}
+An annotated bibliography on microprogramming: late 1969 - early 1972 | Louise H. Jones {Louise H. Jones Dblpcjxeiea}; Kenneth T. Carvin {Kenneth T. Carvin Dblpbfbxfdjh}; Janet Hauser {Janet Hauser Dblpbfbxfdgd}; Paul Herrmann {Paul Herrmann Dblpiexfejyc}; Frank Pehrson {Frank Pehrson Dblpbfbxfebb}; Harold Reksten {Harold Reksten Dblpbfbxfdga}; Patricia Van Name {Patricia Van Name Dblpbfbxfdhf}
+The use of a writable control memory in a multiprogramming environment | Maurice V. Wilkes {Maurice V. Wilkes Dblpwxmauricevwilkes}
+A standardized microprogram sequencing control with a push down storage | Gérard L. M. Noguez {Gérard L. M. Noguez Dblpbfbxfeec}
+Microprogramming as a technique to minimize card types in high performance machine design | Charles M. Chu {Charles M. Chu Dblpbfbxfdgh}; Carl L. Olds {Carl L. Olds Dblpbfbxfeci}
+Microprogramming with statements of higher-level languages | Helmut Berndt {Helmut Berndt Dblphjxbieg}
+The L-machine: a computer instruction set for the efficient execution of high-level language programs | Bradford W. Wade {Bradford W. Wade Dblpfjxdfhf}; Victor B. Schneider {Victor B. Schneider Dblpagxciad}
+Ternary computers: part I: motivation for ternary computers | Gideon Frieder {Gideon Frieder Dblpbgxghea}
+Ternary computers: part 2: emulation of a ternary computer | Gideon Frieder {Gideon Frieder Dblpbgxghea}; Clement Luk {Clement Luk Dblpijxeddj}
+ISPMET: a study in automatic emulator generation | D. F. Goessling {D. F. Goessling Dblpbfbxfdhi}; John F. McDonald {John F. McDonald Dblphhxebheyb}
+A technique for micro-simulation the software "machine" | M. Belsole {M. Belsole Dblpbfbxfdic}; D. Sarchet {D. Sarchet Dblpbfbxfecf}

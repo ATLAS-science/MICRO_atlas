@@ -1,0 +1,37 @@
+# MICRO 1990
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Instruction sets and their implementations | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+VLIW-in-the-large: a model for fine grain parallelism exploitation on distributed memory multiprocessors | Marco Danelutto {Marco Danelutto Dblpdfxdifc}; Marco Vanneschi {Marco Vanneschi Dblpeaxebfh}
+A software pipelining based VLIW architecture and optimizing compiler | Bogong Su {Bogong Su Dblpgexdijh}; Jian Wang {Jian Wang Dblpdjxeejyeg}; Zhizhong Tang {Zhizhong Tang Dblpigxghaa}; Wei Zhao {Wei Zhao Dblpbibxcifc}; Yimin Wu {Yimin Wu Dblpgaxhba}
+A fine-grained MIMD architecture based upon register channels | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Hardware implementation of a general multi-way jump mechanism | Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}; Scott D. Carson {Scott D. Carson Dblpaaxcieb}; Ashok K. Agrawala {Ashok K. Agrawala Dblpaxashokkagrawala}
+Software pipelining: a comparison and improvement | Reese B. Jones {Reese B. Jones Dblpjexeijd}; Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+Using a lookahead window in a compaction-based parallelizing compiler | Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+Realistic scheduling: compaction for pipelined architectures | Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Roni Potasman {Roni Potasman Dblpafxehbc}
+An evaluation system for application specific architectures | Alessandro De Gloria {Alessandro De Gloria Dblpgfxcggi}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}
+A framework for high-speed controller design | Johannes M. Mulder {Hans M. Mulder Dblpbcxddih}; Robert J. Portier {Robert J. Portier Dblpdadxbgdi}; A. Srivastava {A. Srivastava Dblpedxdgie}
+High-level microprogramming: an optimizing C compiler for a processing element of a CAD accelerator | Paul Kenyon {Paul Kenyon Dblpdfxcedf}; Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}; Sharad C. Seth {Sharad C. Seth Dblpbfxddhc}
+Post-compaction register assignment in a retargetable compiler | Philip H. Sweany {Philip H. Sweany Dblpsxphiliphsweany}; Steven J. Beaty {Steven J. Beaty Dblpafxcfje}
+Motivation and framework for using genetic algorithms for microcode compaction | Steven J. Beaty {Steven J. Beaty Dblpafxcfje}; L. Darrell Whitley {L. Darrell Whitley Dblpwxldarrellwhitley}; Gearold Johnson {Gearold Johnson Dblpffxbfjh}
+Ideograph/Ideogram: framework/hardware for eager evaluation | S. ShouHan Wang {S. ShouHan Wang Dblpidxdcdh}; Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}
+An instruction reoderer for pipelined computers | Jong-Jiann Shieh {Jong-Jiann Shieh Dblpagxffed}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+Optimization on instruction reorganization | Feipei Lai {Feipei Lai Dblpgjxdjbd}; Hung-Chang Lee {Hung-Chang Lee Dblpbbxbffa}; Chun-Luh Lee {Chun-Luh Lee Dblpchxcdji}
+Automatic synthesis of a dual-PLA controller with a counter | David Binger {David Binger Dblpjcxfe}; David Knapp {David Knapp Dblpafxgbf}
+Interconnection synthesis with geometric constraints | Forrest Brewer {Forrest Brewer Dblpibxffeb}; Barry M. Pangrle {Barry M. Pangrle Dblpdhxebjh}; Andrew Seawright {Andrew Seawright Dblpffxfee}
+An application of L systems to local microcode synthesis | Farhad Mavaddat {Farhad Mavaddat Dblpfhxbaii}; M. Mahmood {M. Mahmood Dblpjixgaed}; Mantis H. M. Cheng {Mantis H. M. Cheng Dblpjdxffej}
+The selection of optimal cache lines for microprocessor-based controllers | Tsang-Ling Sheu {Tsang-Ling Sheu Dblpahxfbaj}; Yuan-Bao Shieh {Yuan-Bao Shieh Dblphhxgcba}; Woei Lin {Woei Lin Dblphjxhaad}
+Address compression through base register caching | Arvin Park {Arvin Park Dblpfjxgdhi}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}
+A memory management unit and cache controller for the MARS system | Feipei Lai {Feipei Lai Dblpgjxdjbd}; Chyuan-Yow Wu {Chyuan-Yow Wu Dblpbdxdcbj}; Tai-Ming Parng {Tai-Ming Parng Dblpdcxbjgj}
+An evaluation of functional unit lengths for single-chip processors | Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Andrew R. Pleszkun {Andrew R. Pleszkun Dblpfixgfbe}
+A multiple floating point coprocessor architecture | Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}; P. Michael Farmwald {P. Michael Farmwald Dblpbcxgjej}
+A barrel shift microsystem for parallel processing | Reuven Bakalash {Reuven Bakalash Dblpjixbai}; Zhong Xu {Zhong Xu Dblpchxbdae}
+PRISM architecture: parallel and pipeline features | Beverly Gocal {Beverly Gocal Dblpbjxgiab}
+Topologies for the parallel backtracking Prolog engine | Leonardo Campanale {Leonardo Campanale Dblpdaixcgcb}; Mario De Blasi {Mario De Blasi Dblpiexcggb}; Anna Gentile {Anna Gentile Dblpbixbgbd}; F. Greco {F. Greco Dblpiixcbig}
+A high-level microprogrammed processor | Christian Iseli {Christian Iseli Dblpdaxcgjb}; Eduardo Sanchez {Eduardo Sanchez Dblpfexbabc}
+SMDSS - a structured microcode development and simulation system | Djahida Smati {Djahida Smati Dblpgexeibd}; Jerry P.-C. Hwang {Jerry P.-C. Hwang Dblphjxgbaf}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+On the testing of microprogrammed processor | Suntae Hwang {Suntae Hwang Dblpfbxeieg}; Rochit Rajsuman {Rochit Rajsuman Dblpebxecff}; Yashwant K. Malaiya {Yashwant K. Malaiya Dblpmxykmalaiya}
+A weighted technique for programmable logic devices minimization | C. Hwa Chang {C. Hwa Chang Dblpeixbgjc}; Hammad K. Azzam {Hammad K. Azzam Dblpbcxeaie}
+Microprogramming heritage of RISC design | Liwen Shih {Liwen Shih Dblpbcxefgi}
+A survey on bit dimension optimization strategies of microprograms | Sunil R. Das {Sunil R. Das Dblpabxgie}; Amiya Nayak {Amiya Nayak Dblpaaxgjcc}
+A model of a microprogrammed functional-oriented computing unit | Monica Alderighi {Monica Alderighi Dblpbaxgghc}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}

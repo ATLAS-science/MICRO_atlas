@@ -1,0 +1,30 @@
+# MICRO 1993
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Efficient scheduling of fine grain parallelism in loops | M. Rajagopalan {M. Rajagopalan Dblpddxghac}; Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+Employing finite automata for resource scheduling | Thomas Müller {Thomas Müller Dblpdixgdbaybc}
+GPMB - software pipelining branch-intensive loops | Zhizhong Tang {Zhizhong Tang Dblpigxghaa}; Gang Chen {Gang Chen Dblpghxgdid}; Chihong Zhang {Chihong Zhang Dblphfxddef}; Yingwei Zhang {Yingwei Zhang Dblpfexbfjb}; Bogong Su {Bogong Su Dblpgexdijh}; Stanley Habib {Stanley Habib Dblpbhxgjj}
+A microarchitectural performance evaluation of a 3.2 Gbyte/s microprocessor bus | Tim J. Stanley {Tim J. Stanley Dblpifxbjfe}; Michael Upton {Michael Upton Dblpdaxehhc}; Patrick Sherhart {Patrick Sherhart Dblphhxchaj}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}; Richard B. Brown {Richard B. Brown Dblpgbxcgbd}
+Two-ported cache alternatives for superscalar processors | Andrew Wolfe {Andrew Wolfe Dblpaexcef}; Rodney Boleyn {Rodney Boleyn Dblpgixbiah}
+A study on the number of memory ports in multiple instruction issue machines | Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+The 16-fold way: a microparallel taxonomy | Barton Sano {Barton Sano Dblpdaxgfcd}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+A comparative performance evaluation of various state maintenance mechanisms | Michael Butler {Michael Butler Dblpgbxddab}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Dynamically scheduled VLIW processors | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+Prophetic branches: a branch architecture for code compaction and efficient execution | Apoorv Srivastava {Apoorv Srivastava Dblpjexedec}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+A comparision of superscalar and decoupled access/execute architectures | Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; Pius Ng {Pius Ng Dblphdxbjhc}; Phil Nico {Phil Nico Dblpghxgeie}
+Measuring limits of parallelism and characterizing its vulnerability to resource constraints | Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}; Pradeep K. Dubey {Pradeep K. Dubey Dblpegxghff}; Ravi Nair {Ravi Nair Dblpcfxiac}
+An evaluation of bottom-up and top-down thread generation techniques | A. P. Wim Böhm {A. P. Wim Böhm Dblpbxapwbohm}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}; Bhanu Shankar {Bhanu Shankar Dblpfdxbghj}; Lucas Roh {Lucas Roh Dblpcjxceab}
+Techniques for extracting instruction level parallelism on MIMD architectures | Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}
+Predictability of load/store instruction latencies | Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}; Rabin A. Sugumar {Rabin A. Sugumar Dblpdcxcefb}; Daniel Windheiser {Daniel Windheiser Dblpjcxfebf}; B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}; Rajiv Gupta {Rajiv Gupta Dblpbibxcgjh}
+Control flow prediction for dynamic ILP processors | Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Branch history table indexing to prevent pipeline bubbles in wide-issue superscalar processors | Tse-Yu Yeh {Tse-Yu Yeh Dblpfhxdjbi}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Clocked and asynchronous instruction pipelines | Mark A. Franklin {Mark A. Franklin Dblpehxdbhh}; Tienyo Pan {Tienyo Pan Dblpcbxbbid}
+An analysis of dynamic scheduling techniques for symbolic applications | Alessandra Costa {Alessandra Costa Dblpcbxgbb}; Alessandro De Gloria {Alessandro De Gloria Dblpgfxcggi}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}; Mauro Olivieri {Mauro Olivieri Dblphexdehc}
+MIDEE: smoothing branch and instruction cache miss penalties on deep pipelines | Nathalie Drach {Nathalie Drach Dblpnxnathaliedrach}; André Seznec {André Seznec Dblpaixgaee}
+Register renaming and dynamic speculation: an alternative approach | Mayan Moudgill {Mayan Moudgill Dblpahxghbf}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Speculative execution exception recovery using write-back suppression | Roger A. Bringmann {Roger A. Bringmann Dblpeaxbfhj}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Richard E. Hank {Richard E. Hank Dblpjcxgghj}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+EXPLORER: a retargetable and visualization-based trace-driven simulator for superscalar processors | Trung A. Diep {Trung A. Diep Dblpeaxchee}; John Paul Shen {John Paul Shen Dblpjjxbehh}; Mike Phillip {Mike Phillip Dblpacxdbfc}
+An extended classification of inter-instruction dependency and its application in automatic synthesis of pipelined processors | Ing-Jer Huang {Ing-Jer Huang Dblpghxchfi}; Alvin M. Despain {Alvin M. Despain Dblpfaxdidc}
+Superblock formation using static program analysis | Richard E. Hank {Richard E. Hank Dblpjcxgghj}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Roger A. Bringmann {Roger A. Bringmann Dblpeaxbfhj}; John C. Gyllenhaal {John C. Gyllenhaal Dblpfaxdehj}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Instruction scheduling for the Motorola 88110 | Mark Smotherman {Mark Smotherman Dblpsxmarksmotherman}; Shuchi Chawla {Shuchi Chawla Dblpbjxedi}; Stan Cox {Stan Cox Dblpfaxehac}; Brian A. Malloy {Brian A. Malloy Dblpmxbrianamalloy}
+A VLIW architecture based on shifting register files | H. Fatih Ugurdag {H. Fatih Ugurdag Dblpccxcifb}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}

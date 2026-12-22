@@ -1,0 +1,339 @@
+{
+ "year": 2004,
+ "source": "https://www.microarch.org/micro37/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "John Shen {John Shen Dblpjexheej}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Microarchitecture and Design Challenges for Gigascale Integration",
+     "authors": [
+      "Shekhar Borkar {Shekhar Borkar Dblpbxshekharyborkar}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Antonio González {Antonio González Dblpgxantoniogonzalezb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Single-Chip Multiprocessors: The Next Wave of Computer Architecture Innovation",
+     "authors": [
+      "Guri Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Instruction Collapsing",
+   "chairs": [
+    "Dean Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Strands: Collapsing Speculative Dependence Chains for Reducing Pipeline Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dataflow Mini-Graphs: Amplifying Superscalar Capacity and Bandwidth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-Specific Processing on a General-Purpose Core via Transparent Instruction Set Customization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Performance Evaluation",
+   "chairs": [
+    "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MicroLib: A Case for the Quantitative Comparison of Micro-Architecture Mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Synthesis of High-Speed Processor Simulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thermal Modeling, Characterization and Management of On-Chip Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Trace Analysis",
+   "chairs": [
+    "David Kaeli {David Kaeli Dblpebexdjjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pinpointing Representative Portions of Large Intel® Itanium® Programs with Dynamic Instrumentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Fuzzy Correlation between Code and Performance Predictability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Whole Execution Traces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Control Flow",
+   "chairs": [
+    "Doug Burger {Doug Burger Dblpbxdougburger}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wrong Path Events: Exploiting Unusual and Illegal Program Behavior for Early Misprediction Detection and Recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Single-Chip Multiprocessors: The Next Wave of Computer Architecture Innovation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control Flow Optimization Via Dynamic Reconvergence Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Adaptive Microarchitectures",
+   "chairs": [
+    "Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Case for Clumsy Packet Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamically Trading Frequency for Complexity in a GALS Microprocessor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Multithreaded/Multicore Processors",
+   "chairs": [
+    "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamically Controlled Resource Allocation in SMT Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced Multithreading: Increasing Throughput via a Low Cost Multithreading Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conjoined-Core Chip Multiprocessing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Security",
+   "chairs": [
+    "Yale Patt {Yale N. Patt Dblppxyalenpatt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware and Binary Modification Support for Code Pointer Protection From Buffer Overflow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minos: Control Data Attack Prevention Orthogonal to Memory Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hardware-Software Platform for Intrusion Prevention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RIFLE: An Architectural Framework for User-Centric Information-Flow Security",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Reliability",
+   "chairs": [
+    "Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Resource Sharing in Concurrent Error Detecting Superscalar Microarchitectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AccMon: Automatically Detecting Memory-Related Bugs via Program Counter-Based Invariants",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Code Generation and Optimization",
+   "chairs": [
+    "Jim Dehnert {James C. Dehnert Dblpicxigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Superblock Scheduling Using Enumeration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler Optimizations for Transaction Processing Workloads on Itanium® Linux Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Register Packing: Exploiting Narrow-Width Operands for Reducing Register File Pressure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Caches and Memory",
+   "chairs": [
+    "Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Managing Wire Delay in Large Chip-Multiprocessor Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache Refill/Access Decoupling for Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive History-Based Memory Schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Controller Optimizations for Web Servers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Real-time 3D Graphics Architecture (tutorial)",
+     "authors": [
+      "William R. Mark {William R. Mark Dblpfixbgah}",
+      "Henry Moreton {Henry Moreton Dblpgcxicjd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Virtual Machines: Architectures, Implementations and Applications (tutorial)",
+     "authors": [
+      "James E. Smith {James E. Smith Dblpbhxbjihyb}",
+      "Ravi Nair {Ravi Nair Dblpcfxiac}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Low Power Robust Computing (tutorial)",
+     "authors": [
+      "Todd Austin {Todd M. Austin Dblpaxtoddmaustin}",
+      "David Blaauw {David T. Blaauw Dblpbxdblaauw}",
+      "Trevor Mudge {Trevor N. Mudge Dblpmxtrevornmudge}",
+      "Dennis Sylvester {Dennis Sylvester Dblpidxgaea}",
+      "Krisztian Flautner {Krisztián Flautner Dblpbgxbiei}",
+      "Nam Sung Kim {Nam Sung Kim Dblpbixbeac}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Compilation System for Throughput-driven Multi-core Processors (tutorial)",
+     "authors": [
+      "Michael Chen",
+      "Erik Johnson {Erik Johnson Dblpeixfcfe}",
+      "Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxshekharyborkar": "b/ShekharYBorkar",
+  "Dblpjexheej": "94/7449",
+  "Dblpsxgurindarssohi": "s/GurindarSSohi",
+  "Dblpgxantoniogonzalezb": "g/AntonioGonzalez1",
+  "Dblptxdeanmtullsen": "t/DeanMTullsen",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpebexdjjh": "414/3997",
+  "Dblpbxdougburger": "b/DougBurger",
+  "Dblpfxbabakfalsafi": "f/BabakFalsafi",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas",
+  "Dblppxyalenpatt": "p/YaleNPatt",
+  "Dblpgxrajivgupta": "g/RajivGupta",
+  "Dblpicxigg": "82/866",
+  "Dblpmxsamahlke": "m/SAMahlke",
+  "Dblpfixbgah": "58/1607",
+  "Dblpgcxicjd": "62/8293",
+  "Dblpbhxbjihyb": "17/1987-1",
+  "Dblpcfxiac": "25/802",
+  "Dblpaxtoddmaustin": "a/ToddMAustin",
+  "Dblpbxdblaauw": "b/DBlaauw",
+  "Dblpmxtrevornmudge": "m/TrevorNMudge",
+  "Dblpidxgaea": "83/6040",
+  "Dblpbgxbiei": "16/1848",
+  "Dblpbixbeac": "18/1402",
+  "Dblpeixfcfe": "48/5254",
+  "Dblpjxroydzchingju": "j/RoyDzChingJu"
+ }
+}

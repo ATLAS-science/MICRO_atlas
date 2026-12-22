@@ -1,0 +1,28 @@
+# MICRO 1988
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Evaluation of a concurrent error detection method for microprogrammed control units | A. Bailas {A. Bailas Dblpdbxgbhe}; Larry L. Kinney {Larry L. Kinney Dblpfbxffgi}
+Modeling the effects of instruction queue loading on a static instruction stream micro-architecture | J. H. Jacobs {J. H. Jacobs Dblpafxbcij}; Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}; R. C. Ord {R. C. Ord Dblpdfxgbbc}
+Trace selection for compiling large C application programs to microcode | Pohua P. Chang {Pohua P. Chang Dblpbjxbgji}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Flexible processors: a promising application-specific processor design approach | Andrew Wolfe {Andrew Wolfe Dblpaexcef}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Implementing a Prolog machine with multiple functional units | Ashok Singhal {Ashok Singhal Dblpdfxgafa}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+The trap as a control flow mechanism | J. A. Chandross {J. A. Chandross Dblpgbxeja}; H. V. Jagadish {H. V. Jagadish Dblpjxhvjagadish}; Abhaya Asthana {Abhaya Asthana Dblpiixifj}
+A microcoded real-time executive for numeric support nodes distributed within embedded networks | James O. Bondi {James O. Bondi Dblpfbxcieh}
+Design of a testable RISC-to-CISC control architecture | Yashwant K. Malaiya {Yashwant K. Malaiya Dblpmxykmalaiya}; Sheng Feng {Sheng Feng Dblpaixiajj}
+Hardware support for large atomic units in dynamically scheduled machines | Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Michael Shebanow {Michael Shebanow Dblpaaxffgc}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Multiple instruction issue and single-chip processors | Andrew R. Pleszkun {Andrew R. Pleszkun Dblpfixgfbe}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+On approximation algorithms for microcode bit minimization | S. S. Ravi {S. S. Ravi Dblpjexcege}; Dechang Gu {Dechang Gu Dblpahxfii}
+Mapping of micro data flow computations on parallel microarchitectures | L. Shih {L. Shih Dblpadxficj}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+A high-speed hardware unit for a subset of logic resolution | Derek Wong {Derek Wong Dblpgdxcegd}
+Control store implementation of a high performance VLSI CISC | J. H. Chang {J. H. Chang Dblpeexccbb}; H. H. Chao {H. H. Chao Dblpbhxghdd}; K. Lewis {K. Lewis Dblpehxbdba}; M. Holland {M. Holland Dblpdexefce}
+Efficient macro-code emulation in hardwired pipelined processors | Johannes M. Mulder {Hans M. Mulder Dblpbcxddih}; Robert J. Portier {Robert J. Portier Dblpdadxbgdi}; A. Srivastava {A. Srivastava Dblpedxdgie}; R. in 't Velt {R. in 't Velt Dblpidxeabd}
+Data dependency graph bracing | Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}
+A new rapid prototyping firmware (RPF) tool | Michael Andrews {Michael Andrews Dblpgbxgagb}; F. Lam {F. Lam Dblpjfxeaef}
+Organization of array data for concurrent memory access | Maurício Breternitz Jr. {Maurício Breternitz Jr. Dblpbxmauriciobreternitz}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Microarchitecture modelling through ADL | Edil S. T. Fernandes {Edil S. T. Fernandes Dblpejxbbdja}
+A data-flow driven resource allocation in a retargetable microcode compiler | Hartmut Feuerhahn {Hartmut Feuerhahn Dblpbdxeafe}
+A microprogramming support tool for pipelined architectures | Steven E. Molnar {Steven E. Molnar Dblpeixdbc}; Mark C. Surles {Mark C. Surles Dblpgaxdged}
+Lazy data routing and greedy scheduling for application-specific signal processors | Ken Rimey {Ken Rimey Dblpfixhjd}; Paul N. Hilfinger {Paul N. Hilfinger Dblpegxfefh}
+Global microcode compaction under timing constraints | Bogong Su {Bogong Su Dblpgexdijh}; Jian Wang {Jian Wang Dblpdjxeejyeg}; Jinshi Xia {Jinshi Xia Dblpggxfhga}
+Microprogramming in multiprocessor data acquisition system | Sergio D'Angelo {Sergio D'Angelo Dblpaexhba}; Lorenzo Lisca {Lorenzo Lisca Dblpjjxfdaa}; Alberto Proserpio {Alberto Proserpio Dblpjixbadc}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}
+The proposal of a computing model for prototypes of microprogrammed machines solving complex problems | Elisabetta Binaghi {Elisabetta Binaghi Dblpeaxbjha}; Gabriella Pasi {Gabriella Pasi Dblpcgxeghc}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}

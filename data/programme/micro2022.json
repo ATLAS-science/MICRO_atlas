@@ -1,0 +1,709 @@
+{
+ "year": 2022,
+ "source": "https://www.microarch.org/micro55/program/index.php",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The RISC Journey From One to a Million Processors",
+     "authors": [
+      "Dave Ditzel {David R. Ditzel Dblpjixbiea}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Democratizing Customized Computing",
+     "authors": [
+      "Jason Cong {Jason Cong Dblpcxjasoncong}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Path to Quantum at Scale",
+     "authors": [
+      "Krysta M. Svore {Krysta M. Svore Dblpsxkmsvore}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Sustainability Challenges for Computing",
+     "authors": [
+      "Andrew A. Chien {Andrew A. Chien Dblpcxaachien} [organizer]",
+      "Alex K. Jones {Alex K. Jones Dblpjxakjones} [panelist]",
+      "Brandon Lucia {Brandon Lucia Dblpbixgiab} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Session",
+   "chairs": [
+    "Ulya Karpuzcu {Ulya R. Karpuzcu Dblpijxfjdc}",
+    "Boris Grot {Boris Grot Dblphixfa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hermes: Accelerating Long-Latency Load Requests via Perceptron-Based Off-Chip Load Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Whisper: Profile-Guided Branch Misprediction Elimination for Data Center Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OverGen: Improving FPGA Usability through Domain-specific Overlay Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cambricon-P: A Bitflow Architecture for Arbitrary Precision Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Security I",
+   "chairs": [
+    "John Kim {John Kim Dblpdjxgjefyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Residue Codes for Modern Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PageORAM: An Efficient DRAM Page Aware ORAM Strategy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AQUA: Scalable Rowhammer Mitigation by Quarantining Aggressor Rows at Runtime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CRONUS: Fault-isolated, Secure and High-performance Heterogeneous Computing for Trusted Execution Environment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Microarchitecture I",
+   "chairs": [
+    "Gilles Pokam {Gilles Pokam Dblphixdbjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reconstructing Out-of-Order Issue Queue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speculative Code Compaction: Eliminating Dead Code via Speculative Microcode Transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "big.VLITTLE: On-Demand Data-Parallel Acceleration for Mobile Systems on Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Instruction Fusion Opportunities in General Purpose Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: GPUs",
+   "chairs": [
+    "Hyeran Jeon {Hyeran Jeon Dblpfgxjbcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DTexL: Decoupled Raster Pipeline for Texture Locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Featherweight Soft Error Resilience for GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vulkan-Sim: A GPU Architecture Simulator for Ray Tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Morpheus: Extending the Last Level Cache Capacity in GPU Systems Using Idle GPU Core Resources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Embedded/IoT/Mobile Systems",
+   "chairs": [
+    "Magnus Jahre {Magnus Jahre Dblpiixcibi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pushing Point Cloud Compression to the Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Domain-Specific SoC Design for Autonomous Unmanned Aerial Vehicles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ROG: A High Performance and Robust Distributed Training System for Robotic IoT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Architectural Charge Management Interface for Energy-Harvesting Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Virtual Memory/Storage",
+   "chairs": [
+    "Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ASSASIN: Architecture Support for Stream Computing to Accelerate Computational Storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DaxVM: Stressing the Limits of Memory as a File Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Networked SSD: Flash Memory Interconnection Network for High-Bandwidth SSD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing Virtual Memory System of MCM GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Datacenters/Networks",
+   "chairs": [
+    "Jian Huang {Jian Huang Dblpfbxejeyg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ALTOCUMULUS: Scalable Scheduling for Nanosecond-Scale Remote Procedure Calls",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SIMR: Single Instruction Multiple Request Processing for Energy-Efficient Data Center Microservices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Patching up Network Data Leaks with Sweeper",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IDIO: Network-Driven, Inbound Network Data Orchestration on Server Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Compilers/Code Generation",
+   "chairs": [
+    "Changhee Jung {Changhee Jung Dblpifxcdai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Treebeard: An Optimizing Compiler for Decision Tree Based ML Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GCD2: A Globally Optimizing Compiler for Mapping DNNs to Mobile DSPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OCOLOS: Online COde Layout OptimizationS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A programmable, energy-minimal dataflow compiler and architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Machine Learning I",
+   "chairs": [
+    "Yingyan Lin {Yingyan Lin Dblpbcaxgjib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Skipper: Enabling efficient SNN training through activation-checkpointing and time-skipping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Going Further With Winograd Convolutions: Tap-Wise Quantization for Efficient Inference on 4x4 Tiles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptable Butterfly Accelerator for Attention-based NNs via Hardware and Algorithm Co-design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DFX: A Low-latency Multi-FPGA Appliance for Accelerating Transformer-based Text Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HARMONY: Heterogeneity-Aware Hierarchical Management for Federated Learning System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Security II",
+   "chairs": [
+    "Rujia Wang {Rujia Wang Dblpbfjxaadh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leaky Way: A Conflict-Based Cache Covert Channel Bypassing Set Associativity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SwiftDir: Secure Cache Coherence without Overprotection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Reinforcing Memoization for Cryptography Calculations in Secure Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eager Memory Cryptography in Caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Accelerators In/Near Memory",
+   "chairs": [
+    "Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GenPIP: In-Memory Acceleration of Genome Analysis via Tight Integration of Basecalling and Read Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BEACON: Scalable Near-Data-Processing Accelerators for Genome Analysis near Memory Pool with the CXL Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Attention Acceleration with Synergistic In-Memory Pruning and On-Chip Recomputation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ICE: An Intelligent Cognition Engine with 3D NAND-based In-Memory Computing for Vector Similarity Search Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: Potpourri",
+   "chairs": [
+    "Saugata Ghose {Saugata Ghose Dblpjexhdfh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CORUSCANT: Fast Efficient Processing-in-Racetrack Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IDLD: Instantaneous Detection of Leakage and Duplication of Identifiers used for Register Renaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiRA: Hidden Row Activation for Reducing Refresh Latency of Off-the-Shelf DRAM Chips",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Energy",
+   "chairs": [
+    "Karthik Swaminathan {Karthik Swaminathan Dblpbdxdhbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AgileWatts: An Energy-Efficient CPU Core Idle-State Architecture for Latency-Sensitive Server Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AgilePkgC: An Agile System Idle State Architecture for Energy Proportional Datacenter Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Realizing Emotional Interactions to Learn User Experience and Guide Energy Optimization for Mobile Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Processing-in-Memory",
+   "chairs": [
+    "Vivek Seshadri {Vivek Seshadri Dblpbbhxafgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FracDRAM: Fractional Values in Off-the-Shelf DRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "pLUTo: Enabling Massively Parallel Computation in DRAM via Lookup Tables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Layer In-Memory Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flash-Cosmos: In-Flash Bulk Bitwise Operations Using Inherent Computation Capability of NAND Flash Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Microarchitecture II",
+   "chairs": [
+    "Brad Beckmann {Bradford M. Beckmann Dblphjxebd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Page Size Aware Cache Prefetching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Berti: an Accurate Local-Delta Data Prefetcher",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Translation-optimized Memory Compression for Capacity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Merging Similar Patterns for Hardware Prefetching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Quantum Computing",
+   "chairs": [
+    "Gokul Subramanian Ravi {Gokul Subramanian Ravi Dblpbhdxjiai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AutoComm: A Framework for Enabling Efficient Communication in Distributed Quantum Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Let Each Quantum Bit Choose Its Basis Gates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COMPAQT: Compressed Waveform Memory Architecture for Scalable Qubit Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qubit Mapping and Routing via MaxSAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling Superconducting Quantum Computers with Chiplet Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Q3DE: A fault-tolerant quantum computer architecture for multi-bit burst errors by cosmic rays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A: Design Methodology",
+   "chairs": [
+    "Freddy Gabbay {Freddy Gabbay Dblpfaxejce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RemembERR: Leveraging Microprocessor Errata for Design Testing and Validation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Datamime: Generating Representative Benchmarks by Automatically Synthesizing Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An architecture interface and offload model for low-overhead, near-data, distributed accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Developing High Performance RISC-V Processors Using Agile Methodology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B: Accelerators for Security",
+   "chairs": [
+    "Fan Yao {Fan Yao Dblpbdjxhahfyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiVa: An Accelerator for Differentially Private Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EVAX: Towards a Practical, Pro-active & Adaptive Architecture for High Performance & Security",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ARK: Fully Homomorphic Encryption Accelerator with Runtime Data Generation and Inter-Operation Key Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Horus: Persistent Security for Extended Persistence-Domain Memory Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A: Graph Processing",
+   "chairs": [
+    "Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mint: An Accelerator For Mining Temporal Motifs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DPU-v2: Energy-efficient execution of irregular directed acyclic graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "XPGraph: XPline-Friendly Persistent Memory Graph Stores for Large-Scale Evolving Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Data-Centric Accelerator for High-Performance Hypergraph Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B: Machine Learning II",
+   "chairs": [
+    "Po-An Tsai {Po-An Tsai Dblpbgaxaffc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D-FPIM: An Extreme Energy-Efficient DNN Acceleration System Using 3D NAND Flash-Based In-Situ PIM Unit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparseloop: An Analytical Approach To Sparse Tensor Accelerator Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepBurning-SEG: Generating DNN Accelerators of Segment-Grained Pipeline Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ANT: Exploiting Adaptive Numerical Data Type for Low-bit Deep Neural Network Quantization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ristretto: An Atomized Processing Architecture for Sparsity-Condensed Stream Flow in CNN",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACM Student Research Competition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "PIMMiner: A High-Performance PIM Architecture-Aware Graph Mining Framework",
+     "authors": [
+      "Jiya Su {Jiya Su Dblpchcxchid}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "HaX-CoNN: Heterogeneity-Aware Execution of Concurrent Deep Neural Networks",
+     "authors": [
+      "Ismet Dagli {Ismet Dagli Dblpdajxecij}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Scalable Distributed-Data Architecture for Memory-Bound Applications",
+     "authors": [
+      "Marcelo Orenes-Vera {Marcelo Orenes-Vera Dblpcgdxcgaf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Architectural Implications of Google's Data Center Applications",
+     "authors": [
+      "Kan Zhu {Kan Zhu Dblpbhfxbdih}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "MIDAS: Multi-Candidate Evaluation with Delayed Selection for Reducing SWAPs in NISQ Programs",
+     "authors": [
+      "Suhas Vittal {Suhas Vittal Dblpccfxfiej}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Introducing Payload Awareness to Improve Data Center Efficiency",
+     "authors": [
+      "Hilbert Chen {Hilbert Chen Dblpdjhxhcdj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjixbiea": "98/1840",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpsxkmsvore": "s/KMSvore",
+  "Dblpcxaachien": "c/AAChien",
+  "Dblpjxakjones": "j/AKJones",
+  "Dblpbixgiab": "18/6801",
+  "Dblpijxfjdc": "89/5932",
+  "Dblphixfa": "78/50",
+  "Dblpdjxgjefyb": "39/6945-1",
+  "Dblphixdbjg": "78/3196",
+  "Dblpfgxjbcc": "56/9122",
+  "Dblpiixcibi": "88/2818",
+  "Dblphgxbifhyb": "76/1857-1",
+  "Dblpfbxejeyg": "51/494-6",
+  "Dblpifxcdai": "85/2308",
+  "Dblpbcaxgjib": "120/6981",
+  "Dblpbfjxaadh": "159/0037",
+  "Dblpbiaxhjbh": "180/7917",
+  "Dblpjexhdfh": "94/7357",
+  "Dblpbdxdhbb": "13/3711",
+  "Dblpbbhxafgb": "117/0561",
+  "Dblphjxebd": "79/413",
+  "Dblpbhdxjiai": "173/9808",
+  "Dblpfaxejce": "50/4924",
+  "Dblpbdjxhahfyb": "139/7075-1",
+  "Dblptxjoseptorrellas": "t/JosepTorrellas",
+  "Dblpbgaxaffc": "160/0552",
+  "Dblpchcxchid": "272/2783",
+  "Dblpdajxecij": "309/4289",
+  "Dblpcgdxcgaf": "263/2605",
+  "Dblpbhfxbdih": "175/1387",
+  "Dblpccfxfiej": "225/5849",
+  "Dblpdjhxhcdj": "397/7239"
+ }
+}

@@ -1,0 +1,19 @@
+# MICRO 1977
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The PRIM system: An alternative architecture for emulator development and use | Joel Goldberg {Joel Goldberg Dblpaexbbhh}; Alvin S. Cooperband {Alvin S. Cooperband Dblpcaxjfb}; Louis Gallenson {Louis Gallenson Dblpbcexfjdh}
+EASY - an operating system for the QM-1 | Charles W. Flink II {Charles W. Flink II Dblpbfbxdjeb}
+MBALM/1700: A microprogrammed LISP machine for the Burroughs B1726 | Martin L. Griss {Martin L. Griss Dblpdbxc}; Mark R. Swanson {Mark R. Swanson Dblpidxdehj}
+An analysis of code density for the two level programmable control of the Nanodata QM-1 | Gideon Frieder {Gideon Frieder Dblpbgxghea}; Jill Miller {Jill Miller Dblpbfbxdjge}
+The implementation of a user-extensible system on a dynamically microprogrammable computer | Fergus K. Fung {Fergus K. Fung Dblpgjxcigf}; Willis K. King {Willis K. King Dblpgfxfigh}
+A microprogrammed implementation of an architecture simulation language | William C. Hopkins {William C. Hopkins Dblpgjxgdbj}; Gary Davidian {Gary Davidian Dblpbfbxdjfd}
+Microprogram structures for high level language elements | Gerhard Zimmermann {Gerhard Zimmermann Dblpzxgzimmermann}
+Dynamic microprogramming in a time sharing environment | Ratan K. Guha {Ratan K. Guha Dblphaxgbjf}
+Microbe: A self commenting microassembler | Ben A. Laws Jr. {Ben A. Laws Jr. Dblpbfbxdjhd}
+The Burroughs B1800 microprogrammed measurement system: A hybrid hardware/software approach | W. Michael Denny {W. Michael Denny Dblpdcxfcai}
+A microprogrammed keyword transformation unit for a database computer | Krishnamurthi Kannan {Krishnamurthi Kannan Dblpcbxdigd}; David K. Hsiao {David K. Hsiao Dblpiixdhgd}; Douglas S. Kerr {Douglas S. Kerr Dblpkxdouglasskerr}
+Microprogrammed control for signal processing | Earl E. Swartzlander Jr. {Earl E. Swartzlander Jr. Dblpdfxejbb}
+Algorithms for a self-tuning microprogrammed computer | Khaled El-Ayat {Khaled El-Ayat Dblpiixdgfa}; James A. Howard {James A. Howard Dblpabxfjbc}
+An approach to microprogram optimization considering resource occupancy and instruction formats | Mario Tokoro {Mario Tokoro Dblptxmariotokoro}; Eiji Tamura {Eiji Tamura Dblphcxbajgj}; Kazuhiko Takase {Kazuhiko Takase Dblpbdcxfihd}; Kiichiro Tamaru {Kiichiro Tamaru Dblpbfbxdjhh}
+MICROSIM: A microinstruction simulator for teaching microprogramming and emulation | Francis P. Mathur {Francis P. Mathur Dblpifxbbde}
+Operating system enhancement through firmware | George E. Brown {George E. Brown Dblpfjxefaf}; Richard H. Eckhouse Jr. {Richard H. Eckhouse Jr. Dblpgfxdaha}; Jay Estabrook {Jay Estabrook Dblphfxbcii}

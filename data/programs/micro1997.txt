@@ -1,0 +1,51 @@
+# MICRO 1997
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.microarch.org/micro30/ap30.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 34 papers of the proceedings placed in their sessions, 2 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Alternative Fetch and Issue Policies for the Trace Cache Fetch Mechanism | Daniel H. Friendly {Daniel H. Friendly Dblpddxbceb}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+@session Keynotes | 
+@keynote Keynote Speech | Bob Colwell {Robert P. Colwell Dblpcxrobertpcolwell}
+@keynote Some Reflections on Computer Engineering: 30 Years After the 360 Model 91 | Mike Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+@session Session 1: Instruction Fetch | Brad Calder {Brad Calder Dblpcxbradcalder}
+The bi-Mode Branch Predictor | Chih-Chieh Lee {Chih-Chieh Lee Dblpabxfaje}; I-Cheng K. Chen {I-Cheng K. Chen Dblpcgxbjec}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Path-Based Next Trace Prediction | Quinn Jacobson {Quinn Jacobson Dblpfgxfged}; Eric Rotenberg {Eric Rotenberg Dblpihxgadg}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Reducing the Performance Impact of Instruction Cache Misses by Writing Instructions into the Reservation Stations Out-of-Order | Jared Stark {Jared Stark Dblpaixbgbc}; Paul Racunas {Paul Racunas Dblpeexffbd}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+@session Session 2: Data cache improvements | Jim Bondi {James O. Bondi Dblpfbxcieh}
+On High-Bandwidth Data Cache Design for Multi-Issue Processors | Jude A. Rivers {Jude A. Rivers Dblpadxbjgd}; Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Run-Time Spatial Locality Detection and Optimization | Teresa L. Johnson {Teresa L. Johnson Dblpcbxebhj}; Matthew C. Merten {Matthew C. Merten Dblpcexbjbi}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+A Comparison of Data Prefetching on an Access Decoupled and Superscalar Machine | Graham P. Jones {Graham P. Jones Dblpbigxcbdg}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+The Design and Performance of a Conflict-Avoiding Cache | Nigel P. Topham {Nigel P. Topham Dblpdixeaca}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; José González {José González Dblpbcxbfaiyc}
+Prediction Caches for Superscalar Processors | James E. Bennett {James E. Bennett Dblpjcxfge}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+@session Session 3: ILP Compiler Techniques I | Jim Dehnert {James C. Dehnert Dblpicxigg}
+A Framework for Balancing Control Flow and Predication | David I. August {David I. August Dblpbjxfacf}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Evaluation of Scheduling Techniques on a SPARC-based VLIW Testbed | Seongbae Park {Seongbae Park Dblpaexdaed}; SangMin Shim {SangMin Shim Dblpcfxhgh}; Soo-Mook Moon {Soo-Mook Moon Dblpdhxehge}
+Tuning Compiler Optimizations for Simultaneous Multithreading | Jack L. Lo {Jack L. Lo Dblpeaxceed}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}; Henry M. Levy {Henry M. Levy Dblplxhenrymlevy}; Sujay S. Parekh {Sujay S. Parekh Dblphixfeba}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Exploiting Dead Value Information | Milo M. K. Martin {Milo M. K. Martin Dblpcbxdjai}; Amir Roth {Amir Roth Dblpbjxejah}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+@session Session 4: Novel Microarchitectures | Ilan Spillinger {Ilan Y. Spillinger Dblpeexdfia}
+Trace Processors | Eric Rotenberg {Eric Rotenberg Dblpihxgadg}; Quinn Jacobson {Quinn Jacobson Dblpfgxfged}; Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+The Multicluster Architecture: Reducing Cycle Time Through Partitioning | Keith I. Farkas {Keith I. Farkas Dblpifxegca}; Paul Chow {Paul Chow Dblpcxpaulchow}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Out-of-Order Vector Architectures | Roger Espasa {Roger Espasa Dblpdixgdgb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Initial Results on the Performance and Cost of Vector Microprocessors | Corinna G. Lee {Corinna G. Lee Dblpbfxdec}; Derek J. DeVries {Derek J. DeVries Dblpdexddic}
+@session Session 5: Memory for Embedded Processors | Andy Wolfe {Andy Wolfe Dblpbgjxigeg}
+The Filter Cache: An Energy Efficient Memory Structure | Johnson Kin {Johnson Kin Dblpedxghch}; Munish Gupta {Munish Gupta Dblpcbxgfjh}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+Improving Code Density Using Compression Techniques | Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}; Peter L. Bird {Peter L. Bird Dblpchxdacc}; I-Cheng K. Chen {I-Cheng K. Chen Dblpcgxbjec}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Procedure Based Program Compression | Darko Kirovski {Darko Kirovski Dblpibxegch}; Johnson Kin {Johnson Kin Dblpedxghch}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+@session Session 6: Load/Store Tuning | Dean Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Improving the Accuracy and Performance of Memory Communication Through Renaming | Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Microarchitecture Support for Improving the Performance of Load Target Prediction | Chung-Ho Chen {Chung-Ho Chen Dblpcixfddf}; Akida Wu {Akida Wu Dblpidxcbfj}
+Streamlining Inter-Operation Memory Communication via Data Dependence Prediction | Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+@session Session 7: Value Prediction | Nancy Warter-Perez {Nancy J. Warter-Perez Dblpffxcdag}
+The Predictability of Data Values | Yiannakis Sazeides {Yiannakis Sazeides Dblpdixbbda}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Value Profiling | Brad Calder {Brad Calder Dblpcxbradcalder}; Peter Feller {Peter Feller Dblpigxfbfc}; Alan Eustace {Alan Eustace Dblpagxdaje}
+Can Program Profiling Support Value Prediction? | Freddy Gabbay {Freddy Gabbay Dblpfaxejce}; Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+Highly Accurate Data Value Prediction Using Hybrid Predictors | Kai Wang {Kai Wang Dblphixcacc}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}
+@session Session 8: Profiling and Benchmarking | Steve Beaty {Steven J. Beaty Dblpafxcfje}
+ProfileMe: Hardware Support for Instruction-Level Profiling on Out-of-Order Processors | Jeffrey Dean {Jeffrey Dean Dblpdxjeffreydean}; James E. Hicks {James E. Hicks Dblpagxfade}; Carl A. Waldspurger {Carl A. Waldspurger Dblpeaxbbbi}; William E. Weihl {William E. Weihl Dblpbgxgcdh}; George Z. Chrysos {George Z. Chrysos Dblpefxgcfg}
+Procedure Placement Using Temporal Ordering Information | Nicholas C. Gloy {Nicholas C. Gloy Dblpdixdjje}; Trevor Blackwell {Trevor Blackwell Dblphcxdhcg}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}; Brad Calder {Brad Calder Dblpcxbradcalder}
+Predicting Data Cache Misses in Non-Numeric Applications through Correlation Profiling | Todd C. Mowry {Todd C. Mowry Dblpgfxebca}; Chi-Keung Luk {Chi-Keung Luk Dblpjaxhhi}
+Available Parallelism in Video Applications | Heng Liao {Heng Liao Dblpejxgcgh}; Andrew Wolfe {Andrew Wolfe Dblpaexcef}
+MediaBench: A Tool for Evaluating and Synthesizing Multimedia and Communicatons Systems | Chunho Lee {Chunho Lee Dblpjcxbdbd}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+@session Session 9: ILP Compiler Techniques II | Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Cache Sensitive Modulo Scheduling | F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Unroll-and-Jam Using Uniformly Generated Sets | Steve Carr {Steve Carr Dblpgexeeai}; Yiping Guan {Yiping Guan Dblpbixej}
+Resource-Sensitive Profile-Directed Data Flow Analysis for Code Optimization | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; David A. Berson {David A. Berson Dblpffxggbh}; Jesse Zhixi Fang {Jesse Zhixi Fang Dblpbaxgjej}

@@ -1,0 +1,40 @@
+# MICRO 1995
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Performance issues in correlated branch prediction schemes | Nicholas C. Gloy {Nicholas C. Gloy Dblpdixdjje}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}; Cliff Young {Cliff Young Dblpgexbcei}
+Dynamic path-based branch correlation | Ravi Nair {Ravi Nair Dblpcfxiac}
+The predictability of branches in libraries | Brad Calder {Brad Calder Dblpcxbradcalder}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}; Amitabh Srivastava {Amitabh Srivastava Dblpggxbdbb}
+The performance impact of incomplete bypassing in processor pipelines | Pritpal S. Ahuja {Pritpal S. Ahuja Dblpehxffhh}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}; Anne Rogers {Anne Rogers Dblpcgxfad}
+Efficient instruction scheduling using finite state automata | Vasanth Bala {Vasanth Bala Dblpfdxbefg}; Norman Rubin {Norman Rubin Dblpghxhfe}
+Critical path reduction for scalar programs | Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}; Vinod Kathail {Vinod Kathail Dblpdbxbjeh}
+A limit study of local memory requirements using value reuse profiles | Andrew S. Huang {Andrew S. Huang Dblpgdxcdjd}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Zero-cycle loads: microarchitecture support for reducing load latency | Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+A modified approach to data cache management | Gary S. Tyson {Gary S. Tyson Dblpjjxbcd}; Matthew K. Farrens {Matthew K. Farrens Dblpebxeijj}; John Matthews {John Matthews Dblpmxjohnmatthews}; Andrew R. Pleszkun {Andrew R. Pleszkun Dblpfixgfbe}
+Petri net versus modulo scheduling for software pipelining | Vicki H. Allan {Vicki H. Allan Dblpaxvickihallan}; U. R. Shah {U. R. Shah Dblpibxeaa}; K. M. Reddy {K. M. Reddy Dblpjhxfgdi}
+Modulo scheduling with multiple initiation intervals | Nancy J. Warter-Perez {Nancy J. Warter-Perez Dblpffxcdag}; Noubar Partamian {Noubar Partamian Dblpabxehcj}
+Spill-free parallel scheduling of basic blocks | B. Natarajan {B. Natarajan Dblpdhxdcc}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+Improving instruction-level parallelism by loop unrolling and dynamic memory disambiguation | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Sanjay Jinturkar {Sanjay Jinturkar Dblpbhxgcig}
+Self-regulation of workload in the Manchester Data-Flow computer | John R. Gurd {John R. Gurd Dblpecxdgdc}; David F. Snelling {David F. Snelling Dblpegxehha}
+The M-Machine multicomputer | Marco Fillo {Marco Fillo Dblpbbxejba}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}; William J. Dally {William J. Dally Dblpdxwjdally}; Nicholas P. Carter {Nicholas P. Carter Dblpajxcfe}; Andrew Chang {Andrew Chang Dblpdgxgbfgyb}; Yevgeny Gurevich {Yevgeny Gurevich Dblpefxdejf}; Whay Sing Lee {Whay Sing Lee Dblpfbxfagh}
+Region-based compilation: an introduction and motivation | Richard E. Hank {Richard E. Hank Dblpjcxgghj}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+An experimental study of several cooperative register allocation and instruction scheduling strategies | Cindy Norris {Cindy Norris Dblpnxcindynorris}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}
+Register allocation for predicated code | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Partial resolution in branch target buffers | Barry S. Fagin {Barry S. Fagin Dblphcxbhdg}; Kathryn Russell {Kathryn Russell Dblphixfgdh}
+A system level perspective on branch architecture performance | Brad Calder {Brad Calder Dblpcxbradcalder}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}; Joel S. Emer {Joel S. Emer Dblphdxccdb}
+Dynamic rescheduling: a technique for object code compatibility in VLIW architectures | Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}; Sumedh W. Sathaye {Sumedh W. Sathaye Dblpidxeeed}
+Improving CISC instruction decoding performance using a fill unit | Mark Smotherman {Mark Smotherman Dblpsxmarksmotherman}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}
+SPAID: software prefetching in pointer- and call-intensive environments | Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}; William J. Schmidt {William J. Schmidt Dblpefxfae}; Steven R. Kunkel {Steven R. Kunkel Dblpeexdhfc}; Robert R. Roediger {Robert R. Roediger Dblpjjxegdj}
+An effective programmable prefetch engine for on-chip caches | Tien-Fu Chen {Tien-Fu Chen Dblpjaxggia}
+Cache miss heuristics and preloading techniques for general-purpose programs | Toshihiro Ozawa {Toshihiro Ozawa Dblpeixbda}; Yasunori Kimura {Yasunori Kimura Dblpfdxccjg}; Shin'ichiro Nishizaki {Shin'ichiro Nishizaki Dblpiaxcfce}
+Alternative implementations of hybrid branch predictors | Po-Yung Chang {Po-Yung Chang Dblpdfxbjgc}; Eric Hao {Eric Hao Dblpddxfaja}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Control flow prediction with tree-like subgraphs for superscalar processors | Simonjit Dutta {Simonjit Dutta Dblpedxdigc}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}
+The role of adaptivity in two-level adaptive branch prediction | Stuart Sechrest {Stuart Sechrest Dblphexfcfh}; Chih-Chieh Lee {Chih-Chieh Lee Dblpabxfaje}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Design of storage hierarchy in multithreaded architectures | Lucas Roh {Lucas Roh Dblpcjxceab}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+An investigation of the performance of various instruction-issue buffer topologies | Stéphan Jourdan {Stéphan Jourdan Dblpejxddgi}; Pascal Sainrat {Pascal Sainrat Dblpaixbccb}; Daniel Litaize {Daniel Litaize Dblpjaxeiaa}
+Decoupling integer execution in superscalar processors | Subbarao Palacharla {Subbarao Palacharla Dblpbgxfcfi}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Exploiting short-lived variables in superscalar processors | Luis A. Lozano {Luis A. Lozano Dblpfixgcc}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Partitioned register file for TTAs | Johan Janssen {Johan Janssen Dblpajxfbad}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
+Disjoint eager execution: an optimal form of speculative execution | Augustus K. Uht {Augustus K. Uht Dblpbdxdjgi}; Vijay Sindagi {Vijay Sindagi Dblphjxgga}; Kelley Hall {Kelley Hall Dblpefxbgae}
+Unrolling-based optimizations for modulo scheduling | Daniel M. Lavery {Daniel M. Lavery Dblphdxebga}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Stage scheduling: a technique to reduce the register requirements of a modulo schedule | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Hypernode reduction modulo scheduling | Josep Llosa {Josep Llosa Dblpjcxbgbb}; Mateo Valero {Mateo Valero Dblpvxmateovalero}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}

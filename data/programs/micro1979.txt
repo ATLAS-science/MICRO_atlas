@@ -1,0 +1,17 @@
+# MICRO 1979
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Global optimization of microprograms through modular control constructs | Graham Wood {Graham Wood Dblpfexegdg}
+Hierarchical microprogram generating system | Eiji Tamura {Eiji Tamura Dblphcxbajgj}; Mario Tokoro {Mario Tokoro Dblptxmariotokoro}
+Towards an efficient, machine-independent language for microprogramming | David A. Patterson {David A. Patterson Dblppxdapatterson}; Karl Lew {Karl Lew Dblpbfbxdfeb}; Richard Tuck {Richard Tuck Dblpegxcich}
+A medium level compiler generating microcode | Jed Marti {Jed Marti Dblpehxgacj}; Robert R. Kessler {Robert R. Kessler Dblpkxrobertrkessler}
+Design and implementation of a flexible and interactive microprogram simulator | Marco Mezzalama {Marco Mezzalama Dblphaxbcig}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}
+Experience with a high level micromachine simulator | Stephen Schleimer {Stephen Schleimer Dblpbfbxafic}; William James Meyers {William James Meyers Dblpcigxiidg}
+Application of hardware description languages to microprogramming: Method, practice, and limitations | Paul J. Drongowski {Paul J. Drongowski Dblphbxeijc}; Charles W. Rose {Charles W. Rose Dblpidxcigg}
+Interactive microprogram validation: A Prime 400 testbed facility | Phillip Crews {Phillip Crews Dblpehxddfc}; Laura Marie Leventhal {Laura Marie Leventhal Dblpebxdjcc}
+A microcoded tool to sample the software instruction address | C. Edward Armbruster Jr. {C. Edward Armbruster Jr. Dblpbfbxdfag}
+Hardware and software tools for the development of a micro-programmed microprocessor | James Nash {James Nash Dblpbfbxdfcj}; Mike Spak {Mike Spak Dblpbfbxdfff}
+Direct execution of C-string compiler texts | Charles W. Bridges {Charles W. Bridges Dblpbfbxdfdi}; Abd-Elfattah Mohamed Abd-alla {Abd-Elfattah Mohamed Abd-alla Dblpbfbxdfea}
+Direct architectural implementation of a requirements-oriented computing structure | M. S. Anastas {M. S. Anastas Dblpbfbxdfbi}; R. F. Vaughan {R. F. Vaughan Dblpbfbxdffc}
+I/O device Emulation in The Stanford Emulation Laboratory | Jerry Huck {Jerry Huck Dblpbfbxdfaa}; Charles Neuhauser {Charles Neuhauser Dblpfgxdhj}
+Virtual I/O, an experiment | Ronald L. Hartung {Ronald L. Hartung Dblpdhxfghd}; Ann Ammerman {Ann Ammerman Dblpbfbxdffe}

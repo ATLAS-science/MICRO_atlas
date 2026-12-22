@@ -1,0 +1,13 @@
+# MICRO 1976
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A bit slice architecture for microprogrammable machines | Michael Andrews {Michael Andrews Dblpgbxgagb}
+Certification of microprograms by an algebraic method | Andrzej Blikle {Andrzej Blikle Dblpbexdaje}; Stanislaw Budkowski {Stanislaw Budkowski Dblphbxdhib}
+Microprogrammed implementation of a scheduler | Rahul Chattergy {Rahul Chattergy Dblpcfxfcbd}
+An insight into PDP-11 emulation | J. C. Demco {J. C. Demco Dblpbfbxdjde}; T. Anthony Marsland {T. Anthony Marsland Dblpefxecjb}
+Design problems in emulating the MIX computer on the Microdata 1600 | T. Don Dennis {T. Don Dennis Dblpdjxgdjc}; Olin G. Johnson {Olin G. Johnson Dblpfexeghc}
+Extensibility - a new approach for designing machine independent microprogramming languages | David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+Realizing a virtual machine | Brian Forbes {Brian Forbes Dblpbfbxdjhf}; Tom Weidner {Tom Weidner Dblpbfbxdjhc}; Ron Yoder {Ron Yoder Dblpbfbxdjhb}; Tony Pitchford {Tony Pitchford Dblpbfbxdjce}
+The FORTRAN project - a multifaceted approach to software-firmware high level language support | Gideon Frieder {Gideon Frieder Dblpbgxghea}
+Automated proofs of microprogram correctness | William H. Joyner Jr. {William H. Joyner Jr. Dblpeexghcj}; William C. Carter {William C. Carter Dblpfixchf}; George B. Leeman Jr. {George B. Leeman Jr. Dblpecxbigh}
+A microprogrammed machine architecture for efficient matrix multiplication | Robert W. Nowlin {Robert W. Nowlin Dblpbfbxdjdf}; Donald Gustafson {Donald Gustafson Dblpbfbxdjec}

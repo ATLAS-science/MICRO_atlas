@@ -1,0 +1,25 @@
+# MICRO 1982
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Keynote address - the processor instruction set | Maurice V. Wilkes {Maurice V. Wilkes Dblpwxmauricevwilkes}
+The architecture and operational characteristics of the VMX host machine | Gideon Frieder {Gideon Frieder Dblpbgxghea}
+MIPS: A microprocessor architecture | John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}; Steven A. Przybylski {Steven A. Przybylski Dblpfhxfheb}; Christopher Rowen {Christopher Rowen Dblprxchrisrowen}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; Forest Baskett {Forest Baskett Dblpdcxeiii}; John Gill {John Gill Dblpgfxddfd}
+Microarchitecture description techniques | John L. Gieser {John L. Gieser Dblpbcxbgeb}; Robert J. Sheraga {Robert J. Sheraga Dblpbgxbahc}
+UDSYS a microcode development system | Robert W. Beauchamp {Robert W. Beauchamp Dblpbfbxbgca}; Neal R. Firth {Neal R. Firth Dblpbfbxbigc}
+A microprogramming language-directed microarchitecture | Ronald M. Guffin {Ronald M. Guffin Dblpbfbxbiec}
+MDS: An improved total system for firmware development | Kazutoshi Takahashi {Kazutoshi Takahashi Dblpifxbfch}; Etsuo Takahashi {Etsuo Takahashi Dblpbfbxbhbd}; Tatsushige Bitoh {Tatsushige Bitoh Dblpjhxhabj}; Toshinori Aoyama {Toshinori Aoyama Dblpdexbajgi}; Akihiko Yamada {Akihiko Yamada Dblpiaxdbbg}
+Through the video display terminal and what Alice found there | Bruce D. Shriver {Bruce D. Shriver Dblpdaxbcag}
+The "cultures" of microprogramming | Nick Tredennick {Nick Tredennick Dblpeexgehg}
+Defensive microprogramming | David T. Wang {David T. Wang Dblpfcxdjih}
+Control schemes for VLSI microprocessors | Gary R. Burke {Gary R. Burke Dblpbfbxbifb}
+A VLSI view of microprogrammed system design | Tientien Li {Tientien Li Dblpbfbxbfff}
+A microsequencer architecture with firmware support for modular microprogramming | Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}; Satnam Sing Gambhir {Satnam Sing Gambhir Dblpbfbxbidf}
+Optimizing delayed branches | Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+Phase coupling and constant generation in an optimizing microcode compiler | Steven R. Vegdahl {Steven R. Vegdahl Dblpcixffca}
+Microcode compaction via microblock definition | Marco Mezzalama {Marco Mezzalama Dblphaxbcig}; Paolo Prinetto {Paolo Prinetto Dblpgaxdbba}; G. Filippi {G. Filippi Dblpbfbxbhej}
+Monte Carlo techniques in code optimization | Dean Jacobs {Dean Jacobs Dblpjgxcjab}; Jan F. Prins {Jan F. Prins Dblppxjanprins}; Peter Siegel {Peter Siegel Dblpccxbf}; Kenneth Wilson {Kenneth Wilson Dblpbfbxbgce}
+A firmware monitor to support vertical migration decisions in the UNIX operating system | Bernhard Holtkamp {Bernhard Holtkamp Dblpjaxcdhe}; Horst Kästner {Horst Kästner Dblpeixffdh}
+Crossing the machine interface | Arthur G. Olbert {Arthur G. Olbert Dblpbfbxbhdi}
+Design of concurrently testable microprogrammed control units | Masood Namjoo {Masood Namjoo Dblphaxebaa}
+PACE - a microprogram evaluation system | Robert E. Skibbe {Robert E. Skibbe Dblpbfbxagac}
+Emulating an MIMD architecture | Bogong Su {Bogong Su Dblpgexdijh}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}

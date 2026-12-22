@@ -1,0 +1,60 @@
+# MICRO 2003
+# source: https://dblp.org/db/conf/micro/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# taken from the programme, or a correction: Microarchitecture on the MOSFET Diet
+# programme: https://www.microarch.org/micro36/html/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 1 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Sanjay Patel {Sanjay Patel Dblpffxbici}
+@keynote Caution Flag Out: Microarchitecture's Race for Power Performance | Kerry Bernstein {Kerry Bernstein Dblpabxdeea}
+@session Keynote 2 | Scott Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+@keynote In Memory of Bob Rau | Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+@session Session 1: Voltage Scaling & Transient Faults | Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Razor: A Low-Power Pipeline Based on Circuit-Level Timing Speculation | Dan Ernst {Dan Ernst Dblpbcxdfff}; Nam Sung Kim {Nam Sung Kim Dblpbixbeac}; Shidhartha Das {Shidhartha Das Dblpdaxfafg}; Sanjay Pant {Sanjay Pant Dblpgjxgcjf}; Rajeev R. Rao {Rajeev R. Rao Dblpffxffci}; Toan Pham {Toan Pham Dblphaxcdaf}; Conrad H. Ziesler {Conrad H. Ziesler Dblpbhxehdh}; David T. Blaauw {David T. Blaauw Dblpbxdblaauw}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}; Krisztián Flautner {Krisztián Flautner Dblpbgxbiei}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+VSV: L2-Miss-Driven Variable Supply-Voltage Scaling for Low Power | Hai Li {Hai "Helen" Li Dblpdaxfddayb}; Chen-Yong Cher {Chen-Yong Cher Dblpdixefab}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+A Systematic Methodology to Compute the Architectural Vulnerability Factors for a High-Performance Microprocessor | Shubhendu S. Mukherjee {Shubhendu S. Mukherjee Dblpgfxbaej}; Christopher T. Weaver {Christopher T. Weaver Dblpjdxfecj}; Joel S. Emer {Joel S. Emer Dblphdxccdb}; Steven K. Reinhardt {Steven K. Reinhardt Dblprxstevenkreinhardt}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+@session Session 2: Cache Design | Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+TLC: Transmission Line Caches | Bradford M. Beckmann {Bradford M. Beckmann Dblphjxebd}; David A. Wood {David A. Wood Dblpwxdavidawood}
+Distance Associativity for High-Performance Energy-Efficient Non-Uniform Cache Architectures | Zeshan Chishti {Zeshan Chishti Dblpiaxehij}; Michael D. Powell {Michael D. Powell Dblpagxgbci}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}
+Near-Optimal Precharging in High-Performance Nanoscale CMOS Caches | Se-Hyun Yang {Se-Hyun Yang Dblpejxdbgj}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+@session Session 3: Power and Energy Efficient Architectures | Todd Austin {Todd M. Austin Dblpaxtoddmaustin}
+Single-ISA Heterogeneous Multi-Core Architectures: The Potential for Processor Power Reduction | Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}; Keith I. Farkas {Keith I. Farkas Dblpifxegca}; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Runtime Power Monitoring in High-End Processors: Methodology and Empirical Data | Canturk Isci {Canturk Isci Dblpfgxbdbe}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+Power-driven Design of Router Microarchitectures in On-chip Networks | Hangsheng Wang {Hangsheng Wang Dblphjxiej}; Li-Shiuan Peh {Li-Shiuan Peh Dblpigxcbga}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Optimum Power/Performance Pipeline Depth | Allan Hartstein {Allan Hartstein Dblphixcgfh}; Thomas R. Puzak {Thomas R. Puzak Dblpidxcdfd}
+@session Session 4: Application-Specific Optimization and Analysis | Kemal Ebcioğlu {Kemal Ebcioglu Dblpgfxgjad}
+Processor Acceleration Through Automated Instruction Set Customization | Nathan Clark {Nathan Clark Dblpcixdjba}; Hongtao Zhong {Hongtao Zhong Dblpgjxfahi}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+The Reconfigurable Streaming Vector Processor (RSVPTM) | Silviu M. S. A. Chiricescu {Silviu M. S. A. Chiricescu Dblpiixcegj}; Ray Essick {Ray Essick Dblpcdxdaec}; Brian Lucas {Brian Lucas Dblpjfxgacf}; Phil May {Phil May Dblpajxedhi}; Kent Moat {Kent Moat Dblpgixggdd}; Jim Norris {Jim Norris Dblpdjxefib}; Michael A. Schuette {Michael A. Schuette Dblpfjxheh}; Ali Saidi {Ali Saidi Dblpjbxbhci}
+Scaling and Charact rizing Database Workloads: Bridging the Gap between Research and Practice | Richard A. Hankins {Richard A. Hankins Dblpccxfjfb}; Trung A. Diep {Trung A. Diep Dblpeaxchee}; Murali Annavaram {Murali Annavaram Dblpacxfibc}; Brian Hirano {Brian Hirano Dblpcgxdicj}; Harald Eri {Harald Eri Dblpacxbjci}; Hubert Nueckel {Hubert Nueckel Dblpejxdgg}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+@session Session 5: Dynamic Optimization Systems | Ronny Ronen {Ronny Ronen Dblpacxecji}
+Generational Cache Management of Code Traces in Dynamic Optimization Systems | Kim M. Hazelwood {Kim M. Hazelwood Dblphhxbbbh}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+The Performance of Runtime Data Cache Prefetching in a Dynamic Optimization System | Jiwei Lu {Jiwei Lu Dblphaxbgdb}; Howard Chen {Howard Chen Dblpagxcagbyc}; Rao Fu {Rao Fu Dblpehxebbb}; Wei-Chung Hsu {Wei-Chung Hsu Dblpagxgdgi}; Bobbie Othmer {Bobbie Othmer Dblpgixgiea}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Dong-yuan Chen {Dong-yuan Chen Dblpacxgcjh}
+IA-32 Execution Layer: a two-phase dynamic translator designed to support IA-32 applications on Itanium-based systems | Leonid Baraz {Leonid Baraz Dblpcjxcgfi}; Tevi Devor {Tevi Devor Dblphixedjf}; Orna Etzion {Orna Etzion Dblpffxbiec}; Shalom Goldenberg {Shalom Goldenberg Dblpidxhif}; Alex Skaletsky {Alex Skaletsky Dblpgjxeiah}; Yun Wang {Yun Wang Dblpdgxdcdf}; Yigel Zemach {Yigel Zemach Dblpdcxfbjd}
+@session Session 6: Dynamic Program Analysis and Optimization | John Shen {John Shen Dblpjexheej}
+LLVA: A Low-level Virtual Instruction Set Architecture | Vikram S. Adve {Vikram Adve Dblphixeedi}; Chris Lattner {Chris Lattner Dblpiixfghg}; Michael Brukman {Michael Brukman Dblpjgxgbdf}; Anand Shukla {Anand Shukla Dblpdgxgebh}; Brian Gaeke {Brian Gaeke Dblpgfxcdjf}
+Comparing Program Phase Detection Techniques | Ashutosh S. Dhodapkar {Ashutosh S. Dhodapkar Dblpeaxbcae}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Using Interaction Costs for Microarchitectural Bottleneck Analysis | Brian A. Fields {Brian A. Fields Dblpcfxbhgh}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Chris J. Newburn {Chris J. Newburn Dblpfcxchai}
+@session Session 7: Branch, Value, and Scheduling Optimizations | Glenn Reinman {Glenn Reinman Dblpjcxeahb}
+Fast Path-Based Neural Branch Prediction | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Hardware Support for Control Transfers in Code Caches | Ho-Seop Kim {Ho-Seop Kim Dblpabxbhhe}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Exploiting Value Locality in Physical Register Files | Saisanthosh Balakrishnan {Saisanthosh Balakrishnan Dblpbfxfjca}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Macro-op Scheduling: Relaxing Scheduling Loop Constraints | Ilhyun Kim {Ilhyun Kim Dblpcixcihe}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+@session Session 8: Dataflow, Data Parallel, and Clustered Architectures | Matt Farrens {Matthew K. Farrens Dblpebxeijj}
+WaveScalar | Steven Swanson {Steven Swanson Dblpjhxdiig}; Ken Michelson {Ken Michelson Dblpehxcbai}; Andrew Schwerin {Andrew Schwerin Dblpfcxbee}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}
+Universal Mechanisms for Data-Parallel Architectures | Karthikeyan Sankaralingam {Karthikeyan Sankaralingam Dblpccxifi}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}; William R. Mark {William R. Mark Dblpfixbgah}; Doug Burger {Doug Burger Dblpbxdougburger}
+Flexible Compiler-Managed L0 Buffers for Clustered VLIW Processors | Enric Gibert {Enric Gibert Dblpabxdaa}; F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Instruction Replication for Clustered Microarchitectures | Alex Aletà {Alex Aletà Dblpffxcdif}; Josep M. Codina {Josep M. Codina Dblpdixcbie}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+@session Session 9: Secure and Network Processors | T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}
+Efficient Memory Integrity Verification and Encryption for Secure Processors | G. Edward Suh {G. Edward Suh Dblpajxfgfh}; Dwaine Clarke {Dwaine Clarke Dblpihxfjij}; Blaise Gassend {Blaise Gassend Dblpaixbhj}; Marten van Dijk {Marten van Dijk Dblpdcxbdjj}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}
+Fast Secure Processor for Inhibiting Software Piracy and Tampering | Jun Yang {Jun Yang Dblpyxjunyangc}; Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}; Lan Gao {Lan Gao Dblpffxfdfcyc}
+IPStash: a Power-Efficient Memory Architecture for IP-lookup | Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}; Georgios Keramidas {Georgios Keramidas Dblpgfxbbad}
+Design and Implementation of High-Performance Memory Systems for Future Packet Buffers | Jorge García-Vidal {Jorge García-Vidal Dblpbfxfgfe}; Jesús Corbal {Jesús Corbal Dblpjexcib}; Llorenç Cerdà {Llorenç Cerdà Dblpchxdach}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+@session Session 10: Scaling Design | Mikko Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+Beating in-order stalls with "flea-flicker" two-pass pipelining | Ronald D. Barnes {Ronald D. Barnes Dblphhxbfie}; Erik M. Nystrom {Erik M. Nystrom Dblpcbxdbeg}; John W. Sias {John W. Sias Dblpdfxchg}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}; Nacho Navarro {Nacho Navarro Dblpiixggca}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+Scalable Hardware Memory Disambiguation for High ILP Processors | Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}; Rajagopalan Desikan {Rajagopalan Desikan Dblpghxfahe}; Doug Burger {Doug Burger Dblpbxdougburger}; Charles R. Moore {Charles R. Moore Dblpdexfaf}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}
+Reducing Design Complexity of the Load/Store Queue | Il Park {Il Park Dblpaaxegfcyb}; Chong-liang Ooi {Chong-liang Ooi Dblpjjxcfii}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}
+Checkpoint Processing and Recovery: Towards Scalable Large Instruction Window Processors | Haitham Akkary {Haitham Akkary Dblpdbxbjfc}; Ravi Rajwar {Ravi Rajwar Dblpjixgiba}; Srikanth T. Srinivasan {Srikanth T. Srinivasan Dblpcbxeahd}
+@session Tutorials | 
+@talk Challenges in Embedded Computing (tutorial) | Wayne Wolf {Wayne Wolf Dblpcacxeafb}; Rajesh Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
+@talk Open Research Compiler (ORC): Proliferation of Technologies and Tools (tutorial) | Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Ruiqi Lian {Ruiqi Lian Dblpiaxegcf}; Lixia Liu {Lixia Liu Dblpccxegjd}; Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}; Robert Cohn {Robert S. Cohn Dblpcxrobertscohn}
+@talk Microarchitecture-Level Power-Performance Simulators: Modeling, Validation, and Impact on Design (tutorial) | Zhigang Hu {Zhigang Hu Dblpbbxgeigyb}; David Brooks {David M. Brooks Dblpdaxbdf}; Victor Zyuban {Victor V. Zyuban Dblpccxbbji}
+@talk Network Processors (tutorial) | David Sonnier
+@talk Architectural Exploration with Liberty (tutorial) | David August {David I. August Dblpbjxfacf}

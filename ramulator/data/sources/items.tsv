@@ -1,9 +1,0 @@
-# One row per programme item of Ramulator & DRAM Bender. Read by tools/import_items.py.
-year	kind	title	people	source
-2026	session	Organizers		https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	talk	Organizing committee	F. Nisa Bostanci [organizer]#293/6888;Ataberk Olgun [organizer]#285/5355;Haocong Luo [organizer]#266/1450;Ismail Emir Yuksel [organizer]#264/5883;Onur Mutlu [organizer]#m/OnurMutlu	https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	session	Programme		https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	talk	Tools for Evaluating Memory and Memory-Centric Computing	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	talk	Introduction to Ramulator and Memory System Simulation + Research Highlights	F. Nisa Bostanci#293/6888	https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	talk	Ramulator 2.1 Introduction	Haocong Luo#266/1450	https://events.safari.ethz.ch/micro26-ramulator-drambender/
-2026	talk	DRAM Bender Introduction + Research Highlights	Ataberk Olgun#285/5355	https://events.safari.ethz.ch/micro26-ramulator-drambender/

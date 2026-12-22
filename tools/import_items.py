@@ -29,7 +29,8 @@ HOSTS = {"micro": "MICRO (IEEE/ACM International Symposium on Microarchitecture)
          "isca": "ISCA (International Symposium on Computer Architecture)",
          "hpca": "HPCA (IEEE International Symposium on High-Performance Computer Architecture)",
          "asplos": "ASPLOS (ACM International Conference on Architectural Support for Programming Languages and Operating Systems)",
-         "ispass": "ISPASS (IEEE International Symposium on Performance Analysis of Systems and Software)"}
+         "ispass": "ISPASS (IEEE International Symposium on Performance Analysis of Systems and Software)",
+         "ics": "ICS (ACM International Conference on Supercomputing)"}
 ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
 PREFIX = {"paper": "", "poster": "@poster ", "demo": "@demo ", "industry": "@industry ",
           "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}

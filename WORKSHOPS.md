@@ -20,7 +20,6 @@ Their papers and talks are not counted as MICRO works. The years are those with 
 | [NSF GenAI-HW](https://atlas-science.github.io/MICRO_atlas/nsfgenai/) | NSF Workshop on Generative AI for Hardware Design and Hardware Design for Generative AI | 2024 | folder `nsfgenai/` here |
 | [PIM2](https://atlas-science.github.io/MICRO_atlas/pim2/) | Combined Tutorial-Workshop on Processing-in-Memory | 2022 | folder `pim2/` here |
 | [RAAW](https://atlas-science.github.io/MICRO_atlas/raaw/) | Reconfigurable and Adaptive Architecture Workshop | 2006 | folder `raaw/` here |
-| [Ramulator & DRAM Bender](https://atlas-science.github.io/MICRO_atlas/ramulator/) | Workshop on Ramulator and DRAM Bender | 2026 | folder `ramulator/` here |
 | [ReLAMP](https://atlas-science.github.io/MICRO_atlas/relamp/) | Workshop on Efficient Microarchitectures for Resilient Large Model Processing | 2025 | folder `relamp/` here |
 | [RETRIEVE](https://atlas-science.github.io/MICRO_atlas/retrieve/) | Workshop on Cross-Domain Architectural Support for Information Retrieval | 2026 | folder `retrieve/` here |
 | [RoboARCH](https://atlas-science.github.io/MICRO_atlas/roboarch/) | Workshop on Robotics Acceleration with Computing Hardware | 2023, 2024 | folder `roboarch/` here |
@@ -43,6 +42,7 @@ Their papers and talks are not counted as MICRO works. The years are those with 
 | [HASP](https://atlas-science.github.io/HASP_atlas/) | Workshop on Hardware and Architectural Support for Security and Privacy | 2012, 2020, 2021, 2022, 2023, 2024, 2025, 2026 | [HASP_atlas](https://github.com/ATLAS-science/HASP_atlas): also with ISCA 2013, ISCA 2014, ISCA 2015, ISCA 2016, ISCA 2017, ISCA 2018, ISCA 2019 |
 | [HiPChips](https://atlas-science.github.io/HiPChips_atlas/) | Workshop on High Performance Chiplet and Interconnect Architectures | 2024, 2025 | [HiPChips_atlas](https://github.com/ATLAS-science/HiPChips_atlas): also with ISCA 2022, HPCA 2023, ISCA 2023 |
 | [PACS](https://atlas-science.github.io/PACS_atlas/) | International Workshop on Power-Aware Computer Systems | 2003, 2004 | [PACS_atlas](https://github.com/ATLAS-science/PACS_atlas): also with ASPLOS 2000, HPCA 2002 |
+| [Ramulator & DRAM Bender](https://atlas-science.github.io/Ramulator_atlas/) | Workshop and Tutorial on Ramulator and DRAM Bender | 2026 | [Ramulator_atlas](https://github.com/ATLAS-science/Ramulator_atlas): also with ASPLOS 2026, ISCA 2026, ICS 2026 |
 | [Arch4Health](https://atlas-science.github.io/Arch4Health_atlas/) | Workshop on Architecture for Health | 2025, 2026 | [Arch4Health_atlas](https://github.com/ATLAS-science/Arch4Health_atlas): also met with other conferences |
 
 The data of a workshop are two tables, `<workshop>/data/sources/editions.tsv` and `items.tsv`. To rebuild one:

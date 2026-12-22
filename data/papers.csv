@@ -2277,7 +2277,7 @@ edition,year,kind,title,people,session,track,programme
 54,2021,session,Session 4B: Accelerators I,Saugata Ghose,,,micro2021.txt
 54,2021,paper,Cerebros: Evading the RPC Tax in Datacenters,Arash Pourhabibi Zarandi; Mark Sutherland; Alexandros Daglis; Babak Falsafi,Session 4B: Accelerators I,,micro2021.txt
 54,2021,paper,Equinox: Training (for Free) on a Custom Inference Accelerator,Mario Drumond; Louis Coulon; Arash Pourhabibi Zarandi; Ahmet Caner Yüzügüler; Babak Falsafi; Martin Jaggi,Session 4B: Accelerators I,,micro2021.txt
-54,2021,paper,: Near-Storage Accelerator for High-Performance Log Analytics,Seongyoung Kang; Jiyoung An; Jinpyo Kim; Sang-Woo Jun,Session 4B: Accelerators I,,micro2021.txt
+54,2021,paper,MithriLog: Near-Storage Accelerator for High-Performance Log Analytics,Seongyoung Kang; Jiyoung An; Jinpyo Kim; Sang-Woo Jun,Session 4B: Accelerators I,,micro2021.txt
 54,2021,paper,PointAcc: Efficient Point Cloud Accelerator,Yujun Lin; Zhekai Zhang; Haotian Tang; Hanrui Wang; Song Han,Session 4B: Accelerators I,,micro2021.txt
 54,2021,paper,A Hardware Accelerator for Protocol Buffers,Sagar Karandikar; Chris Leary; Chris Kennelly; Jerry Zhao; Dinesh Parimi; Borivoje Nikolic; Krste Asanovic; Parthasarathy Ranganathan,Session 4B: Accelerators I,,micro2021.txt
 54,2021,session,Session 5A: Accelerators II,Divya Mahajan,,,micro2021.txt

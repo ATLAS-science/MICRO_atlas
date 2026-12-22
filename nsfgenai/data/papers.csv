@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,nsfgenai2024.txt
+1,2024,talk,Organizing committee,Yingyan Celine Lin (organizer); Amir Yazdanbakhsh (organizer); Danella Zhao (organizer),Organizers,,nsfgenai2024.txt
+1,2024,session,Programme,,,,nsfgenai2024.txt
+1,2024,talk,Data Challenges and Needs for AI-Driven Hardware Design (roundtable),Cong Hao,Programme,,nsfgenai2024.txt
+1,2024,talk,Simulation to Generation: What can Generative AI offer? (roundtable),Tong Geng,Programme,,nsfgenai2024.txt
+1,2024,talk,"ML-Driven Hardware Design: Tools, Formats, and Best Practices (roundtable)",Amir Yazdanbakhsh,Programme,,nsfgenai2024.txt
+1,2024,talk,Industry-Academic-Government Collaboration (roundtable),Haoxing Ren,Programme,,nsfgenai2024.txt
+1,2024,talk,Hardware Acceleration for Generative AI Models (roundtable),Michael Pellauer,Programme,,nsfgenai2024.txt

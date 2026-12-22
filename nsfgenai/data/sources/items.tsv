@@ -1,0 +1,10 @@
+# One row per programme item of NSF GenAI-HW. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	Organizing committee	Yingyan Celine Lin [organizer]#120/6981;Amir Yazdanbakhsh [organizer]#44/8745;Danella Zhao [organizer]#11/6855	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	session	Programme		https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	Data Challenges and Needs for AI-Driven Hardware Design (roundtable)	Cong Hao#129/2059	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	Simulation to Generation: What can Generative AI offer? (roundtable)	Tong Geng#188/5531	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	ML-Driven Hardware Design: Tools, Formats, and Best Practices (roundtable)	Amir Yazdanbakhsh#44/8745	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	Industry-Academic-Government Collaboration (roundtable)	Haoxing Ren#58/2578	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home
+2024	talk	Hardware Acceleration for Generative AI Models (roundtable)	Michael Pellauer#22/3969	https://sites.google.com/view/nsf-micro-2024-ai4hw-hw4ai/home

@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Papers,,,,wntc2012.txt
+1,2012,paper,Dynamic acceleration of multithreaded program critical paths in near-threshold systems,Hyoun Kyu Cho; Scott A. Mahlke,Papers,,wntc2012.txt
+1,2012,paper,Low-Latency Mechanisms for Near-Threshold Operation of Private Caches in Shared Memory Multicores,Farrukh Hijaz; Qingchuan Shi; Omer Khan,Papers,,wntc2012.txt
+1,2012,paper,Performance and Power Solutions for Caches Using 8T SRAM Cells,Mostafa Farahani; Amirali Baniasadi,Papers,,wntc2012.txt

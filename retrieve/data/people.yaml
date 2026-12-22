@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:babak-falsafi-dblpfxbabakfalsafi, dblp: "f/BabakFalsafi"}
+  - {id: name:ben-landrum-dblpdghxhbag, dblp: "367/7106"}
+  - {id: name:gangmin-lee-dblpedexcibb, dblp: "434/2811"}
+  - {id: name:gyuyeong-kim-dblpgfxbabdh, dblp: "65/10137"}
+  - {id: name:honggyu-kim-dblphdxiabh, dblp: "73/8017"}
+  - {id: name:jaehyeok-ryu-dblpeahxeedh, dblp: "407/4437"}
+  - {id: name:jianguo-wang-dblpgexbahbyb, dblp: "64/1071-1"}
+  - {id: name:jinkwon-kim-dblpcbbxbagc, dblp: "211/1062"}
+  - {id: name:jose-f-martinez-dblpmxjfmartinez, dblp: "m/JFMartinez"}
+  - {id: name:jung-ho-ahn-dblpaxjunghoahn, dblp: "a/JungHoAhn"}
+  - {id: name:ken-birman-dblpbxkpbirman, dblp: "b/KPBirman"}
+  - {id: name:kyungbin-kim-dblpedaxgfcb, dblp: "430/6521"}
+  - {id: name:mohammad-alian-dblpbibxihhg, dblp: "181/8776"}
+  - {id: name:nam-anh-dang-dblpdjexiibd, dblp: "394/8813"}
+  - {id: name:rakie-kim-dblpbbixcdih, dblp: "118/2387"}
+  - {id: name:seongkyu-lee-dblpbcdxecja, dblp: "123/4290"}
+  - {id: name:seoyoung-ko-dblpcihxgfbj, dblp: "287/6519"}
+  - {id: name:sue-moon-dblpmxsuebmoon, dblp: "m/SueBMoon"}
+  - {id: name:sungmin-yun-dblpbhexgdaiyb, dblp: "174/6308-1"}
+  - {id: name:sungsu-ahn-dblpedaxghag, dblp: "430/6706"}
+  - {id: name:wanju-doh-dblpcjjxhgje, dblp: "299/7694"}
+  - {id: name:wonjung-jeong-dblpedaxgicd, dblp: "430/6823"}
+  - {id: name:woosuk-chung-dblpcccxdfhj, dblp: "222/3579"}
+  - {id: name:yannis-chronis-dblpbhgxejjb, dblp: "176/4991"}
+  - {id: name:yunho-oh-dblpbcixgheb, dblp: "128/6741"}
+  - {id: name:yunjeong-mun-dblpeaexhedi, dblp: "404/7438"}

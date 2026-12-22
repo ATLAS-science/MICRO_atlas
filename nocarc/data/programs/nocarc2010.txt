@@ -1,0 +1,16 @@
+# NoCArc 2010 (3rd NoCArc), held with MICRO 2010
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Maurizio Palesi {Maurizio Palesi Dblpefxbacf} [organizer]; Shashi Kumar {Shashi Kumar Dblpgixffbj} [organizer]; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf} [organizer]; Ümit Y. Ogras {Ümit Y. Ogras Dblpgdxgci} [organizer]
+@session Papers | 
+Evolution of the server processor/platform architecture and the critical role of interconnect and future challenges | Ganapati Srinivasa {Ganapati Srinivasa Dblpaexbbaji}
+Thread criticality support in on-chip networks | Yuho Jin {Yuho Jin Dblpccxgj}; Ruisheng Wang {Ruisheng Wang Dblpecxfcbbyb}; Woojin Choi {Woojin Choi Dblpfhxcdba}; Timothy Mark Pinkston {Timothy Mark Pinkston Dblpbaxcjae}
+A reconfigurable fault-tolerant deflection routing algorithm based on reinforcement learning for network-on-chip | Chaochao Feng {Chaochao Feng Dblpjixjjhi}; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf}; Axel Jantsch {Axel Jantsch Dblpdixfhee}; Jinwen Li {Jinwen Li Dblpefxbcfa}; Minxuan Zhang {Minxuan Zhang Dblpibxdbeh}
+Enabling dynamic and programmable QoS in SoCs | Daniele Mangano {Daniele Mangano Dblpdaxeife}; Giovanni Strano {Giovanni Strano Dblpajxgbfb}
+A monitoring system for NoCs | Leandro Fiorin {Leandro Fiorin Dblpigxedbj}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}; Cristina Silvano {Cristina Silvano Dblpigxjad}
+Netrace: dependency-driven trace-based network-on-chip simulation | Joel Hestness {Joel Hestness Dblpgaxdagd}; Boris Grot {Boris Grot Dblphixfa}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}
+Contrasting topologies for regular interconnection networks under the constraints of nanoscale silicon technology | Daniele Ludovici {Daniele Ludovici Dblpdfxfjh}; Georgi Nedeltchev Gaydadjiev {Georgi Nedeltchev Gaydadjiev Dblpgxgeorgigaydadjiev}; Francisco Gilabert Villamón {Francisco Gilabert Villamón Dblpaexbdgg}; María Engracia Gómez {María Engracia Gómez Dblpbixhj}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+A framework for designing congestion-aware deterministic routing | Abbas Eslami Kiasari {Abbas Eslami Kiasari Dblpcfxcjaj}; Axel Jantsch {Axel Jantsch Dblpdixfhee}; Zhonghai Lu {Zhonghai Lu Dblpfhxfbdf}
+An efficient energy- and bandwidth- aware mapping algorithm for regular NoC architecture | Saurabh Agrawal {Saurabh Agrawal Dblpjcxjjed}; Dhawal Sant {Dhawal Sant Dblpbdixjebf}; G. K. Sharma {G. K. Sharma Dblphixfihe}
+A variable-pipeline on-chip router optimized to traffic pattern | Yuto Hirata {Yuto Hirata Dblpeexbbagb}; Hiroki Matsutani {Hiroki Matsutani Dblpgaxgibe}; Michihiro Koibuchi {Michihiro Koibuchi Dblpggxebdc}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}

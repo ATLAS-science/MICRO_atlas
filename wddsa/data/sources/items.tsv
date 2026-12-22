@@ -1,0 +1,33 @@
+# One row per programme item of WDDSA. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://www.escalab.org/wddsa2022/
+2022	talk	Organizing committee	Yufei Ding [organizer]#127/9591;Christopher Torng [organizer]#131/5123;Po-An Tsai [organizer]#160/0552;Hung-Wei Tseng [organizer]#76/1857-1	https://www.escalab.org/wddsa2022/
+2022	session	Programme		https://www.escalab.org/wddsa2022/
+2022	paper	FlowGNN: A Dataflow Architecture for Real-Time Workload-Agnostic Graph Neural Network Inference	Rishov Sarkar#312/4942;Stefan Abi-Karam#312/4591;Yuqi He#186/3809;Lakshmi Sathidevi#312/5571;Cong Hao#129/2059	https://www.escalab.org/wddsa2022/
+2022	paper	Kobold: Simplified Cache Coherence for Cache-Attached Accelerators	Jennifer Brana#347/5068;Brian C. Schwedock#198/2772;Yatin A. Manerkar#173/9817;Nathan Beckmann#42/7272	https://www.escalab.org/wddsa2022/
+2022	paper	Hardware Abstractions and Hardware Mechanisms to Support Multi-Task Execution on Coarse-Grained Reconfigurable Arrays	Taeyoung Kong#228/6877;Kalhan Koul#298/3248;Priyanka Raina#127/7770;Mark Horowitz#h/MarkHorowitz;Christopher Torng#131/5123	https://www.escalab.org/wddsa2022/
+2022	paper	GNNBuilder: An Automated Framework for Generic Graph Neural Network Accelerator Generation, Simulation, and Optimization	Stefan Abi-Karam#312/4591;Cong Hao#129/2059	https://www.escalab.org/wddsa2022/
+2022	paper	Canal: A Flexible Interconnect Generator for Coarse-Grained Reconfigurable Arrays	Jackson Melchert#210/1782;Keyi Zhang#164/6584;Yuchen Mei#277/6715;Mark Horowitz#h/MarkHorowitz;Christopher Torng#131/5123;Priyanka Raina#127/7770	https://www.escalab.org/wddsa2022/
+2022	paper	RTNN: Accelerating Neighbor Search Using Hardware Ray Tracing	Yuhao Zhu#72/8314-1	https://www.escalab.org/wddsa2022/
+2022	paper	Accelerating Applications using Edge Tensor Processing Units	Kuan-Chieh Hsu#184/4221;Hung-Wei Tseng#76/1857-1	https://www.escalab.org/wddsa2022/
+2022	panel	When: is it the right time for DDSA?	Hung-Wei Tseng [moderator]#76/1857-1;Derek Chiou [panelist]#06/5295;Po-An Tsai [panelist]#160/0552;Ren Wang [panelist]#29/50-1	https://www.escalab.org/wddsa2022/
+2023	session	Organizers		https://www.escalab.org/wddsa2023/
+2023	talk	Organizing committee	Yufei Ding [organizer]#127/9591;Christopher Torng [organizer]#131/5123;Po-An Tsai [organizer]#160/0552;Hung-Wei Tseng [organizer]#76/1857-1	https://www.escalab.org/wddsa2023/
+2023	session	Programme		https://www.escalab.org/wddsa2023/
+2023	talk	Architectural support for more efficient robotics tasks on resource-constrained devices	Nandita Vijaykumar#163/0027	https://www.escalab.org/wddsa2023/
+2023	paper	Supporting a Virtual Vector Instruction Set on a Commercial Compute-in-SRAM Accelerator	Courtney Golden#332/2263;Dan Ilan#356/7993;Caroline Huang#354/8868;Niansong Zhang#229/0489;Zhiru Zhang#81/4227;Christopher Batten#20/4601	https://www.escalab.org/wddsa2023/
+2023	paper	UDIR: Towards a Unified Compiler Framework for Reconfigurable Dataflow Architectures	Nikhil Agarwal#08/8864;Mitchell Fream#304/7384;Souradip Ghosh#284/4720;Brian C. Schwedock#198/2772;Nathan Beckmann#42/7272	https://www.escalab.org/wddsa2023/
+2023	paper	The Case for a Cross-Layer Architecture-VLSI Energy Abstraction	Sabrina Yarzada#424/7429;Matthew Conn#273/7714;Christopher Torng#131/5123	https://www.escalab.org/wddsa2023/
+2023	paper	System Virtualization for Neural Processing Units	Yuqi Xue#229/0374;Yiqi Liu#151/9906;Jian Huang#51/494-6	https://www.escalab.org/wddsa2023/
+2023	talk	Symphony: Democratizing Accelerators via Hierarchical Heterogeneous Processing	Michael Pellauer#22/3969	https://www.escalab.org/wddsa2023/
+2023	paper	Towards an Accelerator for Differential and Algebraic Equations Useful to Scientists	Jonathan Garcia-Mallen#364/5058;Shuohao Ping#364/5668;Alex Miralles-Cordal#364/5521;Ian Martin#59/3948;Mukund Ramakrishnan#364/6625;Yipeng Huang#168/1953	https://www.escalab.org/wddsa2023/
+2023	paper	TCUDB: Accelerating Database with Tensor Processors	Yu-Ching Hu#234/1658;Yuliang Li#52/4954-1;Hung-Wei Tseng#76/1857-1	https://www.escalab.org/wddsa2023/
+2023	paper	TensorCV: Accelerating Non-AI/ML Stages in Computing Vision Pipelines using Tensor Processors	Dongho Ha#290/4137;Won Woo Ro#r/WonWooRo;Hung-Wei Tseng#76/1857-1	https://www.escalab.org/wddsa2023/
+2024	session	Organizers		https://www.escalab.org/wddsa2024/
+2024	talk	Organizing committee	Yufei Ding [organizer]#127/9591;Harisankar Sadasivan [organizer]#303/9913;Christopher Torng [organizer]#131/5123;Po-An Tsai [organizer]#160/0552;Hung-Wei Tseng [organizer]#76/1857-1	https://www.escalab.org/wddsa2024/
+2024	session	Programme		https://www.escalab.org/wddsa2024/
+2024	keynote	Innovation Amidst Challenges: Deep Learning Hardware	Karthikeyan Sankaralingam#22/858	https://www.escalab.org/wddsa2024/
+2024	talk	FEATHER: A Reconfigurable Accelerator with Data Reordering Support for Low-Cost On-Chip Dataflow Switching	Jianming Tong#274/0521;Anirudh Itagi#260/0906;Prasanth Chatarasi#177/4926;Tushar Krishna#50/2421	https://www.escalab.org/wddsa2024/
+2024	talk	In-Memory Data Processing Optimization with Domain-Specific Accelerators for Scientific Computing	Vijayalakshmi Saravanan#132/6517;Sai Karthik Navuluru#354/9449;Khaled Z. Ibrahim#62/3676	https://www.escalab.org/wddsa2024/
+2024	talk	AuRORA: Virtualized Accelerator Orchestration for Multi-Tenant Workloads	Seah Kim#276/3470;Jerry Zhao#08/5182;Krste Asanović#a/KrsteAsanovic;Borivoje Nikolić#40/6998;Yakun Sophia Shao#133/9941	https://www.escalab.org/wddsa2024/
+2024	talk	AMD's MI300 APU and GPU; Domain specific architectures targeted to accelerate HPC and AI	Vamsi Krishna#78/7027;Anup Suggula#	https://www.escalab.org/wddsa2024/

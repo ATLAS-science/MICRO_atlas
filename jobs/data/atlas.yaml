@@ -1,0 +1,23 @@
+# Settings of the JOBS atlas. It has no repository of its own: it lives in the folder jobs/ of the MICRO atlas,
+# and its page is docs/jobs/ (build: ATLAS_SUB=jobs).
+id: jobs
+short: "JOBS"
+name: "Workshop on Accelerating Your Job Search"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/jobs/
+intro: >-
+  Every circle is a person who took part in JOBS, the Workshop on Accelerating Your Job Search:
+  a workshop for young researchers in computer architecture on how to find a job.
+  It meets with MICRO every second year.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://jobs.eecs.umich.edu/, https://sites.google.com/cornell.edu/jobs-micro-2022, https://sites.google.com/cornell.edu/jobs-workshop-2024/home, https://www.comparchsa.org/jobs-workshop.github.io/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the titles of the talks and the people of some panels.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

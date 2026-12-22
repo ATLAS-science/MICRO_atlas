@@ -1,0 +1,6 @@
+# One row per edition of JOBS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2020	1	micro	October 18, 2020	online (Athens, Greece)	https://jobs.eecs.umich.edu/
+2	2022	2	micro	October 1, 2022	Chicago, IL, USA	https://sites.google.com/cornell.edu/jobs-micro-2022
+3	2024	3	micro	November 2, 2024	Austin, TX, USA	https://sites.google.com/cornell.edu/jobs-workshop-2024/home
+4	2026	4	micro	November 1, 2026	Athens, Greece	https://www.comparchsa.org/jobs-workshop.github.io/

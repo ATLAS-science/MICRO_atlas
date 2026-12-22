@@ -1,0 +1,7 @@
+# One row per programme item of SAGE. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://sites.google.com/view/sage2023/
+2023	talk	Organizing committee	Hongil Yoon [organizer]#34/5178;Amir Yazdanbakhsh [organizer]#44/8745;Yingyan Celine Lin [organizer]#120/6981;Vijay Janapa Reddi [organizer]#88/2610;Jae W. Lee [organizer]#21/4685	https://sites.google.com/view/sage2023/
+2023	session	Programme		https://sites.google.com/view/sage2023/
+2023	keynote	Efficient Generative AI for the Metaverse	Vikas Chandra#57/5163	https://sites.google.com/view/sage2023/
+2023	keynote	Abstractions for Machine Learning Compilation	Tianqi Chen#94/8023-1	https://sites.google.com/view/sage2023/

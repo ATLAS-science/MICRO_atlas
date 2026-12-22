@@ -1,0 +1,16 @@
+# One row per edition of NoCArc. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2009	2	micro	December 12, 2009	New York, NY, USA	https://www.nocarc.org/
+2	2010	3	micro	December 4, 2010	Atlanta, GA, USA	https://www.nocarc.org/
+3	2011	4	micro	December 4, 2011	Porto Alegre, Brazil	https://www.nocarc.org/
+4	2012	5	micro	December 1, 2012	Vancouver, BC, Canada	https://www.nocarc.org/
+5	2013	6	micro	December 8, 2013	Davis, CA, USA	https://www.nocarc.org/
+6	2014	7	micro	December 13, 2014	Cambridge, UK	https://www.nocarc.org/
+7	2015	8	micro	December 5, 2015	Waikiki, HI, USA	https://www.nocarc.org/
+8	2016	9	micro	October 15, 2016	Taipei, Taiwan	https://www.nocarc.org/
+9	2017	10	micro	October 15, 2017	Cambridge, MA, USA	https://www.nocarc.org/
+10	2018	11	micro	October 20, 2018	Fukuoka, Japan	https://www.nocarc.org/
+11	2019	12	micro	October 13, 2019	Columbus, OH, USA	https://www.nocarc.org/
+12	2021	14	micro	October 22, 2021	online (Athens, Greece)	https://sites.google.com/view/nocarc2021/
+13	2023	16	micro	October 28, 2023	Toronto, ON, Canada	https://sites.google.com/view/nocarc2023/
+14	2024	17	micro	November 3, 2024	Austin, TX, USA	https://www.nocarc.org/

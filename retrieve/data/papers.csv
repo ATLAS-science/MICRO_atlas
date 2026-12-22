@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,retrieve2026.txt
+1,2026,talk,Organizing committee,Mohammad Alian (organizer); José F. Martínez (organizer); Jinkwon Kim (organizer),Organizers,,retrieve2026.txt
+1,2026,session,Programme,,,,retrieve2026.txt
+1,2026,keynote,The Cloud-Native Era: Architecture–System Co-Design's Time Has Come,Babak Falsafi,Programme,,retrieve2026.txt
+1,2026,paper,Characterizing and Exploiting Dense Retrieval on High Bandwidth Flash,Seoyoung Ko; Wanju Doh; Dongho Choi; Sungmin Yun; Jung Ho Ahn,Programme,,retrieve2026.txt
+1,2026,paper,Playmaker: Socket-Aware Page Allocation for Bandwidth Scaling in CXL Memory Systems,Jaehyeok Ryu; Rakie Kim; Sungsu Ahn; Wonjung Jeong; Kyungbin Kim; Yunjeong Mun; Honggyu Kim; Woosuk Chung; Yunho Oh,Programme,,retrieve2026.txt
+1,2026,paper,FlowIVF: Restructuring ANN Search for Spatial Dataflow Accelerators,Seongkyu Lee; Gangmin Lee; Sue Moon; Gyuyeong Kim,Programme,,retrieve2026.txt
+1,2026,keynote,Filtered Vector Search: State of the Art and Open Challenges,Yannis Chronis,Programme,,retrieve2026.txt
+1,2026,paper,Exploring Predicate-Agnostic Search on cuVS CAGRA,Nam Anh Dang; Ben Landrum; Ken Birman; Jianguo Wang,Programme,,retrieve2026.txt

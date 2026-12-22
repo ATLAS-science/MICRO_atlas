@@ -1,0 +1,19 @@
+# CAMS 2025 (3rd CAMS), held with MICRO 2025
+# source: https://sarchlab.org/cams25 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yifan Sun {Yifan Sun Dblpjjxbacgbyc} [organizer]; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb} [organizer]; Enze Xu {Enze Xu Dblpceixcgde} [organizer]
+@session Programme | 
+@keynote Accelerating Accelerator Research: The ONNXim and PyTorchSim Story | Gwangsun Kim {Gwangsun Kim Dblpibxbaagd}
+NetTLMSim: A Virtual Prototype Simulator for Large-Scale Accelerator Networks | Junsu Heo {Junsu Heo Dblpdeixhfii}; Shinyoung Kim {Shinyoung Kim Dblpjhxffcd}; Hyeseong Shin {Hyeseong Shin Dblpedaxfdag}; Jaesuk Lee {Jaesuk Lee Dblpcjbxjfjh}; Sungkyung Park {Sungkyung Park Dblpdhxbaijbyb}; Chester Sungchung Park {Chester Sungchung Park Dblphexigae}
+A comprehensive analysis and modeling of spill operations in vector processing units | Hossein Mokhtarnia {Hossein Mokhtarnia Dblpcfjxifid}; Osman Unsal {Osman Unsal Dblphjxbiaj}; Adrian Cristal Kestelman {Adrian Cristal Kestelman Dblpebxbbci}
+gem5 Co-Pilot: AI Assistant Agent for Architectural Design Space Acceleration | Zuoming Fu {Zuoming Fu Dblpciixcaee}; Alexander Manley; Mohammad Alian {Mohammad Alian Dblpbibxihhg}
+DaisenBot: Human-AI Collaboration in GPU Performance Analysis with Multi-Modal AI Assistant | Enze Xu {Enze Xu Dblpceixcgde}; Jeremy Coonley; Daoxuan Xu {Daoxuan Xu Dblpdidxdadc}; Yifan Sun {Yifan Sun Dblpjjxbacgbyc}
+@talk ML-accelerated microarchitecture simulation: Insights, Challenges, and Opportunities | Santosh Pandey
+@keynote Reflections on Building a High-Performance Microarchitectural Simulation Framework | Heiner Litz {Heiner Litz Dblpijxfedc}
+An End-to-End Evaluation Framework for NoC IP: Performance Analysis to Verification Support | Chanwoo Song; Hyun-Gyu Kim {Hyun-Gyu Kim Dblpbgxfejh}
+Latency-Aware QoS Optimization of XY-YX Routing in NoCs via Analytical Latency Estimation | Jongwon Oh {Jongwon Oh Dblpdhaxbcgh}; Seongmo An; Jinyoung Shin {Jinyoung Shin Dblpciexahce}; Seung Eun Lee {Seung Eun Lee Dblpccxeiegyb}
+Enabling Realistic Virtualized Cloud Workload Evaluation in RISC-V | Nikos Karystinos {Nikos Karystinos Dblpdhjxedaa}; George-Marios Fragkoulis {George-Marios Fragkoulis Dblpcjfxjadh}; Dimitris Gizopoulos {Dimitris Gizopoulos Dblphjxbgjb}
+Phalanx: A Processor Simulator Based on the Entity Component System Architecture | Toshiki Maekawa {Toshiki Maekawa Dblpeeexchbc}; Akihiko Odaki; Toru Koizumi {Toru Koizumi Dblpbjgxbjdeyb}; Tomoaki Tsumura {Tomoaki Tsumura Dblpgexcjbi}; Ryota Shioya {Ryota Shioya Dblpjgxeaeb}
+@talk Mess Simulator: New Capabilities in the Latest Release | Pouya Esmaili-Dokht {Pouya Esmaili-Dokht Dblpccfxfchh}; Ashkan Asgharzadeh {Ashkan Asgharzadeh Dblpdcbxdhbd}; Petar Radojkovic {Petar Radojkovic Dblpeixhgdi}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}
+@talk Sniper 9.0 Faster Automated Sampling and Virtuoso Integration | Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}

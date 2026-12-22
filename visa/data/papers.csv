@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,visa2026.txt
+1,2026,talk,Organizing committee,Heng Liao (organizer); Luca Benini (organizer); Youhui Zhang (organizer); Bingsheng He (organizer); Minyi Guo (organizer); Wei Shi (organizer),Organizers,,visa2026.txt
+1,2026,session,Programme,,,,visa2026.txt
+1,2026,invited,The Contract for Nested Parallel Computers - Taking Another Look at Instruction Set Architecture,Heng Liao,Programme,,visa2026.txt
+1,2026,invited,Leveraging an open ISA from Handcrafted to agentic Design,Luca Benini,Programme,,visa2026.txt
+1,2026,invited,The next few years of co-architecting systems with AI,Borivoje Nikolic,Programme,,visa2026.txt
+1,2026,paper,SEPIDE: Spatial Execution & Partitioning ISA for Dynamics Evaluation,Nima Sahraneshinsamani,Programme,,visa2026.txt
+1,2026,paper,From Specification to Critical Path: Actor Networks as a Cost-Aware Virtual ISA,Endri Bezati,Programme,,visa2026.txt
+1,2026,invited,Cross-layer Abstractions for Efficient AI Computing: From Chip Virtualization to Tile-Based Programming,Jian Huang,Programme,,visa2026.txt
+1,2026,invited,Beyond Compute Offload: What Homomorphic Encryption Teaches Us About Virtual ISA for Heterogeneous Systems,Mingzhe Zhang,Programme,,visa2026.txt
+1,2026,paper,Dynamic Storage Allocation with Reuse Penalties,Toni Böhnlein,Programme,,visa2026.txt
+1,2026,paper,TileMoE: Stage-Adaptive Load-Aware Scheduling for Communication-Computation Fused MoE,Yuan Zhang; Wenquan Xu; Lei Liu; Tianran Leng; Chenyi Wen; Chunyi Zhou; Ruoyu Zhou; Wenbo Sun; Xuan Zhong,Programme,,visa2026.txt
+1,2026,invited,Memory-Centric Computing: Solving Computing's Memory Problem,Onur Mutlu,Programme,,visa2026.txt

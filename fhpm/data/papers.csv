@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Organizers,,,,fhpm2006.txt
+1,2006,talk,Organizing committee,Olaf M. Lubeck (organizer); Robert J. Fowler (organizer); Michael Lang (organizer); Philip Mucci (organizer),Organizers,,fhpm2006.txt
+1,2006,session,Programme,,,,fhpm2006.txt
+1,2006,talk,HPM Futures and Visions,Jim Callister,Programme,,fhpm2006.txt
+1,2006,talk,GPU Performance Analysis: A Developer's Perspective,Jeffery Keil,Programme,,fhpm2006.txt
+1,2006,talk,"Designing a HPM from Scratch - A Thousand Events, Please",Wilson Snyder; Philip Mucci,Programme,,fhpm2006.txt
+1,2006,talk,Enhancing Operating System Algorithms through Hardware Performance Monitoring,Reza Azimi,Programme,,fhpm2006.txt
+1,2006,talk,"Dynamic Program Stirring on Multiple Cores: How Hardware Performance Monitors Can Help Regulate Performance, Power, and Temperature Simultaneously",Matthew Curtis-Maury,Programme,,fhpm2006.txt
+1,2006,talk,"Power Update, Cell HPM and What's Hard About Multi-threading",Alex Mericas,Programme,,fhpm2006.txt
+1,2006,talk,"Infiniband HPM, Futures and Visions",Michael Kagan,Programme,,fhpm2006.txt
+1,2006,talk,"Design of Xeon/Core 2/Duo HPM, Futures and Visions",Peggy Ireland,Programme,,fhpm2006.txt
+1,2006,talk,Performance Monitoring Features in AMD Barcelona,Dave Christie; Anoop Iyer,Programme,,fhpm2006.txt
+1,2006,talk,Challenges to a Standard Monitoring Interface,Stéphane Eranian,Programme,,fhpm2006.txt
+1,2006,talk,Tool Infrastructure for Hardware Performance Counters,Adam Leko,Programme,,fhpm2006.txt

@@ -1,0 +1,5 @@
+# One row per edition of CWIDCA (CWWMCA). Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2022	8	micro	October 2, 2022	Chicago, IL, USA	https://sites.google.com/colorado.edu/cwidca2022/home
+2	2023	9	micro	October 29, 2023	Toronto, ON, Canada	https://sites.google.com/colorado.edu/cwidca2023/home
+3	2024	10	micro	November 3, 2024	Austin, TX, USA	https://www.colorado.edu/conference/cwwmca/

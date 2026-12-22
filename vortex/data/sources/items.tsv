@@ -1,0 +1,19 @@
+# One row per programme item of Vortex. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://vortex.cc.gatech.edu/micro2024/
+2024	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Blaise Tine [organizer]#207/5373;Jeffrey Young [organizer]#198/8661;Jaewon Lee [organizer]#41/2370;Seonjin Na [organizer]#290/9337;Liam Cooper [organizer]#265/1622;Chihyo Ahn [organizer]#382/3555	https://vortex.cc.gatech.edu/micro2024/
+2024	session	Programme		https://vortex.cc.gatech.edu/micro2024/
+2024	talk	Preliminary Integration of Vortex within the OpenPiton Platform	Davy Million#378/0376;César Fuguet#182/3984;Adrian Evans#15/4817;Jonathan Balkind#157/2812;Frédéric Pétrot#41/1007	https://vortex.cc.gatech.edu/micro2024/
+2024	talk	Prototyping Mechanisms to Co-design Power Management and Performance in Accelerator-Rich Systems	Matt Sinclair#247/7105;Shivaram Venkataraman#65/8569	https://vortex.cc.gatech.edu/micro2024/
+2024	talk	Analysis of the RISC-V Vector Extension for Vulkan Graphics Kernels on the Vortex GPU	Martin Troiber#414/3775;Hyesoon Kim#87/5743;Blaise Tine#207/5373;Martin Schulz#07/6559	https://vortex.cc.gatech.edu/micro2024/
+2026	session	Organizers		https://vortexgpgpu.github.io/micro2026.html
+2026	talk	Organizing committee	Hyesoon Kim [organizer]#87/5743;Blaise Tine [organizer]#207/5373;Jeffrey Young [organizer]#198/8661;Shinnung Jeong [organizer]#259/3732	https://vortexgpgpu.github.io/micro2026.html
+2026	session	Programme		https://vortexgpgpu.github.io/micro2026.html
+2026	talk	Intro and GPU background (tutorial)	Hyesoon Kim#87/5743	https://vortexgpgpu.github.io/micro2026.html
+2026	talk	Vortex Microarchitecture and Software Stack (tutorial)	Blaise Tine#207/5373	https://vortexgpgpu.github.io/micro2026.html
+2026	talk	VOLT Compiler Pipeline (tutorial)	Shinnung Jeong#259/3732	https://vortexgpgpu.github.io/micro2026.html
+2026	talk	TinyGPT on Vortex: End-to-End Transformer Inference on an FPGA-Based Open-Source GPGPU	Anastasios Papadopoulos#64/9866;Andreas Chrysafopoulos#;Nikolaos Bellas#01/5833	https://vortexgpgpu.github.io/micro2026.html
+2026	talk	A Safety-Critical Ecosystem Around the Vortex GPU Infrastructure	Marc Solé i Bonet#;Jannis Wolf#360/6327;Eric Rufart#440/9189;Josue Pedrajas#;Xavier Carrichio Hernández#;Pau Adell Raventos#;Pau Lopez Castillon#396/5733;Guillermo Vidal#;Matina Maria Trompouki#179/3089;Leonidas Kosmidis#118/0818	https://vortexgpgpu.github.io/micro2026.html
+2026	talk	SIMT Cores near Memory: Caching Outlives Proximity	Yuan He#;Yusuke Kuragaki#;Masaaki Kondo#75/6674	https://vortexgpgpu.github.io/micro2026.html
+2026	poster	OuterWeaver: Co-Design of Tensor Core and Microarchitectural Adaptations for Unstructured Sparsity in RISC-V GPUs	Giorgos Triantafyllou#;Panagiotis-Eleftherios Eleftherakis#383/3992;Alexis Maras#383/7708;Konstantinos Iliakis#228/3827;Yanggon Kim#;Chengxuan Wang#152/6619;Nikhil Rout#424/0087;Blaise Tine#207/5373;Sotirios Xydis#19/1327	https://vortexgpgpu.github.io/micro2026.html
+2026	poster	DTCU: A Cluster-Level Disaggregated Tensor Unit on Vortex	Chulhyung Park#447/3099;Shinnung Jeong#259/3732;Hyesoon Kim#87/5743	https://vortexgpgpu.github.io/micro2026.html

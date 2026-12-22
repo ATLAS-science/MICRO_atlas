@@ -1,0 +1,15 @@
+# NoCArc 2021 (14th NoCArc), held with MICRO 2021
+# source: https://sites.google.com/view/nocarc2021/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Amlan Ganguly {Amlan Ganguly Dblpcjxhdh} [organizer]; Salvatore Monteleone {Salvatore Monteleone Dblpbbjxjffg} [organizer]; Diana Göhringer {Diana Göhringer Dblpbdxciee} [organizer]; Cristinel Ababei {Cristinel Ababei Dblpicxeifg} [organizer]
+@session Programme | 
+@keynote Reconfigurable Wireless Multi-chiplet Networking: A "Transformer" to Exascale AI Chips | Danella Zhao {Danella Zhao Dblpbbxgiff}
+@keynote Light Speed Deep Learning in Manycore Network-on-Chip Platforms | Sudeep Pasricha {Sudeep Pasricha Dblpgixcdej}
+@panel Machine Learning and Networks on Chip | Diana Göhringer {Diana Göhringer Dblpbdxciee} [moderator]; Cristinel Ababei {Cristinel Ababei Dblpicxeifg} [moderator]; Davide Bertozzi {Davide Bertozzi Dblpeixfdja} [panelist]; Sujay Deb {Sujay Deb Dblpgbxifhc} [panelist]; Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff} [panelist]; Prabhat Mishra {Prabhat Mishra Dblpmxprabhatmishra} [panelist]
+@session Papers | 
+A scalable NoC topology targeting network performance | Avik Bose {Avik Bose Dblpbfbxefhb}; Prasun Ghosal {Prasun Ghosal Dblpiixfeae}
+Dead flit attack on NoC by hardware trojan and its impact analysis | Mohammad Humam Khan {Mohammad Humam Khan Dblpdagxjjjc}; Ruchika Gupta {Ruchika Gupta Dblpdcxiaaj}; John Jose {John Jose Dblpbcdxhaec}; Sukumar Nandi {Sukumar Nandi Dblpcaxeahh}
+Performance analysis of application-specific instruction-set routers in networks-on-chip | Jens Rettkowski {Jens Rettkowski Dblpbfjxcfhf}; Julian Haase {Julian Haase Dblpdcxjdjg}; Sven Primus {Sven Primus Dblpdagxjjig}; Michael Hübner {Michael Hübner Dblpfgxcjaa}; Diana Göhringer {Diana Göhringer Dblpbdxciee}
+Loopback strategy for in-vehicle network processing in automotive gateway network on chip | Angela Gonzalez Mariño {Angela Gonzalez Mariño Dblpcjfxcdgc}; Francesc Fons {Francesc Fons Dblphjxcdea}; Haigang Zhang {Haigang Zhang Dblpcgxbjdb}; Juan-Manuel Moreno Aróstegui {Juan-Manuel Moreno Aróstegui Dblpjaxeibf}
+Machine learning for design and optimization challenges in multi/many-core network-on-chip | Md Farhadur Reza {Md Farhadur Reza Dblpbhjxhjcb}

@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,ramulator2026.txt
+1,2026,talk,Organizing committee,F. Nisa Bostanci (organizer); Ataberk Olgun (organizer); Haocong Luo (organizer); Ismail Emir Yuksel (organizer); Onur Mutlu (organizer),Organizers,,ramulator2026.txt
+1,2026,session,Programme,,,,ramulator2026.txt
+1,2026,talk,Tools for Evaluating Memory and Memory-Centric Computing,Onur Mutlu,Programme,,ramulator2026.txt
+1,2026,talk,Introduction to Ramulator and Memory System Simulation + Research Highlights,F. Nisa Bostanci,Programme,,ramulator2026.txt
+1,2026,talk,Ramulator 2.1 Introduction,Haocong Luo,Programme,,ramulator2026.txt
+1,2026,talk,DRAM Bender Introduction + Research Highlights,Ataberk Olgun,Programme,,ramulator2026.txt

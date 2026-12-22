@@ -1,0 +1,4 @@
+# One row per edition of SPICE. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2025	1	micro	October 18, 2025	Seoul, Korea	https://spice.cs.umd.edu/2025/index.html
+2	2026	2	micro	November 1, 2026	Athens, Greece	https://spice.cs.umd.edu/index.html

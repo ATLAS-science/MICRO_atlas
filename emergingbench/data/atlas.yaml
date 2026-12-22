@@ -1,0 +1,23 @@
+# Settings of the EmergingBench atlas. It has no repository of its own: it lives in the folder emergingbench/ of the MICRO atlas,
+# and its page is docs/emergingbench/ (build: ATLAS_SUB=emergingbench).
+id: emergingbench
+short: "EmergingBench"
+name: "Workshop on Driving Architecture Specialization with Benchmarks for Emerging Applications"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/emergingbench/
+intro: >-
+  Every circle is a person who took part in EmergingBench, the Workshop on Driving Architecture Specialization with Benchmarks for Emerging Applications:
+  a workshop on benchmarks: standard sample tasks that show how good a new machine is.
+  It met with MICRO 2022, held by the research centre ADA.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://adacenter.org/micro-workshop-2022/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

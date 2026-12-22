@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,chasm2026.txt
+1,2026,talk,Organizing committee,Tom St. John (organizer); Ankita Nayak (organizer); Christina Giannoula (organizer); Qijing Huang (organizer),Organizers,,chasm2026.txt
+1,2026,session,Programme,,,,chasm2026.txt
+1,2026,keynote,Keynote,Neeraja J. Yadwadkar,Programme,,chasm2026.txt
+1,2026,keynote,Towards Compilers for Emerging Heterogeneous Systems,Jeronimo Castrillon,Programme,,chasm2026.txt
+1,2026,paper,Lift-and-Verify: Kernel-Transparent Equivalence-Based Verification in LLM Compilation,João Paulo Cardoso de Lima; Anderson Faustino da Silva; Guilherme de Oliveira Silva; Jeronimo Castrillon,Programme,,chasm2026.txt
+1,2026,paper,Toward Agent-Driven Pathfinding for Heterogeneous LLM Serving Systems,Wonung Kim; Hyunmin Choi; Jongse Park,Programme,,chasm2026.txt
+1,2026,keynote,Keynote,Tushar Krishna,Programme,,chasm2026.txt
+1,2026,talk,GPU Sharing with Latency Guarantees through Kernel-Level Inference Prediction,Foteini Strati,Programme,,chasm2026.txt

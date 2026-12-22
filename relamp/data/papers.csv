@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,relamp2025.txt
+1,2025,talk,Organizing committee,Freddy Gabbay (organizer),Organizers,,relamp2025.txt
+1,2025,session,Programme,,,,relamp2025.txt
+1,2025,keynote,Data-Centric Multi-Acceleration for Gen-AI Inference,Mohammad Alian,Programme,,relamp2025.txt
+1,2025,talk,Dynamic Multi-Precision Representation for Bandwidth-Efficient KV-Cache,Maayan Ella,Programme,,relamp2025.txt
+1,2025,talk,Blazingly Fast LLM Serving,Baris Kasikci,Programme,,relamp2025.txt
+1,2025,talk,A Generic Framework for High Robustness and High Accuracy Mixed Precision AI Training,Yann Delorme,Programme,,relamp2025.txt
+1,2025,talk,From KV Caches to Tensor Cores: Practical Unstructured Sparsity for LLM Inference,Ramyad Hadidi,Programme,,relamp2025.txt
+1,2025,talk,Enabling HW/SW Co-design for Practical and Scalable LLM Serving with General-purpose Near-Data Processing,Gwangsun Kim,Programme,,relamp2025.txt

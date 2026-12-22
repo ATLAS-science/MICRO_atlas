@@ -1,0 +1,23 @@
+# Settings of the dasCMP atlas. It has no repository of its own: it lives in the folder dascmp/ of the MICRO atlas,
+# and its page is docs/dascmp/ (build: ATLAS_SUB=dascmp).
+id: dascmp
+short: "dasCMP"
+name: "Workshop on Design, Architecture and Simulation of Chip Multi-Processors"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/dascmp/
+intro: >-
+  Every circle is a person who took part in dasCMP, the Workshop on Design, Architecture and Simulation of Chip Multi-Processors:
+  a workshop on chips with several processors inside, at the time when they were new.
+  It met with MICRO from 2005 to 2008.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (http://www.microarch.org/micro39/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2005, 2007 and 2008.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

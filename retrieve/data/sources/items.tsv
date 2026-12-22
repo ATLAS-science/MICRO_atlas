@@ -1,0 +1,11 @@
+# One row per programme item of RETRIEVE. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://research.ece.cornell.edu/retrieve/
+2026	talk	Organizing committee	Mohammad Alian [organizer]#181/8776;José F. Martínez [organizer]#m/JFMartinez;Jinkwon Kim [organizer]#211/1062	https://research.ece.cornell.edu/retrieve/
+2026	session	Programme		https://research.ece.cornell.edu/retrieve/
+2026	keynote	The Cloud-Native Era: Architecture–System Co-Design's Time Has Come	Babak Falsafi#f/BabakFalsafi	https://research.ece.cornell.edu/retrieve/
+2026	paper	Characterizing and Exploiting Dense Retrieval on High Bandwidth Flash	Seoyoung Ko#287/6519;Wanju Doh#299/7694;Dongho Choi#;Sungmin Yun#174/6308-1;Jung Ho Ahn#a/JungHoAhn	https://research.ece.cornell.edu/retrieve/
+2026	paper	Playmaker: Socket-Aware Page Allocation for Bandwidth Scaling in CXL Memory Systems	Jaehyeok Ryu#407/4437;Rakie Kim#118/2387;Sungsu Ahn#430/6706;Wonjung Jeong#430/6823;Kyungbin Kim#430/6521;Yunjeong Mun#404/7438;Honggyu Kim#73/8017;Woosuk Chung#222/3579;Yunho Oh#128/6741	https://research.ece.cornell.edu/retrieve/
+2026	paper	FlowIVF: Restructuring ANN Search for Spatial Dataflow Accelerators	Seongkyu Lee#123/4290;Gangmin Lee#434/2811;Sue Moon#m/SueBMoon;Gyuyeong Kim#65/10137	https://research.ece.cornell.edu/retrieve/
+2026	keynote	Filtered Vector Search: State of the Art and Open Challenges	Yannis Chronis#176/4991	https://research.ece.cornell.edu/retrieve/
+2026	paper	Exploring Predicate-Agnostic Search on cuVS CAGRA	Nam Anh Dang#394/8813;Ben Landrum#367/7106;Ken Birman#b/KPBirman;Jianguo Wang#64/1071-1	https://research.ece.cornell.edu/retrieve/

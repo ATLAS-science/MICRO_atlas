@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Organizers,,,,raaw2006.txt
+1,2006,talk,Organizing committee,Aneesh Aggarwal (organizer); Pradip Bose (organizer); Mohamed Zahran (organizer),Organizers,,raaw2006.txt
+1,2006,session,Programme,,,,raaw2006.txt
+1,2006,keynote,Adaptive Multi-threaded Microprocessors,David H. Albonesi,Programme,,raaw2006.txt
+1,2006,paper,Mapping Streaming Architectures on Reconfigurable Platforms,Nikolaos Bellas; Sek M. Chai; Malcolm Dwyer; Dan Linzmeier,Programme,,raaw2006.txt
+1,2006,paper,Custom Code Generation for Soft Processors,Martin Labrecque; Peter Yiannacouras; J. Gregory Steffan,Programme,,raaw2006.txt
+1,2006,paper,Improving Instruction Level Parallelism through Reconfigurable Units in Superscalar Processors,Tameesh Suri,Programme,,raaw2006.txt
+1,2006,paper,Architectural Contesting: Exposing and Exploiting Temperamental Behavior,Hashem Hashemi Najaf-abadi; Eric Rotenberg,Programme,,raaw2006.txt

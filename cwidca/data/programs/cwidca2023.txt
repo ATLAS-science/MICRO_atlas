@@ -1,0 +1,11 @@
+# CWIDCA 2023 (9th CWIDCA), held with MICRO 2023
+# source: https://sites.google.com/colorado.edu/cwidca2023/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Valentina Salapura {Valentina Salapura Dblpafxdehi} [organizer]; Alan Bivens {Alan Bivens Dblpebxjbg} [organizer]; Hyeran Jeon {Hyeran Jeon Dblpfgxjbcc} [organizer]; Tamara Silbergleit Lehman {Tamara Silbergleit Lehman Dblpbjbxhhjc} [organizer]; Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh} [organizer]
+@session Programme | 
+@keynote Keynote | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+@talk Seminar | Nandita Vijaykumar {Nandita Vijaykumar Dblpbgdxaach}
+@talk Special session | Alan Bivens {Alan Bivens Dblpebxjbg}
+@talk Special presentation | Valentina Salapura {Valentina Salapura Dblpafxdehi}

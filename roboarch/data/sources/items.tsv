@@ -1,0 +1,24 @@
+# One row per programme item of RoboARCH. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://sites.google.com/bu.edu/roboarch2023
+2023	talk	Organizing committee	Sabrina M. Neuman [organizer]#18/11468;Brian Plancher [organizer]#210/9867;Radhika Ghosal [organizer]#214/9820;Vijay Janapa Reddi [organizer]#88/2610	https://sites.google.com/bu.edu/roboarch2023
+2023	session	Programme		https://sites.google.com/bu.edu/roboarch2023
+2023	invited	Invited talk	Vivienne Sze#49/3209	https://sites.google.com/bu.edu/roboarch2023
+2023	invited	Invited talk	Phillip B. Gibbons#g/PhillipBGibbons	https://sites.google.com/bu.edu/roboarch2023
+2023	invited	Invited talk	Yuhao Zhu#72/8314-1	https://sites.google.com/bu.edu/roboarch2023
+2023	talk	Senior Student Showcase: Talks from Rising Stars in Robotics+Architecture	Deval Shah#217/0997;Mohammad Bakhshalipour#212/1658;Bradley Denby#220/5357;Dima Nikiforov#349/5059	https://sites.google.com/bu.edu/roboarch2023
+2024	session	Organizers		https://sites.google.com/bu.edu/roboarch2024
+2024	talk	Organizing committee	Sabrina M. Neuman [organizer]#18/11468;Brian Plancher [organizer]#210/9867;Radhika Ghosal [organizer]#214/9820;Abin Binoy George [organizer]#;Vijay Janapa Reddi [organizer]#88/2610	https://sites.google.com/bu.edu/roboarch2024
+2024	session	Programme		https://sites.google.com/bu.edu/roboarch2024
+2024	invited	Efficient Mapping via Algorithm-Hardware Co-Design	Vivienne Sze#49/3209	https://sites.google.com/bu.edu/roboarch2024
+2024	invited	In-Sensor AI Computing for Efficient Real-Time Machine Perception	Xuan Zhang#36/31-1	https://sites.google.com/bu.edu/roboarch2024
+2024	invited	Using Causal Information to Enable More Efficient Robot Operation	R. Iris Bahar#68/3828	https://sites.google.com/bu.edu/roboarch2024
+2024	talk	Intelligence in Robotic Computing: Domain-Specific System Design for Resilient and Efficient Autonomous Machines	Zishen Wan#249/8047	https://sites.google.com/bu.edu/roboarch2024
+2024	talk	Algorithm-Hardware Co-Design of SLAM with SuperNoVA	Seah Kim#276/3470	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	Co-Design of Mechanical & Computer Hardware for Robots	Abin Binoy George#;Sabrina M. Neuman#18/11468	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	Approximate Vector Operation Accelerator for Vision-Language Models	Raehyeong Kim#370/1463;Jongwon Oh#370/1267;Jinyeol Kim#369/1964;Seung Eun Lee#22/4846-1	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	The Case for Insect-Scale RoboArch	Derin Ozturk#349/5828;Nick Cebry#169/3278;Christopher Batten#20/4601	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	Towards Future-Proof Accelerators for Learning-Based Model Predictive Control	Justin Ting#133/1362	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	An Efficient Computing Approach for Integrated Task and Motion Planning in Cooperative Embodied AI Systems	Zishen Wan#249/8047;Yuhang Du#49/9819;Mohamed Ibrahim#252/8057;Yang Zhao#50/2082-13;Tushar Krishna#50/2421;Arijit Raychowdhury#60/4440	https://sites.google.com/bu.edu/roboarch2024
+2024	poster	Accelerating Rigid Body Dynamics through Variable Fixed-Precision with Provable Error-Bounds	Alp Eren Yilmaz#426/2121;Lillian Pentecost#174/4187;Thomas Bourgeat#145/1652;Brian Plancher#210/9867;Sabrina M. Neuman#18/11468	https://sites.google.com/bu.edu/roboarch2024
+2024	invited	The Vulnerability-Adaptive Protection Paradigm Toward Reliable Autonomous Machines	Yuhao Zhu#72/8314-1	https://sites.google.com/bu.edu/roboarch2024

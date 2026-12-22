@@ -1,0 +1,4 @@
+# One row per edition of Vortex. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2024	1	micro	November 2-6, 2024	Austin, TX, USA	https://vortex.cc.gatech.edu/micro2024/
+2	2026	3	micro	October 31 - November 4, 2026	Athens, Greece	https://vortexgpgpu.github.io/micro2026.html

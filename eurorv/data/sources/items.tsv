@@ -1,0 +1,17 @@
+# One row per programme item of Euro-RV. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://euro-rv.github.io/
+2026	talk	Organizing committee	Julian Pavon [organizer]#255/5090;Nitesh Narayana GS [organizer]#361/1356;Negin Mahani [organizer]#21/11071;Sourav Sengupta [organizer]#;Arindam Mallik [organizer]#70/2885;Pablo Balbi [organizer]#	https://euro-rv.github.io/
+2026	session	Programme		https://euro-rv.github.io/
+2026	talk	Opening remarks	Dimitris Gizopoulos#79/1691	https://euro-rv.github.io/
+2026	keynote	Towards efficient, virtualized, multi tenant reconfigurable accelerator deployment	Dionisios N. Pnevmatikatos#04/3696	https://euro-rv.github.io/
+2026	demo	Pre-silicon GPP development on emulators and simulators	Carl Shaw#282/3754	https://euro-rv.github.io/
+2026	talk	SystemCXL: Enabling CXL Architecture Exploration with Functional and Timing Models	Shvan Haji Karim#;Konstantinos Tovletoglou#200/8449;Kalliopi Tzimi#452/0687;Vinay Kumar Baapanapalli Yadaiah#450/3128	https://euro-rv.github.io/
+2026	talk	When Long Vectors Are Not Enough: RVV Lessons from Atmospheric Physics Kernels	Carlos Peña#86/8836	https://euro-rv.github.io/
+2026	talk	Making Heterogeneous Parallel Error Detection Practical in RISC-V Systems: Lessons from MEEK and PEEK	Tinglue Wang#402/2387;Zhenghui Guo#391/1711;Bing Guo#;Jiapeng Guan#375/4909;Renshuang Jiang#385/1179;Jie Zhang#84/6889-48;Jing Li#l/JingLi21;Xin Si#216/3686;Sam Ainsworth#181/0549;Zhe Jiang#50/4629-4	https://euro-rv.github.io/
+2026	talk	Lockstep RTL Co-Simulation for a Linux-capable RISC-V SoC: An Environment for ISS Evaluation	Iasonas Georgakas#414/4209;Nikolaos Dimou#234/1481;Sotiris Totomis#437/9656;Vassilis Papaefstathiou#91/4121	https://euro-rv.github.io/
+2026	demo	TURBO: Tuning Utilities for Risc-V Benchmarking and Optimization	Harry van Haaren#	https://euro-rv.github.io/
+2026	demo	How Well Does Your Code Run On Hardware That Doesn't Exist (Yet)?	Andrew Beggs#288/2996;Ioan Hadade#146/3025;Olivier Marsden#130/0740	https://euro-rv.github.io/
+2026	demo	Automated Cross-Layer Analysis for AI and HPC Architectural Simulation	Baha Eddine Ouni#;Subhomoy Bhattacharyya#234/0068;Uras Tos#51/10920;Timon Evenblij#258/5860	https://euro-rv.github.io/
+2026	panel	Panel discussion	Osman Unsal [moderator]#79/1809;Babak Falsafi [panelist]#f/BabakFalsafi;Georgios Goumas [panelist]#74/3246;Manu Perumkunnil [panelist]#144/4600	https://euro-rv.github.io/
+2026	poster	Semi-Automated Workload Abstraction with a Static Analyzer	Hadi Sadeghi Taheri#	https://euro-rv.github.io/

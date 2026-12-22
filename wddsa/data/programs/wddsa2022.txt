@@ -1,0 +1,14 @@
+# WDDSA 2022 (1st WDDSA), held with MICRO 2022
+# source: https://www.escalab.org/wddsa2022/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yufei Ding {Yufei Ding Dblpbchxjfjb} [organizer]; Christopher Torng {Christopher Torng Dblpbdbxfbcd} [organizer]; Po-An Tsai {Po-An Tsai Dblpbgaxaffc} [organizer]; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb} [organizer]
+@session Programme | 
+FlowGNN: A Dataflow Architecture for Real-Time Workload-Agnostic Graph Neural Network Inference | Rishov Sarkar {Rishov Sarkar Dblpdbcxejec}; Stefan Abi-Karam {Stefan Abi-Karam Dblpdbcxefjb}; Yuqi He {Yuqi He Dblpbigxdiaj}; Lakshmi Sathidevi {Lakshmi Sathidevi Dblpdbcxffhb}; Cong Hao {Cong Hao Dblpbcjxcafj}
+Kobold: Simplified Cache Coherence for Cache-Attached Accelerators | Jennifer Brana {Jennifer Brana Dblpdehxfagi}; Brian C. Schwedock {Brian C. Schwedock Dblpbjixchhc}; Yatin A. Manerkar {Yatin A. Manerkar Dblpbhdxjibh}; Nathan Beckmann {Nathan Beckmann Dblpecxhchc}
+Hardware Abstractions and Hardware Mechanisms to Support Multi-Task Execution on Coarse-Grained Reconfigurable Arrays | Taeyoung Kong {Taeyoung Kong Dblpccixgihh}; Kalhan Koul {Kalhan Koul Dblpcjixdcei}; Priyanka Raina {Priyanka Raina Dblpbchxhhha}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}; Christopher Torng {Christopher Torng Dblpbdbxfbcd}
+GNNBuilder: An Automated Framework for Generic Graph Neural Network Accelerator Generation, Simulation, and Optimization | Stefan Abi-Karam {Stefan Abi-Karam Dblpdbcxefjb}; Cong Hao {Cong Hao Dblpbcjxcafj}
+Canal: A Flexible Interconnect Generator for Coarse-Grained Reconfigurable Arrays | Jackson Melchert {Jackson Melchert Dblpcbaxbhic}; Keyi Zhang {Keyi Zhang Dblpbgexgfie}; Yuchen Mei {Yuchen Mei Dblpchhxghbf}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}; Christopher Torng {Christopher Torng Dblpbdbxfbcd}; Priyanka Raina {Priyanka Raina Dblpbchxhhha}
+RTNN: Accelerating Neighbor Search Using Hardware Ray Tracing | Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}
+Accelerating Applications using Edge Tensor Processing Units | Kuan-Chieh Hsu {Kuan-Chieh Hsu Dblpbiexeccb}; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}
+@panel When: is it the right time for DDSA? | Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb} [moderator]; Derek Chiou {Derek Chiou Dblpagxfcjf} [panelist]; Po-An Tsai {Po-An Tsai Dblpbgaxaffc} [panelist]; Ren Wang {Ren Wang Dblpcjxfayb} [panelist]

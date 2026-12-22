@@ -1,0 +1,19 @@
+# RoboARCH 2024 (3rd RoboARCH), held with MICRO 2024
+# source: https://sites.google.com/bu.edu/roboarch2024 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sabrina M. Neuman {Sabrina M. Neuman Dblpbixbbegi} [organizer]; Brian Plancher {Brian Plancher Dblpcbaxjigh} [organizer]; Radhika Ghosal {Radhika Ghosal Dblpcbexjica} [organizer]; Abin Binoy George [organizer]; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba} [organizer]
+@session Programme | 
+@invited Efficient Mapping via Algorithm-Hardware Co-Design | Vivienne Sze {Vivienne Sze Dblpejxdcaj}
+@invited In-Sensor AI Computing for Efficient Real-Time Machine Perception | Xuan Zhang {Xuan Zhang Dblpdgxdbyb}
+@invited Using Causal Information to Enable More Efficient Robot Operation | R. Iris Bahar {R. Iris Bahar Dblpgixdici}
+@talk Intelligence in Robotic Computing: Domain-Specific System Design for Resilient and Efficient Autonomous Machines | Zishen Wan {Zishen Wan Dblpcejxiaeh}
+@talk Algorithm-Hardware Co-Design of SLAM with SuperNoVA | Seah Kim {Seah Kim Dblpchgxdeha}
+@poster Co-Design of Mechanical & Computer Hardware for Robots | Abin Binoy George; Sabrina M. Neuman {Sabrina M. Neuman Dblpbixbbegi}
+@poster Approximate Vector Operation Accelerator for Vision-Language Models | Raehyeong Kim {Raehyeong Kim Dblpdhaxbegd}; Jongwon Oh {Jongwon Oh Dblpdhaxbcgh}; Jinyeol Kim {Jinyeol Kim Dblpdgjxbjge}; Seung Eun Lee {Seung Eun Lee Dblpccxeiegyb}
+@poster The Case for Insect-Scale RoboArch | Derin Ozturk {Derin Ozturk Dblpdejxfici}; Nick Cebry {Nick Cebry Dblpbgjxdchi}; Christopher Batten {Christopher Batten Dblpcaxegab}
+@poster Towards Future-Proof Accelerators for Learning-Based Model Predictive Control | Justin Ting {Justin Ting Dblpbddxbdgc}
+@poster An Efficient Computing Approach for Integrated Task and Motion Planning in Cooperative Embodied AI Systems | Zishen Wan {Zishen Wan Dblpcejxiaeh}; Yuhang Du {Yuhang Du Dblpejxjibj}; Mohamed Ibrahim {Mohamed Ibrahim Dblpcfcxiafh}; Yang Zhao {Yang Zhao Dblpfaxcaicybd}; Tushar Krishna {Tushar Krishna Dblpfaxcecb}; Arijit Raychowdhury {Arijit Raychowdhury Dblpgaxeeea}
+@poster Accelerating Rigid Body Dynamics through Variable Fixed-Precision with Provable Error-Bounds | Alp Eren Yilmaz {Alp Eren Yilmaz Dblpecgxcbcb}; Lillian Pentecost {Lillian Pentecost Dblpbhexebih}; Thomas Bourgeat {Thomas Bourgeat Dblpbefxbgfc}; Brian Plancher {Brian Plancher Dblpcbaxjigh}; Sabrina M. Neuman {Sabrina M. Neuman Dblpbixbbegi}
+@invited The Vulnerability-Adaptive Protection Paradigm Toward Reliable Autonomous Machines | Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}

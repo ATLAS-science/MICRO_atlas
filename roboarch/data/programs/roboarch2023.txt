@@ -1,0 +1,11 @@
+# RoboARCH 2023 (2nd RoboARCH), held with MICRO 2023
+# source: https://sites.google.com/bu.edu/roboarch2023 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sabrina M. Neuman {Sabrina M. Neuman Dblpbixbbegi} [organizer]; Brian Plancher {Brian Plancher Dblpcbaxjigh} [organizer]; Radhika Ghosal {Radhika Ghosal Dblpcbexjica} [organizer]; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba} [organizer]
+@session Programme | 
+@invited Invited talk | Vivienne Sze {Vivienne Sze Dblpejxdcaj}
+@invited Invited talk | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+@invited Invited talk | Yuhao Zhu {Yuhao Zhu Dblphcxidbeyb}
+@talk Senior Student Showcase: Talks from Rising Stars in Robotics+Architecture | Deval Shah {Deval Shah Dblpcbhxajjh}; Mohammad Bakhshalipour {Mohammad Bakhshalipour Dblpcbcxbgfi}; Bradley Denby {Bradley Denby Dblpccaxfdfh}; Dima Nikiforov {Dima Nikiforov Dblpdejxfafj}

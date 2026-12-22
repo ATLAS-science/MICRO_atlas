@@ -1,0 +1,8 @@
+# JOBS 2024 (3rd JOBS), held with MICRO 2024
+# source: https://sites.google.com/cornell.edu/jobs-workshop-2024/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Abdulrahman Mahmoud {Abdulrahman Mahmoud Dblpbcgxahai} [organizer]; Elba Garza {Elba Garza Dblpbgfxcejc} [organizer]; Yueying Li {Yueying Li Dblpcfexafbd} [organizer]; Mariam Elgamal {Mariam Elgamal Dblpdcbxdfid} [organizer]; Jianming Tong {Jianming Tong Dblpchexafcb} [organizer]; Alenkruth Krishnan Murali {Alenkruth Krishnan Murali Dblpeahxjdig} [organizer]
+@session Programme | 
+@talk Department chair perspective | Diana Marculescu {Diana Marculescu Dblpfjxchbf}

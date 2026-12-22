@@ -1,0 +1,23 @@
+# Settings of the RETRIEVE atlas. It has no repository of its own: it lives in the folder retrieve/ of the MICRO atlas,
+# and its page is docs/retrieve/ (build: ATLAS_SUB=retrieve).
+id: retrieve
+short: "RETRIEVE"
+name: "Workshop on Cross-Domain Architectural Support for Information Retrieval"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/retrieve/
+intro: >-
+  Every circle is a person who took part in RETRIEVE, the Workshop on Cross-Domain Architectural Support for Information Retrieval:
+  a workshop on machines that find the needed piece of information in huge collections, for example for a chat with an AI.
+  It met with MICRO 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://research.ece.cornell.edu/retrieve/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

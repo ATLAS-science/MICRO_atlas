@@ -1,0 +1,18 @@
+# FHPM 2006 (1st FHPM), held with MICRO 2006
+# source: http://www.microarch.org/micro39/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Olaf M. Lubeck {Olaf M. Lubeck Dblpehxeeda} [organizer]; Robert J. Fowler {Robert J. Fowler Dblpicxdcea} [organizer]; Michael Lang {Michael Lang Dblpaaxbghj} [organizer]; Philip Mucci {Philip Mucci Dblphfxhabh} [organizer]
+@session Programme | 
+@talk HPM Futures and Visions | Jim Callister
+@talk GPU Performance Analysis: A Developer's Perspective | Jeffery Keil
+@talk Designing a HPM from Scratch - A Thousand Events, Please | Wilson Snyder {Wilson Snyder Dblpafxcece}; Philip Mucci {Philip Mucci Dblphfxhabh}
+@talk Enhancing Operating System Algorithms through Hardware Performance Monitoring | Reza Azimi {Reza Azimi Dblpgcxcgfi}
+@talk Dynamic Program Stirring on Multiple Cores: How Hardware Performance Monitors Can Help Regulate Performance, Power, and Temperature Simultaneously | Matthew Curtis-Maury {Matthew Curtis-Maury Dblpeexbdeb}
+@talk Power Update, Cell HPM and What's Hard About Multi-threading | Alex Mericas {Alex Mericas Dblpffxccgd}
+@talk Infiniband HPM, Futures and Visions | Michael Kagan {Michael Kagan Dblpihxffcb}
+@talk Design of Xeon/Core 2/Duo HPM, Futures and Visions | Peggy Ireland
+@talk Performance Monitoring Features in AMD Barcelona | Dave Christie {Dave Christie Dblpjhxcigc}; Anoop Iyer {Anoop Iyer Dblpdaxfjig}
+@talk Challenges to a Standard Monitoring Interface | Stéphane Eranian {Stéphane Eranian Dblpbixdefa}
+@talk Tool Infrastructure for Hardware Performance Counters | Adam Leko {Adam Leko Dblpfcxgbfi}

@@ -1,0 +1,23 @@
+# Settings of the VISA atlas. It has no repository of its own: it lives in the folder visa/ of the MICRO atlas,
+# and its page is docs/visa/ (build: ATLAS_SUB=visa).
+id: visa
+short: "VISA"
+name: "Workshop on Virtual ISA for Rapid Evolving Architectures"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/visa/
+intro: >-
+  Every circle is a person who took part in VISA, the Workshop on Virtual ISA for Rapid Evolving Architectures:
+  a workshop on virtual instruction sets: a common language of commands between programs and very different chips.
+  It met for the first time with MICRO 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://visaworkshop.github.io/2026/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

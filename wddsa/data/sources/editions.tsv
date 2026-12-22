@@ -1,0 +1,5 @@
+# One row per edition of WDDSA. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2022	1	micro	October 2, 2022	Chicago, IL, USA	https://www.escalab.org/wddsa2022/
+2	2023	2	micro	October 29, 2023	Toronto, ON, Canada	https://www.escalab.org/wddsa2023/
+3	2024	3	micro	November 3, 2024	Austin, TX, USA	https://www.escalab.org/wddsa2024/

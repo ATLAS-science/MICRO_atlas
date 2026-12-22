@@ -1,0 +1,16 @@
+# SPICE 2026 (2nd SPICE), held with MICRO 2026
+# source: https://spice.cs.umd.edu/index.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Bahar Asgari {Bahar Asgari Dblpbjdxhddc} [organizer]; Ramyad Hadidi {Ramyad Hadidi Dblpbjjxhbhb} [organizer]; Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe} [organizer]; Ben Feinberg {Ben Feinberg Dblpcbhxagdf} [organizer]; Farzaneh Zokaee {Farzaneh Zokaee Dblpbdhxjbig} [organizer]; Olivia Hsu {Olivia Hsu Dblpcjixdffh} [organizer]; Prashant J. Nair {Prashant J. Nair Dblpbfjxaahd} [organizer]; Helia Hosseini [organizer]; Johnson Umeike {Johnson Umeike Dblpdfaxcdai} [organizer]
+@session Programme | 
+@keynote Speeding-Up Communication in Distributed Sparse Applications | Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+@invited Architecture Research for DL Sparsity in the Large Model Era: Challenges and Opportunities | Po-An Tsai {Po-An Tsai Dblpbgaxaffc}
+Profiler-Gated Fusion of V:N:M Sparse Tensor-Core Kernels for By-Construction Non-Regressive CNN Speedups | Jayden Vap; Peter Kogge {Peter Kogge Dblpdaxgfea}; Reem Shehayib {Reem Shehayib Dblpebfxjahd}
+SpeedSparse: Exploiting Dense General Matrix Multiplication for Practical Sparse Neural Networks | Shreya Alladi {Shreya Alladi Dblpecjxdcgf}; Alberto Ros {Alberto Ros Dblpicxdffg}; Alexandra Jimborean {Alexandra Jimborean Dblpggxbaadd}
+@invited Sparse LLM Inference through Algorithm–Compiler Co-Design | Maryam Mehri Dehnavi {Maryam Mehri Dehnavi Dblpbdcxiijb}
+Connectivity, Not Coordinates: Accelerating SpMM and High-Order Tensor Contractions via Graph Abstractions | Amir Ghazizadeh Ahsaei {Amir Ghazizadeh Ahsaei Dblpdgexacfg}; Fangzhou Ye {Fangzhou Ye Dblpdfhxdgab}; Hao Zheng {Hao Zheng Dblpdbxgjbgyf}
+Fractional-Exponent Floating-Point Numbers | Tianyun Zhang {Tianyun Zhang Dblpbibxhdig}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}
+Cross-Layer Execution under Sparsity: Joint Exploration of Fusion Depth and Spatial Granularity | Hajar Falahati {Hajar Falahati Dblpbgfxidhh}; Adrian Cristal {Adrian Cristal Dblpebxbbci}; Osman Sabri Unsal {Osman Sabri Unsal Dblphjxbiaj}
+SQuaRE: Sparsity-Quantization Resource-Efficient Optimization | Mehrshad Dehghani; Nezam Rohbani {Nezam Rohbani Dblpbgexiaeb}; Hamid Sarbazi-Azad {Hamid Sarbazi-Azad Dblpdgxbdj}; Adrian Cristal {Adrian Cristal Dblpebxbbci}; Osman Sabri Unsal {Osman Sabri Unsal Dblphjxbiaj}
+LATTIX: A Sparse Processing-In-Memory Accelerator for Speculative LLM Inference | Seungkwan Kang {Seungkwan Kang Dblpcjaxjdcc}; Hyungseok Ko {Hyungseok Ko Dblpeecxeifc}; Hyun Dong Lee; Myoungsoo Jung {Myoungsoo Jung Dblpbbfxgchj}

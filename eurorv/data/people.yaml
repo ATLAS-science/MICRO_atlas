@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:andrew-beggs-dblpciixcjjg, dblp: "288/2996"}
+  - {id: name:arindam-mallik-dblphaxciif, dblp: "70/2885"}
+  - {id: name:babak-falsafi-dblpfxbabakfalsafi, dblp: "f/BabakFalsafi"}
+  - {id: name:carl-shaw-dblpcicxdhfe, dblp: "282/3754"}
+  - {id: name:carlos-pena-dblpigxiidg, dblp: "86/8836"}
+  - {id: name:dimitris-gizopoulos-dblphjxbgjb, dblp: "79/1691"}
+  - {id: name:dionisios-n-pnevmatikatos-dblpaexdgjg, dblp: "04/3696"}
+  - {id: name:georgios-goumas-dblphexdceg, dblp: "74/3246"}
+  - {id: name:iasonas-georgakas-dblpebexecaj, dblp: "414/4209"}
+  - {id: name:ioan-hadade-dblpbegxdacf, dblp: "146/3025"}
+  - {id: name:jiapeng-guan-dblpdhfxejaj, dblp: "375/4909"}
+  - {id: name:jie-zhang-dblpiexgiijyei, dblp: "84/6889-48"}
+  - {id: name:jing-li-dblplxjinglicb, dblp: "l/JingLi21"}
+  - {id: name:julian-pavon-dblpcffxfaja, dblp: "255/5090"}
+  - {id: name:kalliopi-tzimi-dblpefcxagih, dblp: "452/0687"}
+  - {id: name:konstantinos-tovletoglou-dblpcaaxieej, dblp: "200/8449"}
+  - {id: name:manu-perumkunnil-dblpbeexegaa, dblp: "144/4600"}
+  - {id: name:negin-mahani-dblpcbxbbahb, dblp: "21/11071"}
+  - {id: name:nikolaos-dimou-dblpcdexbeib, dblp: "234/1481"}
+  - {id: name:nitesh-narayana-gs-dblpdgbxbdfg, dblp: "361/1356"}
+  - {id: name:olivier-marsden-dblpbdaxahea, dblp: "130/0740"}
+  - {id: name:osman-unsal-dblphjxbiaj, dblp: "79/1809"}
+  - {id: name:renshuang-jiang-dblpdifxbbhj, dblp: "385/1179"}
+  - {id: name:sam-ainsworth-dblpbibxafej, dblp: "181/0549"}
+  - {id: name:sotiris-totomis-dblpedhxjgfg, dblp: "437/9656"}
+  - {id: name:subhomoy-bhattacharyya-dblpcdexaagi, dblp: "234/0068"}
+  - {id: name:timon-evenblij-dblpcfixfiga, dblp: "258/5860"}
+  - {id: name:tinglue-wang-dblpeacxcdih, dblp: "402/2387"}
+  - {id: name:uras-tos-dblpfbxbajca, dblp: "51/10920"}
+  - {id: name:vassilis-papaefstathiou-dblpjbxebcb, dblp: "91/4121"}
+  - {id: name:vinay-kumar-baapanapalli-yadaiah-dblpefaxdbci, dblp: "450/3128"}
+  - {id: name:xin-si-dblpcbgxdgig, dblp: "216/3686"}
+  - {id: name:zhe-jiang-dblpfaxegcjye, dblp: "50/4629-4"}
+  - {id: name:zhenghui-guo-dblpdjbxbhbb, dblp: "391/1711"}

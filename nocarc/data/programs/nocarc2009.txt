@@ -1,0 +1,20 @@
+# NoCArc 2009 (2nd NoCArc), held with MICRO 2009
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Maurizio Palesi {Maurizio Palesi Dblpefxbacf} [organizer]; Shashi Kumar {Shashi Kumar Dblpgixffbj} [organizer]
+@session Papers | 
+Toward a science for future NoC design | Radu Marculescu {Radu Marculescu Dblpiixdeje}
+Router microarchitecture and scalability of ring topology in on-chip networks | John Kim {John Kim Dblpdjxgjefyb}; Hanjoon Kim {Hanjoon Kim Dblpaaxjbdf}
+Breaking adaptive multicast deadlock by virtual channel address/data FIFO decoupling | Ka-Ming Keung {Ka-Ming Keung Dblpaixbdfh}; Akhilesh Tyagi {Akhilesh Tyagi Dblpdcxbifb}
+Adaptive router architecture based on traffic behavior observability | Debora Matos {Debora Matos Dblphaxfadd}; Caroline Concatto {Caroline Concatto Dblphbxgeab}; Anelise Kologeski {Anelise Kologeski Dblpefxihef}; Luigi Carro {Luigi Carro Dblpcfxfcbe}; Fernanda Lima Kastensmidt {Fernanda Lima Kastensmidt Dblplxfgdlimakastensmidt}; Altamiro Amadeu Susin {Altamiro Amadeu Susin Dblpaaxefcj}; Márcio Eduardo Kreutz {Márcio Eduardo Kreutz Dblpjexcaaj}
+Path-based, randomized, oblivious, minimal routing | Myong Hyon Cho {Myong Hyon Cho Dblpbbxedjd}; Mieszko Lis {Mieszko Lis Dblpehxcefb}; Keun Sup Shim {Keun Sup Shim Dblpahxhhfa}; Michel A. Kinsy {Michel A. Kinsy Dblphdxhbbg}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}
+Architecture design principles for the integration of synchronization interfaces into Network-on-Chip switches | Daniele Ludovici {Daniele Ludovici Dblpdfxfjh}; Alessandro Strano {Alessandro Strano Dblpfbxhjdj}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+Yield enhancement by robust application-specific mapping on Network-on-Chips | A. Dutta Choudhury {A. Dutta Choudhury Dblpbdixjeia}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}; Cristina Silvano {Cristina Silvano Dblpigxjad}; Vittorio Zaccaria {Vittorio Zaccaria Dblpicxfhie}
+The era of many-modules SoC: revisiting the NoC mapping problem | Isask'har Walter {Isask'har Walter Dblpbhxdihg}; Israel Cidon {Israel Cidon Dblpfixcbge}; Avinoam Kolodny {Avinoam Kolodny Dblpkxavinoamkolodny}; Daniel Sigalov {Daniel Sigalov Dblpdfxjdgi}
+A performance evaluation of 2D-mesh, ring, and crossbar interconnects for chip multi-processors | Jesús Camacho Villanueva {Jesús Camacho Villanueva Dblpbdixjfcd}; José Flich {José Flich Dblpihxbbfi}; José Duato {José Duato Dblphgxchgg}; Hans Eberle {Hans Eberle Dblpegxebfc}; Nils Gura {Nils Gura Dblpejxccad}; Wladek Olesinski {Wladek Olesinski Dblpiexebec}
+Segment gating for static energy reduction in Networks-on-Chip | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Boris Grot {Boris Grot Dblphixfa}; Stephen W. Keckler {Stephen W. Keckler Dblpkxstephenwkeckler}
+System-level exploration of run-time clusterization for energy-efficient on-chip communication | Liang Guang {Liang Guang Dblpbjxa}; Ethiopia Nigussie {Ethiopia Nigussie Dblpgaxgbd}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Hybrid wireless Network on Chip: a new paradigm in multi-core design | Partha Pratim Pande {Partha Pratim Pande Dblpbhxhaba}; Amlan Ganguly {Amlan Ganguly Dblpcjxhdh}; Kevin Chang {Kevin Chang Dblpgjxfbadyc}; Christof Teuscher {Christof Teuscher Dblptxchristofteuscher}
+Scalable arbitration of partitioned bus interconnection networks in 3D-IC systems | Kelli Ireland {Kelli Ireland Dblpggxhjga}; Joseph Jezak {Joseph Jezak Dblpbdixjaei}; Steven P. Levitan {Steven P. Levitan Dblpicxfchb}; Donald M. Chiarulli {Donald M. Chiarulli Dblpcgxbdbc}
+Wire cost and communication analysis of self-assembled interconnect models for Networks-on-Chip | Christof Teuscher {Christof Teuscher Dblptxchristofteuscher}; Neha Parashar {Neha Parashar Dblpbcaxchfb}; Mrugesh Mote {Mrugesh Mote Dblpbdixjfcc}; Nolan Hergert {Nolan Hergert Dblpbdixjdga}; Jonathan Aherne {Jonathan Aherne Dblpbdixjeig}

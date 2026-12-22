@@ -1,0 +1,3 @@
+# One row per edition of PIM2. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2022	1	micro	October 1, 2022	Chicago, IL, USA	https://sites.coecis.cornell.edu/micro55pimtwo/

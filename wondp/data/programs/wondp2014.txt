@@ -1,0 +1,15 @@
+# WoNDP 2014 (2nd WoNDP), held with MICRO 2014
+# source: https://www-old.cs.utah.edu/wondp/program14.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi} [organizer]; Boris Grot {Boris Grot Dblphixfa} [organizer]; Jaime H. Moreno {Jaime H. Moreno Dblpebxdbgh} [organizer]; Ravi Nair {Ravi Nair Dblpcfxiac} [organizer]
+@session Programme | 
+@keynote Near Data Processing -- are we there yet? | Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}
+Thermal Feasibility of Die-Stacked Processing in Memory | Yasuko Eckert {Yasuko Eckert Dblpbbhxdbjh}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}; Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+3D-Stacked Memory-Side Acceleration: Accelerator and System Design | Qi Guo {Qi Guo Dblpghxdjiyb}; Nikolaos Alachiotis {Nikolaos Alachiotis Dblpbexhede}; Berkin Akin {Berkin Akin Dblpjcxbajcg}; Fazle Sadi {Fazle Sadi Dblpdfxbajde}; Guanglin Xu {Guanglin Xu Dblpddxffij}; Tze Meng Low {Tze Meng Low Dblpddxgdhi}; Larry T. Pileggi {Larry T. Pileggi Dblppxlawrencetpileggi}; James C. Hoe {James C. Hoe Dblpddxdjga}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}
+A Case for Near Data Security | Akhila Gundu {Akhila Gundu Dblpbfbxhfdb}; Ali Shafiee Ardestani {Ali Shafiee Ardestani Dblpihxjgea}; Manjunath Shevgoor {Manjunath Shevgoor Dblpigxbbajh}; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}
+@keynote Active Memory Cube: A Processing-in-Memory Approach to Power Efficiency in Exascale Systems | Ravi Nair {Ravi Nair Dblpcfxiac}
+A Logic-base Interconnect for Supporting Near Memory Computation in the Hybrid Memory Cube | Erfan Azarkhish {Erfan Azarkhish Dblpbddxjbcg}; Davide Rossi {Davide Rossi Dblpedxcibfyb}; Igor Loi {Igor Loi Dblphbxijh}; Luca Benini {Luca Benini Dblpbxlucabenini}
+Memory Network: Enabling Technology for Scalable Near-Data Computing | Gwangsun Kim {Gwangsun Kim Dblpibxbaagd}; John Kim {John Kim Dblpdjxgjefyb}; Jung Ho Ahn {Jung Ho Ahn Dblpaxjunghoahn}; Yongkee Kwon {Yongkee Kwon Dblpbgdxaacb}
+Realtime-Analytics is the Killer Application for Processing-In-Memory | Zvika Guz {Zvika Guz Dblpeixejgf}; Manu Awasthi {Manu Awasthi Dblphfxciid}; Vijay Balakrishnan {Vijay Balakrishnan Dblpjcxggii}; Mrinmoy Ghosh {Mrinmoy Ghosh Dblpcdxgdga}; Anahita Shayesteh {Anahita Shayesteh Dblpeaxfdii}; Tameesh Suri {Tameesh Suri Dblpgixbdhg}
+@keynote How 3D is Changing the Machine | Robert Patti {Robert Patti Dblpiixjffd}

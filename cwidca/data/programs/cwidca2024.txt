@@ -1,0 +1,22 @@
+# CWIDCA 2024 (10th CWIDCA), held with MICRO 2024
+# source: https://www.colorado.edu/conference/cwwmca/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Tamara Silbergleit Lehman {Tamara Silbergleit Lehman Dblpbjbxhhjc} [organizer]
+@session Programme | 
+@keynote Keynote | Diana Marculescu {Diana Marculescu Dblpfjxchbf}
+@talk Special session | Alan Bivens {Alan Bivens Dblpebxjbg}
+@poster Studying Demographic Bias in Web Scheduling Systems | Sara Mahdizadeh-Shahri {Sara Mahdizadeh-Shahri Dblpcbgxhajh}; Akshitha Sriraman {Akshitha Sriraman Dblpbhixdcbh}
+@poster Accelerating Iterative Sparse Tensor Computations | Courtney Golden {Courtney Golden Dblpddcxccgd}; Joel S. Emer {Joel S. Emer Dblphdxccdb}; Daniel Sanchez {Daniel Sanchez Dblpghxcadayd}
+@poster Designing Cloud Servers for Lower Carbon | Jaylen Wang {Jaylen Wang Dblpdfexhijf}; Daniel S. Berger {Daniel S. Berger Dblpbecxcgda}; Fiodar Kazhamiaka {Fiodar Kazhamiaka Dblpbibxidbh}; Celine Irvene {Celine Irvene Dblpcbbxjfhe}; Chaojie Zhang {Chaojie Zhang Dblpbggxhdibyb}; Esha Choukse {Esha Choukse Dblpbiexiceg}; Kali Frost {Kali Frost Dblpdfexhijc}; Rodrigo Fonseca {Rodrigo Fonseca Dblpfxrfonseca}; Brijesh Warrier {Brijesh Warrier Dblpcjixific}; Chetan Bansal {Chetan Bansal Dblpehxjiab}; Jonathan Stern {Jonathan Stern Dblpahxjdae}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Akshitha Sriraman {Akshitha Sriraman Dblpbhixdcbh}
+@poster Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures | Sahar Ghoflsaz Ghinani {Sahar Ghoflsaz Ghinani Dblpdjixedhd}; Jingyao Zhang {Jingyao Zhang Dblpibxegdeyc}; Elaheh Sadredini {Elaheh Sadredini Dblpbiaxhjbh}
+@poster ITHICA: Intra-Thread Instruction Checking Approach for Detection of Silent Data Corruptions | Ioanna Vavelidou {Ioanna Vavelidou Dblpdafxhgie}; Subho Banerjee; Eric Xue Liu; Mike Fuller {Mike Fuller Dblpdabxjfeg}; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}
+@poster Synthesis of Axiomatic Models for Coherence Protocol | Yao Hsiao {Yao Hsiao Dblpcidxhhab}; Nikos Nikoleris {Nikos Nikoleris Dblpbcxbaddc}; Artem Khyzha {Artem Khyzha Dblpbcdxjjjh}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}
+@poster Promatch: Extending the Reach of Real-Time Quantum Error Correction with Adaptive Predecoding | Narges Alavisamani {Narges Alavisamani Dblpddcxbccf}; Suhas Vittal {Suhas Vittal Dblpccfxfiej}; Ramin Ayanzadeh {Ramin Ayanzadeh Dblpahxjggh}; Poulami Das {Poulami Das Dblpcdgxfagb}; Moinuddin K. Qureshi {Moinuddin K. Qureshi Dblpgaxgjde}
+@poster NSHEDB: Noise-Sensitive Homomorphic Encrypted Database Query Engine | Boram Jung {Boram Jung Dblpedbxagbg}; Yuliang Li {Yuliang Li Dblpfcxejfeyb}; Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}
+@poster Exploiting Sparsity to Build An Accelerator for Automata Processing | Xingran Du {Xingran Du Dblpecfxehje}; Joel S. Emer {Joel S. Emer Dblphdxccdb}; Daniel Sanchez {Daniel Sanchez Dblpghxcadayd}
+@poster MC3: Memory Contention based Covert Channel Communication on Shared DRAM System-on-Chips | Ismet Dagli {Ismet Dagli Dblpdajxecij}; James Crea {James Crea Dblpdhdxjfea}; Mehmet E. Belviranli {Mehmet E. Belviranli Dblpjixjecd}
+@poster Specializing the Storage System for Genomics and Metagenomics | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@poster A Case for RFM-Aware Memory Scheduling and Memory Mapping | Caroline Huang {Caroline Huang Dblpdfexiigi}; Anish Saxena {Anish Saxena Dblpcgixfafe}; Hritvik Taneja {Hritvik Taneja Dblpdeixafae}; Moinuddin K. Qureshi {Moinuddin K. Qureshi Dblpgaxgjde}
+@poster Beehive: A Flexible Network Stack for Direct-Attached Accelerators | Katie Lim {Katie Lim Dblpcbhxaggg}; Matthew Giordano {Matthew Giordano Dblpdecxiaeg}; Theano Stavrinos {Theano Stavrinos Dblpbjexajbc}; Irene Zhang {Irene Zhang Dblpgixbbcc}; Jacob Nelson {Jacob Nelson Dblpdfxjcfgyb}; Baris Kasikci {Baris Kasikci Dblpdbxbbacj}; Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}

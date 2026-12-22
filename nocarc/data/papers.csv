@@ -1,0 +1,173 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Organizers,,,,nocarc2009.txt
+1,2009,talk,Organizing committee,Maurizio Palesi (organizer); Shashi Kumar (organizer),Organizers,,nocarc2009.txt
+1,2009,session,Papers,,,,nocarc2009.txt
+1,2009,paper,Toward a science for future NoC design,Radu Marculescu,Papers,,nocarc2009.txt
+1,2009,paper,Router microarchitecture and scalability of ring topology in on-chip networks,John Kim; Hanjoon Kim,Papers,,nocarc2009.txt
+1,2009,paper,Breaking adaptive multicast deadlock by virtual channel address/data FIFO decoupling,Ka-Ming Keung; Akhilesh Tyagi,Papers,,nocarc2009.txt
+1,2009,paper,Adaptive router architecture based on traffic behavior observability,Debora Matos; Caroline Concatto; Anelise Kologeski; Luigi Carro; Fernanda Lima Kastensmidt; Altamiro Amadeu Susin; Márcio Eduardo Kreutz,Papers,,nocarc2009.txt
+1,2009,paper,"Path-based, randomized, oblivious, minimal routing",Myong Hyon Cho; Mieszko Lis; Keun Sup Shim; Michel A. Kinsy; Srinivas Devadas,Papers,,nocarc2009.txt
+1,2009,paper,Architecture design principles for the integration of synchronization interfaces into Network-on-Chip switches,Daniele Ludovici; Alessandro Strano; Davide Bertozzi,Papers,,nocarc2009.txt
+1,2009,paper,Yield enhancement by robust application-specific mapping on Network-on-Chips,A. Dutta Choudhury; Gianluca Palermo; Cristina Silvano; Vittorio Zaccaria,Papers,,nocarc2009.txt
+1,2009,paper,The era of many-modules SoC: revisiting the NoC mapping problem,Isask'har Walter; Israel Cidon; Avinoam Kolodny; Daniel Sigalov,Papers,,nocarc2009.txt
+1,2009,paper,"A performance evaluation of 2D-mesh, ring, and crossbar interconnects for chip multi-processors",Jesús Camacho Villanueva; José Flich; José Duato; Hans Eberle; Nils Gura; Wladek Olesinski,Papers,,nocarc2009.txt
+1,2009,paper,Segment gating for static energy reduction in Networks-on-Chip,Kyle C. Hale; Boris Grot; Stephen W. Keckler,Papers,,nocarc2009.txt
+1,2009,paper,System-level exploration of run-time clusterization for energy-efficient on-chip communication,Liang Guang; Ethiopia Nigussie; Hannu Tenhunen,Papers,,nocarc2009.txt
+1,2009,paper,Hybrid wireless Network on Chip: a new paradigm in multi-core design,Partha Pratim Pande; Amlan Ganguly; Kevin Chang; Christof Teuscher,Papers,,nocarc2009.txt
+1,2009,paper,Scalable arbitration of partitioned bus interconnection networks in 3D-IC systems,Kelli Ireland; Joseph Jezak; Steven P. Levitan; Donald M. Chiarulli,Papers,,nocarc2009.txt
+1,2009,paper,Wire cost and communication analysis of self-assembled interconnect models for Networks-on-Chip,Christof Teuscher; Neha Parashar; Mrugesh Mote; Nolan Hergert; Jonathan Aherne,Papers,,nocarc2009.txt
+2,2010,session,Organizers,,,,nocarc2010.txt
+2,2010,talk,Organizing committee,Maurizio Palesi (organizer); Shashi Kumar (organizer); Zhonghai Lu (organizer); Ümit Y. Ogras (organizer),Organizers,,nocarc2010.txt
+2,2010,session,Papers,,,,nocarc2010.txt
+2,2010,paper,Evolution of the server processor/platform architecture and the critical role of interconnect and future challenges,Ganapati Srinivasa,Papers,,nocarc2010.txt
+2,2010,paper,Thread criticality support in on-chip networks,Yuho Jin; Ruisheng Wang; Woojin Choi; Timothy Mark Pinkston,Papers,,nocarc2010.txt
+2,2010,paper,A reconfigurable fault-tolerant deflection routing algorithm based on reinforcement learning for network-on-chip,Chaochao Feng; Zhonghai Lu; Axel Jantsch; Jinwen Li; Minxuan Zhang,Papers,,nocarc2010.txt
+2,2010,paper,Enabling dynamic and programmable QoS in SoCs,Daniele Mangano; Giovanni Strano,Papers,,nocarc2010.txt
+2,2010,paper,A monitoring system for NoCs,Leandro Fiorin; Gianluca Palermo; Cristina Silvano,Papers,,nocarc2010.txt
+2,2010,paper,Netrace: dependency-driven trace-based network-on-chip simulation,Joel Hestness; Boris Grot; Stephen W. Keckler,Papers,,nocarc2010.txt
+2,2010,paper,Contrasting topologies for regular interconnection networks under the constraints of nanoscale silicon technology,Daniele Ludovici; Georgi Nedeltchev Gaydadjiev; Francisco Gilabert Villamón; María Engracia Gómez; Davide Bertozzi,Papers,,nocarc2010.txt
+2,2010,paper,A framework for designing congestion-aware deterministic routing,Abbas Eslami Kiasari; Axel Jantsch; Zhonghai Lu,Papers,,nocarc2010.txt
+2,2010,paper,An efficient energy- and bandwidth- aware mapping algorithm for regular NoC architecture,Saurabh Agrawal; Dhawal Sant; G. K. Sharma,Papers,,nocarc2010.txt
+2,2010,paper,A variable-pipeline on-chip router optimized to traffic pattern,Yuto Hirata; Hiroki Matsutani; Michihiro Koibuchi; Hideharu Amano,Papers,,nocarc2010.txt
+3,2011,session,Organizers,,,,nocarc2011.txt
+3,2011,talk,Organizing committee,Maurizio Palesi (organizer); Shashi Kumar (organizer),Organizers,,nocarc2011.txt
+3,2011,session,Papers,,,,nocarc2011.txt
+3,2011,paper,Floodgate: application-driven flow control in network-on-chip for many-core architectures,Yoshi Shih-Chieh Huang; Huan-Yu Liu; Yuan-Ying Chang; Chung-Ta King; Shau-Yin Tseng,Papers,,nocarc2011.txt
+3,2011,paper,ROBUST: a new self-healing fault-tolerant NoC router,Jacques Henri Collet; Ahmed Louri; Vivek Tulsidas Bhat; Pavan Poluri,Papers,,nocarc2011.txt
+3,2011,paper,B2RAC: a physical express link addition methodology for network on chip,Jiajia Jiao; Yuzhuo Fu,Papers,,nocarc2011.txt
+3,2011,paper,BOFAR: buffer occupancy factor based adaptive router for mesh NoCs,John Jose; J. Shiva Shankar; K. V. Mahathi; Damarla Kranthi Kumar; Madhu Mutyam,Papers,,nocarc2011.txt
+3,2011,paper,Floorplanning-aware design space exploration for application-specific hierarchical networks on-chip,Debora Matos; Gianluca Palermo; Vittorio Zaccaria; Cezar Reinbrecht; Altamiro Amadeu Susin; Cristina Silvano; Luigi Carro,Papers,,nocarc2011.txt
+3,2011,paper,Contrasting multi-synchronous MPSoC design styles for fine-grained clock domain partitioning: the full-HD video playback case study,Hervé Tatenguem; Daniele Ludovici; Alessandro Strano; Davide Bertozzi; Helmut Reinig,Papers,,nocarc2011.txt
+3,2011,paper,Selecting the optimal system: automated design of application-specific systems-on-chip,Oscar Almer; Miles Gould; Björn Franke; Nigel P. Topham,Papers,,nocarc2011.txt
+3,2011,paper,Partitioning and mapping on NoC-Based MPSoC: an energy consumption saving approach,Eduardo Antunes; Alexandra Aguiar; Sergio Johann Filho; Marcos Sartori; Fabiano Hessel; César A. M. Marcon,Papers,,nocarc2011.txt
+3,2011,paper,Enhancing the security of time-division-multiplexing networks-on-chip through the use of multipath routing,Radu Andrei Stefan; Kees Goossens,Papers,,nocarc2011.txt
+3,2011,paper,Dynamic clustering for distinct parallel programming models on NoC-based MPSoCs,Gustavo Girão; Thiago Santini; Flávio Rech Wagner,Papers,,nocarc2011.txt
+4,2012,session,Organizers,,,,nocarc2012.txt
+4,2012,talk,Organizing committee,Maurizio Palesi (organizer); Terrence S. T. Mak (organizer),Organizers,,nocarc2012.txt
+4,2012,session,Papers,,,,nocarc2012.txt
+4,2012,paper,Developing survival instincts in computing systems,Alex Yakovlev,Papers,,nocarc2012.txt
+4,2012,paper,Network on metachip architectures,Ismo Hänninen; Wayne Buckhanan; Michael T. Niemier; Gary H. Bernstein,Papers,,nocarc2012.txt
+4,2012,paper,Surface wave communication system for on-chip and off-chip interconnects,Ammar Karkar; Ra'ed Al-Dujaily; Alex Yakovlev; Kenneth Tong; Terrence S. T. Mak,Papers,,nocarc2012.txt
+4,2012,paper,A structural analysis of evolved complex networks-on-chip,Haera Chung; Anusha Pai Asnodkar; Christof Teuscher,Papers,,nocarc2012.txt
+4,2012,paper,Power efficiency of wavelength-routed optical NoC topologies for global connectivity of 3D multi-core processors,Luca Ramini; Davide Bertozzi,Papers,,nocarc2012.txt
+4,2012,paper,Deadlock-free and plane-balanced adaptive routing for 3D networks-on-chip,Nizar Dahir; Ra'ed Al-Dujaily; Alex Yakovlev; Petros Missailidis; Terrence S. T. Mak,Papers,,nocarc2012.txt
+4,2012,paper,A high-efficiency low-cost heterogeneous 3D network-on-chip design,Thomas Canhao Xu; Pasi Liljeberg; Juha Plosila; Hannu Tenhunen,Papers,,nocarc2012.txt
+4,2012,paper,Junction based routing: a scalable technique to support source routing in large NoC platforms,Shabnam Badri; Rickard Holsmark; Shashi Kumar,Papers,,nocarc2012.txt
+4,2012,paper,Position-based weighted round-robin arbitration for equality of service in many-core network-on-chips,Hanmin Park; Kiyoung Choi,Papers,,nocarc2012.txt
+4,2012,paper,Variability-tolerant NoC link design,Eman Kamel Gawish; M. Watheq El-Kharashi; Mohamed Fathy Abu-ElYazeed,Papers,,nocarc2012.txt
+4,2012,paper,Low power flitwise routing in an unidirectional torus with minimal buffering,Jörg Mische; Theo Ungerer,Papers,,nocarc2012.txt
+5,2013,session,Organizers,,,,nocarc2013.txt
+5,2013,talk,Organizing committee,Maurizio Palesi (organizer); Terrence S. T. Mak (organizer); Masoud Daneshtalab (organizer),Organizers,,nocarc2013.txt
+5,2013,session,Papers,,,,nocarc2013.txt
+5,2013,paper,Millimeter (mm)-wave wireless NoC as interconnection backbone for multicore chips: promises and challenges,Partha Pratim Pande,Papers,,nocarc2013.txt
+5,2013,paper,LEF: long edge first routing for two-dimensional mesh network on chip,Ryosuke Sasakawa; Kenji Kise,Papers,,nocarc2013.txt
+5,2013,paper,User satisfaction aware routing decisions in NOC,Swamy D. Ponpandi; Akhilesh Tyagi,Papers,,nocarc2013.txt
+5,2013,paper,On multicast for dynamic and irregular on-chip networks using dynamic programming method,Wen Zong; Xiaohang Wang; Terrence S. T. Mak,Papers,,nocarc2013.txt
+5,2013,paper,Towards optimal adaptive routing in 3D NoC with limited vertical bandwidth,Gunhee Lee; Jinho Lee; Kiyoung Choi,Papers,,nocarc2013.txt
+5,2013,paper,On heterogeneous network-on-chip design based on constraint programming,Ayhan Demiriz; Nader Bagherzadeh,Papers,,nocarc2013.txt
+5,2013,paper,Design space exploration for streaming applications on multiprocessors with guaranteed service NoC,Usman Mazhar Mirza; Flavius Gruian; Krzysztof Kuchcinski,Papers,,nocarc2013.txt
+5,2013,paper,Costs and benefits of flexibility in spatial division circuit switched networks-on-chip,Ahsen Ejaz; Axel Jantsch,Papers,,nocarc2013.txt
+5,2013,paper,Empirical and theoretical lower bounds on energy consumption for networks on chip,George B. P. Bezerra; Dorian C. Arnold; Stephanie Forrest,Papers,,nocarc2013.txt
+5,2013,paper,Exploiting emerging technologies for nanoscale photonic networks-on-chip,Jun Pang; Christopher Dwyer; Alvin R. Lebeck,Papers,,nocarc2013.txt
+5,2013,paper,A first effort for a distributed segment-based approach on self-assembled nano networks,Vincenzo Catania; Andrea Mineo; Salvatore Monteleone; Davide Patti,Papers,,nocarc2013.txt
+5,2013,paper,Modeling and analyzing timing faults in transaction level SystemC programs,Reza Hajisheykhi; Ali Ebnenasir; Sandeep S. Kulkarni,Papers,,nocarc2013.txt
+6,2014,session,Organizers,,,,nocarc2014.txt
+6,2014,talk,Organizing committee,Farhad Mehdipour (organizer); Giorgos Dimitrakopoulos (organizer),Organizers,,nocarc2014.txt
+6,2014,session,Papers,,,,nocarc2014.txt
+6,2014,paper,Link Bandwidth Aware Backtracking Based Dynamic Task Mapping in NoC based MPSoCs,Changlin Chen; Sorin Cotofana,Papers,,nocarc2014.txt
+6,2014,paper,Guaranteed Services of the NoC of a Manycore Processor,Benoît Dupont de Dinechin; Yves Durand; Duco van Amstel; Alexandre Ghiti,Papers,,nocarc2014.txt
+6,2014,paper,Tree-Mesh Heterogeneous Topology for Low-Latency NoC,Sungju Han; Jinho Lee; Kiyoung Choi,Papers,,nocarc2014.txt
+6,2014,paper,The Connection-Then-Credit Flow Control Protocol for Networks-On-Chips: Implementation Trade-offs,Mohamed Sallam; M. Watheq El-Kharashi; Mohamed Dessouky,Papers,,nocarc2014.txt
+6,2014,paper,An Energy Efficient Load Balancing Selection Strategy for Adaptive NoC Routers,John Jose; Bivil M. Jacob; Hashim P. Kamal,Papers,,nocarc2014.txt
+6,2014,paper,On RTL to TLM Abstraction to Benefit Simulation Performance and Modeling Productivity in NoC Design Exploration,Sven Alexander Horsinka; Rolf Meyer; Jan Wagner; Rainer Buchty; Mladen Berekovic,Papers,,nocarc2014.txt
+6,2014,paper,OpenSoC Fabric: On-Chip Network Generator: Using Chisel to Generate a Parameterizable On-Chip Interconnect Fabric,Farzad Fatollahi-Fard; David Donofrio; George Michelogiannakis; John Shalf,Papers,,nocarc2014.txt
+6,2014,paper,Evaluating the Feasibility of Wireless Networks-on-Chip Enabled by Graphene,Sergi Abadal; Albert Mestres; Mario Iannazzo; Josep Solé-Pareta; Eduard Alarcón; Albert Cabellos-Aparicio,Papers,,nocarc2014.txt
+6,2014,paper,A Novel Partitioning Algorithm for Optimizing Neuron-to-Neuron Pathways through NoC in BMI,Jim Ng; Terrence S. T. Mak,Papers,,nocarc2014.txt
+7,2015,session,Organizers,,,,nocarc2015.txt
+7,2015,talk,Organizing committee,Masoumeh Ebrahimi (organizer); Riccardo Locatelli (organizer),Organizers,,nocarc2015.txt
+7,2015,session,Papers,,,,nocarc2015.txt
+7,2015,paper,Rethinking Memory System Design (along with Interconnects),Onur Mutlu,Papers,,nocarc2015.txt
+7,2015,paper,System-Level Analysis of Network Interfaces for Hierarchical MPSoCs,Johannes Ax; Gregor Sievers; Martin Flasskamp; Wayne Kelly; Thorsten Jungeblut; Mario Porrmann,Papers,,nocarc2015.txt
+7,2015,paper,A Low-Latency and High-Throughput Multiple-Level Arbitration Scheme Supporting Quality-of-Service in Optical On-chip Network,Jie Jian; Mingche Lai; Liquan Xiao,Papers,,nocarc2015.txt
+7,2015,paper,Design of TSV-Sharing Topologies for Cost-Effective 3D Networks-on-Chip,Poona Bahrebar; Dirk Stroobandt,Papers,,nocarc2015.txt
+7,2015,paper,NoCVision: A Network-on-Chip Dynamic Visualization Solution,Vaibhav Gogte; Doowon Lee; Ritesh Parikh; Valeria Bertacco,Papers,,nocarc2015.txt
+7,2015,paper,Task mapping and communication routing model for minimizing power consumption in multi-cores,Sergiu Carpov,Papers,,nocarc2015.txt
+7,2015,paper,Automated Power and Latency Management in Heterogeneous 3D NoCs,Awet Yemane Weldezion; Masoumeh Ebrahimi; Masoud Daneshtalab; Hannu Tenhunen,Papers,,nocarc2015.txt
+7,2015,paper,"Methodology to verify, debug and evaluate performances of NoC based interconnects",Patrick Oury; Nick Heaton; Stewart Penman,Papers,,nocarc2015.txt
+8,2016,session,Papers,,,,nocarc2016.txt
+8,2016,paper,Extending Gem5-Garnet for Efficient and Accurate Trace-driven NoC Simulation,Ren-Min Li; Chung-Ta King; Bhaskar Das,Papers,,nocarc2016.txt
+8,2016,paper,Improved Flow Control for Minimal Fully Adaptive Routing in 2D Mesh NoC,Alireza Monemi; Chia Yee Ooi; Muhammad Nadzir Marsono; Maurizio Palesi,Papers,,nocarc2016.txt
+8,2016,paper,Reconfigurable Links for Self-Timed On-Chip Communication,Shomit Das; Greg Sadowski,Papers,,nocarc2016.txt
+8,2016,paper,A MAC protocol for Reliable Broadcast Communications in Wireless Network-on-Chip,Albert Mestres; Sergi Abadal; Josep Torrellas; Eduard Alarcón; Albert Cabellos-Aparicio,Papers,,nocarc2016.txt
+8,2016,paper,On Improving the Performance of Hybrid Wired-Wireless Network-on-Chip Architectures,Wen Zong; Michael Opoku Agyeman,Papers,,nocarc2016.txt
+8,2016,paper,Thermal-Aware Adaptive Fault-Tolerant Routing for Hybrid Photonic-Electronic NoC,Mo Yang; Paul Ampadu,Papers,,nocarc2016.txt
+8,2016,paper,UCA: An Energy-efficient Hybrid Uncore Architecture in 3D Chip-Multiprocessors to minimize crosstalk,Pooneh Safayenikoo; Arghavan Asad; Kaamran Raahemifar; Mahmood Fathy,Papers,,nocarc2016.txt
+8,2016,paper,Reliability-Aware Task Scheduling using Clustered Replication for Multi-core Real-Time systems,Alireza Namazi; Meisam Abdollahi; Saeed Safari; Siamak Mohammadi; Masoud Daneshtalab,Papers,,nocarc2016.txt
+9,2017,session,Organizers,,,,nocarc2017.txt
+9,2017,talk,Organizing committee,Susanna Spinsante (organizer); Grazia Iadarola (organizer),Organizers,,nocarc2017.txt
+9,2017,session,Papers,,,,nocarc2017.txt
+9,2017,paper,Lightweight Emulation of Virtual Channels using Swaps,Mayank Parasar; Tushar Krishna,Papers,,nocarc2017.txt
+9,2017,paper,On Error Injection for NoC Platforms: A UVM-based Practical Case Study,Sameh El-Ashry; Hala Ibrahim; Moamen A. Ibrahem; Mostafa Khamis; Ahmed Shalaby; Mohamed Abdelsalam; M. Watheq El-Kharashi,Papers,,nocarc2017.txt
+9,2017,paper,Intra-chip Wireless Interconnect: The Road Ahead,Amlan Ganguly; Naseef Mansoor; Md Shahriar Shamim; M. Meraj Ahmed; Rounak Singh Narde; Abhishek Vashist; Jayanti Venkataraman,Papers,,nocarc2017.txt
+9,2017,paper,An Efficient Self-Routing and Non-Blocking Interconnection Network on Chip,Tripti Jain; Klaus Schneider; Ankesh Jain,Papers,,nocarc2017.txt
+9,2017,paper,Improving Scalability in Thermally Resilient Hybrid Photonic-Electronic NoCs,Keyvan Ramezanpour; Xingye Liu; Paul Ampadu,Papers,,nocarc2017.txt
+9,2017,paper,Thermal/Traffic Mutual-Coupling Co-simulation Platform for 3D Network-on-Chip (NoC) Designs,An-Yeu Andy Wu; Kun-Chih Jimmy Chen; Chih-Hao Chao,Papers,,nocarc2017.txt
+9,2017,paper,Performance Evaluation of Mesh-based 3D NoCs,Jesus Gardea; Yuho Jin; Abdel-Hameed A. Badawy; Jonathan E. Cook,Papers,,nocarc2017.txt
+9,2017,paper,Modeling and Validation of a Mixed-Criticality NoC Router Using the IF Language,Mourad Dridi; Mounir Lallali; Stéphane Rubini; Frank Singhoff; Jean-Philippe Diguet,Papers,,nocarc2017.txt
+9,2017,paper,Game-based Congestion-aware Adaptive Routing (GCAR) for Proactive Thermal-aware 3D Network-on-Chip Systems,Kun-Chih Jimmy Chen,Papers,,nocarc2017.txt
+9,2017,paper,Feed-Forward Routing for the Wormhole Switching Network-on-Chip of the Kalray MPPA2 Processor,Benoît Dupont de Dinechin; Amaury Graillat,Papers,,nocarc2017.txt
+10,2018,session,Papers,,,,nocarc2018.txt
+10,2018,paper,3D MAX: A Maximally Adaptive Routing Method for VC-less 3D Mesh-based Networks-on-Chip,Poona Bahrebar; Dirk Stroobandt,Papers,,nocarc2018.txt
+10,2018,paper,NN-Noxim: High-Level Cycle-Accurate NoC-based Neural Networks Simulator,Kun-Chih Jimmy Chen; Ting-Yi Wang,Papers,,nocarc2018.txt
+10,2018,paper,Codesign of energy and resource efficient contention-free Network-on Chip for real-time embedded systems,Stanislaw Deniziak; Robert Tomaszewski,Papers,,nocarc2018.txt
+10,2018,paper,Keynote Talk: 3D Core-based SoC Testing for Low Power and TSV Count Minimization,Shih-Hsu Huang,Papers,,nocarc2018.txt
+10,2018,paper,Hierarchical and Dependency-Aware Task Mapping for NoC-based Systems,Chun-Hsian Huang; Ching-Yen Chen; Hung-Yu Huang,Papers,,nocarc2018.txt
+10,2018,paper,A Configurable RISC-V for NoC-Based MPSoCs: A Framework for Hardware Emulation,Mostafa Khamis; Sameh El-Ashry; Ahmed Shalaby; Mohamed Abdelsalam; M. Watheq El-Kharashi,Papers,,nocarc2018.txt
+10,2018,paper,Value-Based Deep Learning Hardware Acceleration,Andreas Moshovos,Papers,,nocarc2018.txt
+10,2018,paper,LRTM: Life-time and Reliability-aware Task Mapping Approach for Heterogeneous Multi-core Systems,Alireza Namazi; Meisam Abdollahi; Saeed Safari; Siamak Mohammadi; Masoud Daneshtalab,Papers,,nocarc2018.txt
+10,2018,paper,Efficient Router Bypass via Hybrid Flow Control,Ivan Perez; Enrique Vallejo; Ramón Beivide,Papers,,nocarc2018.txt
+10,2018,paper,Fault Adaptive Routing in Metasurface Controller Networks,Taqwa Saeed; Constantinos Skitsas; Dimitrios Kouzapas; Marios Lestas; Vassos Soteriou; Anna Philippou; Sergi Abadal; Christos Liaskos; Loukas Petrou; Julius Georgiou; Andreas Pitsillides,Papers,,nocarc2018.txt
+10,2018,paper,"A General, Fault tolerant, Adaptive, Deadlock-free Routing Protocol for Network-on-chip",Pieter Stroobant; Sergi Abadal; Wouter Tavernier; Eduard Alarcón; Didier Colle; Mario Pickavet,Papers,,nocarc2018.txt
+11,2019,session,Organizers,,,,nocarc2019.txt
+11,2019,talk,Organizing committee,Kun-Chih Jimmy Chen (organizer); Sergi Abadal (organizer); Salvatore Monteleone (organizer),Organizers,,nocarc2019.txt
+11,2019,session,Papers,,,,nocarc2019.txt
+11,2019,paper,On-chip wireless interconnect paradigm,Baris Taskin,Papers,,nocarc2019.txt
+11,2019,paper,Compute cache for data parallel acceleration,Reetu Das,Papers,,nocarc2019.txt
+11,2019,paper,Challenges and opportunities of wireless network-on-chip for manycore architectures,Antonio Franques,Papers,,nocarc2019.txt
+11,2019,paper,Asymmetric routing in 3D NoC using interleaved edge routers,Rose George Kunthara; Rekha K. James; Simi Zerine Sleeba; John Jose,Papers,,nocarc2019.txt
+11,2019,paper,Research problems and opportunities in NoC-based side channel attacks and defenses: lessons learned from cache-based side channels,Mengjia Yan,Papers,,nocarc2019.txt
+11,2019,paper,A communication-centric approach for designing flexible DNN accelerators,Tushar Krishna,Papers,,nocarc2019.txt
+11,2019,paper,Your hardware is all wired up!: attacking network-on-chips via crosstalk channel,Ahmad Patooghy; Maral Filvan Torkaman; Mehdi Elahi,Papers,,nocarc2019.txt
+11,2019,paper,S4NOC: a minimalistic network-on-chip for real-time multicores,Martin Schoeberl; Luca Pezzarossa; Jens Sparsø,Papers,,nocarc2019.txt
+11,2019,paper,Scalability analysis of optical Beneš networks based on thermally/electrically tuned Mach-Zehnder interferometers,Markos Kynigos; Jose Antonio Pascual; Javier Navaridas; Mikel Luján; John Goodacre,Papers,,nocarc2019.txt
+11,2019,paper,Dynamic and scalable runtime block-based multicast routing for networks on chips,Nidhi Anantharajaiah; Fabian Kempf; Leonard Masing; Fabian Marc Lesniak; Jürgen Becker,Papers,,nocarc2019.txt
+11,2019,paper,Virtual circuit switch based orderly delivery of packets in adaptive NoC routing,Tuhin Subhra Das; Prasun Ghosal; Navonil Chatterjee,Papers,,nocarc2019.txt
+11,2019,paper,Study on logic-based routing for 3D NOCs,Minghua Tang; Maurizio Palesi,Papers,,nocarc2019.txt
+12,2021,session,Organizers,,,,nocarc2021.txt
+12,2021,talk,Organizing committee,Amlan Ganguly (organizer); Salvatore Monteleone (organizer); Diana Göhringer (organizer); Cristinel Ababei (organizer),Organizers,,nocarc2021.txt
+12,2021,session,Programme,,,,nocarc2021.txt
+12,2021,keynote,"Reconfigurable Wireless Multi-chiplet Networking: A ""Transformer"" to Exascale AI Chips",Danella Zhao,Programme,,nocarc2021.txt
+12,2021,keynote,Light Speed Deep Learning in Manycore Network-on-Chip Platforms,Sudeep Pasricha,Programme,,nocarc2021.txt
+12,2021,panel,Machine Learning and Networks on Chip,Diana Göhringer (moderator); Cristinel Ababei (moderator); Davide Bertozzi (panelist); Sujay Deb (panelist); Masoumeh Ebrahimi (panelist); Prabhat Mishra (panelist),Programme,,nocarc2021.txt
+12,2021,session,Papers,,,,nocarc2021.txt
+12,2021,paper,A scalable NoC topology targeting network performance,Avik Bose; Prasun Ghosal,Papers,,nocarc2021.txt
+12,2021,paper,Dead flit attack on NoC by hardware trojan and its impact analysis,Mohammad Humam Khan; Ruchika Gupta; John Jose; Sukumar Nandi,Papers,,nocarc2021.txt
+12,2021,paper,Performance analysis of application-specific instruction-set routers in networks-on-chip,Jens Rettkowski; Julian Haase; Sven Primus; Michael Hübner; Diana Göhringer,Papers,,nocarc2021.txt
+12,2021,paper,Loopback strategy for in-vehicle network processing in automotive gateway network on chip,Angela Gonzalez Mariño; Francesc Fons; Haigang Zhang; Juan-Manuel Moreno Aróstegui,Papers,,nocarc2021.txt
+12,2021,paper,Machine learning for design and optimization challenges in multi/many-core network-on-chip,Md Farhadur Reza,Papers,,nocarc2021.txt
+13,2023,session,Organizers,,,,nocarc2023.txt
+13,2023,talk,Organizing committee,Poona Bahrebar (organizer); Abhijit Das (organizer); Md Farhadur Reza (organizer),Organizers,,nocarc2023.txt
+13,2023,session,Papers,,,,nocarc2023.txt
+13,2023,paper,Disintegrating Manycores: Which Applications Lose and Why?,Isidor R. Brkic; Mark C. Jeffrey,Papers,,nocarc2023.txt
+13,2023,paper,Network-On-Chip Performance Evaluation by Synchronous Circuit Simulation,Leon Werner; Julius Roob; Klaus Schneider,Papers,,nocarc2023.txt
+13,2023,paper,TRINE: A Tree-Based Silicon Photonic Interposer Network for Energy-Efficient 2.5D Machine Learning Acceleration,Ebadollah Taheri; Mohammad Amin Mahdian; Sudeep Pasricha; Mahdi Nikdast,Papers,,nocarc2023.txt
+13,2023,paper,NoxyGen: A Network-On-Chip RTL Generator and Validation Tool,Madhur Kumar; Deepank Grover; Tarun Sharma; Sujay Deb,Papers,,nocarc2023.txt
+13,2023,paper,OpenPiton Optimizations Towards High Performance Manycores,Neiel Leyva; Alireza Monemi; Noelia Oliete-Escuín; Guillem López-Paradís; Xabier Abancens; Jonathan Balkind; Enrique Vallejo; Miquel Moretó; Lluc Alvarez,Papers,,nocarc2023.txt
+13,2023,paper,Interconnect Fabrics for Multi-Core Quantum Processors: A Context Analysis,Pau Escofet; Sahar Ben Rached; Santiago Rodrigo; Carmen G. Almudéver; Eduard Alarcón; Sergi Abadal,Papers,,nocarc2023.txt
+13,2023,paper,OCRA: An Oblivious Congested Region Avoiding Routing Algorithm for 3D NoCs,Maede Safari; Nezam Rohbani; Mohammad Arman Soleimani; Hamid Sarbazi-Azad,Papers,,nocarc2023.txt
+13,2023,paper,ASDR: An Application-Specific Deadlock-Free Routing for Chiplet-Based Systems,Yaoyao Ye; Zixuan Liu; Jungan Liu; Li Jiang,Papers,,nocarc2023.txt
+14,2024,session,Organizers,,,,nocarc2024.txt
+14,2024,talk,Organizing committee,Abhijit Das (organizer); Md Farhadur Reza (organizer); José L. Abellán (organizer); Alireza Monemi (organizer),Organizers,,nocarc2024.txt
+14,2024,session,Programme,,,,nocarc2024.txt
+14,2024,keynote,Rethinking Network Fabric Architectures for Distributed AI/ML Platforms,Tushar Krishna,Programme,,nocarc2024.txt
+14,2024,keynote,Opportunity NoCs: Forging New Paths for NoC,John Kim,Programme,,nocarc2024.txt

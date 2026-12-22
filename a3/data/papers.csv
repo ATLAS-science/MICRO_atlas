@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,a32026.txt
+1,2026,talk,Organizing committee,Abraham Gonzalez (organizer); Qijing Huang (organizer); Akanksha Jain (organizer); Sagar Karandikar (organizer); Dimitrios Skarlatos (organizer); Amir Yazdanbakhsh (organizer),Organizers,,a32026.txt
+1,2026,session,Programme,,,,a32026.txt
+1,2026,keynote,Architecture 2.0: Foundations for AI Agents in Computer System Design,Vijay Janapa Reddi,Programme,,a32026.txt
+1,2026,paper,Synthesizing Fast and Accurate Immediate-Response DRAM Simulator with Agents,Haocong Luo; F. Nisa Bostanci; Ataberk Olgun; Jikun Wang; Harsh Songara; Konstantinos Sgouras; Onur Mutlu,Programme,,a32026.txt

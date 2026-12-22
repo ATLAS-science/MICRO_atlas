@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,cogsense2025.txt
+1,2025,talk,Organizing committee,Saibal Mukhopadhyay (organizer); Jaeha Kung (organizer); Amit Ranjan Trivedi (organizer),Organizers,,cogsense2025.txt
+1,2025,session,Programme,,,,cogsense2025.txt
+1,2025,talk,Cross-layer Cognitive Sensing for Resilient Edge Intelligence,Minah Lee,Programme,,cogsense2025.txt
+1,2025,talk,Adaptive Quantization Techniques for Efficient Edge Intelligence,Jong Hwan Ko,Programme,,cogsense2025.txt
+1,2025,talk,Energy-efficient Continual On-device Learning with Brain-inspired Hyperdimensional Computing,Mingu Kang,Programme,,cogsense2025.txt
+1,2025,talk,Wear Leveling of Processing Elements in Neural Accelerators,William J. Song,Programme,,cogsense2025.txt
+1,2025,talk,Talk,Saibal Mukhopadhyay,Programme,,cogsense2025.txt
+1,2025,talk,Single-spike-based SNNs and Hardware Architecture for Spike-based Computing,Jaeha Kung,Programme,,cogsense2025.txt

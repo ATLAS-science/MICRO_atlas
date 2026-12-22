@@ -1,0 +1,15 @@
+# NoCArc 2018 (11th NoCArc), held with MICRO 2018
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+3D MAX: A Maximally Adaptive Routing Method for VC-less 3D Mesh-based Networks-on-Chip | Poona Bahrebar {Poona Bahrebar Dblpbixjcfj}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
+NN-Noxim: High-Level Cycle-Accurate NoC-based Neural Networks Simulator | Kun-Chih Jimmy Chen {Kun-Chih Jimmy Chen Dblpbgxhfjf}; Ting-Yi Wang {Ting-Yi Wang Dblpcdaxgidd}
+Codesign of energy and resource efficient contention-free Network-on Chip for real-time embedded systems | Stanislaw Deniziak {Stanislaw Deniziak Dblphhxfeah}; Robert Tomaszewski {Robert Tomaszewski Dblpcgxcfae}
+Keynote Talk: 3D Core-based SoC Testing for Low Power and TSV Count Minimization | Shih-Hsu Huang {Shih-Hsu Huang Dblpddxeidh}
+Hierarchical and Dependency-Aware Task Mapping for NoC-based Systems | Chun-Hsian Huang {Chun-Hsian Huang Dblpefxebbi}; Ching-Yen Chen {Ching-Yen Chen Dblpcdaxgidf}; Hung-Yu Huang {Hung-Yu Huang Dblpbiaxfbhh}
+A Configurable RISC-V for NoC-Based MPSoCs: A Framework for Hardware Emulation | Mostafa Khamis {Mostafa Khamis Dblpbjexhjcj}; Sameh El-Ashry {Sameh El-Ashry Dblpbebxfadb}; Ahmed Shalaby {Ahmed Shalaby Dblpecxbagjh}; Mohamed Abdelsalam {Mohamed Abdelsalam Dblpbcdxijch}; M. Watheq El-Kharashi {M. Watheq El-Kharashi Dblpbhxjbe}
+Value-Based Deep Learning Hardware Acceleration | Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+LRTM: Life-time and Reliability-aware Task Mapping Approach for Heterogeneous Multi-core Systems | Alireza Namazi {Alireza Namazi Dblpfixhffe}; Meisam Abdollahi {Meisam Abdollahi Dblpgcxjjee}; Saeed Safari {Saeed Safari Dblpcgxeifb}; Siamak Mohammadi {Siamak Mohammadi Dblpaaxbbjc}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}
+Efficient Router Bypass via Hybrid Flow Control | Ivan Perez {Ivan Perez Dblpcdaxgide}; Enrique Vallejo {Enrique Vallejo Dblpgdxgjbfyb}; Ramón Beivide {Ramón Beivide Dblpcexfcha}
+Fault Adaptive Routing in Metasurface Controller Networks | Taqwa Saeed {Taqwa Saeed Dblpbicxgead}; Constantinos Skitsas {Constantinos Skitsas Dblpccixiagh}; Dimitrios Kouzapas {Dimitrios Kouzapas Dblpeaxicee}; Marios Lestas {Marios Lestas Dblpgcxfhij}; Vassos Soteriou {Vassos Soteriou Dblpdcxchfh}; Anna Philippou {Anna Philippou Dblphfxdaaa}; Sergi Abadal {Sergi Abadal Dblpcdxbaiab}; Christos Liaskos {Christos Liaskos Dblpdbxicic}; Loukas Petrou {Loukas Petrou Dblpfexbdeb}; Julius Georgiou {Julius Georgiou Dblpihxgfii}; Andreas Pitsillides {Andreas Pitsillides Dblpdhxcbeh}
+A General, Fault tolerant, Adaptive, Deadlock-free Routing Protocol for Network-on-chip | Pieter Stroobant {Pieter Stroobant Dblpccfxhgcf}; Sergi Abadal {Sergi Abadal Dblpcdxbaiab}; Wouter Tavernier {Wouter Tavernier Dblpcexhefj}; Eduard Alarcón {Eduard Alarcón Dblpcixgbhc}; Didier Colle {Didier Colle Dblphixghaf}; Mario Pickavet {Mario Pickavet Dblpehxgcjd}

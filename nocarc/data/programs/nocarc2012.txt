@@ -1,0 +1,17 @@
+# NoCArc 2012 (5th NoCArc), held with MICRO 2012
+# source: https://www.nocarc.org/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Maurizio Palesi {Maurizio Palesi Dblpefxbacf} [organizer]; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia} [organizer]
+@session Papers | 
+Developing survival instincts in computing systems | Alex Yakovlev {Alex Yakovlev Dblpidxeidh}
+Network on metachip architectures | Ismo Hänninen {Ismo Hänninen Dblpdaxgbgf}; Wayne Buckhanan {Wayne Buckhanan Dblpbdixjagb}; Michael T. Niemier {Michael T. Niemier Dblpgcxdhhi}; Gary H. Bernstein {Gary H. Bernstein Dblpjbxdibj}
+Surface wave communication system for on-chip and off-chip interconnects | Ammar Karkar {Ammar Karkar Dblpbdixjbgc}; Ra'ed Al-Dujaily {Ra'ed Al-Dujaily Dblpebxbaafc}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}; Kenneth Tong {Kenneth Tong Dblpjcxbajce}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}
+A structural analysis of evolved complex networks-on-chip | Haera Chung {Haera Chung Dblpdgxbchi}; Anusha Pai Asnodkar {Anusha Pai Asnodkar Dblpbdixjcff}; Christof Teuscher {Christof Teuscher Dblptxchristofteuscher}
+Power efficiency of wavelength-routed optical NoC topologies for global connectivity of 3D multi-core processors | Luca Ramini {Luca Ramini Dblpbcjxhfga}; Davide Bertozzi {Davide Bertozzi Dblpeixfdja}
+Deadlock-free and plane-balanced adaptive routing for 3D networks-on-chip | Nizar Dahir {Nizar Dahir Dblpdaxbafbc}; Ra'ed Al-Dujaily {Ra'ed Al-Dujaily Dblpebxbaafc}; Alex Yakovlev {Alex Yakovlev Dblpidxeidh}; Petros Missailidis {Petros Missailidis Dblphhxjifa}; Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}
+A high-efficiency low-cost heterogeneous 3D network-on-chip design | Thomas Canhao Xu {Thomas Canhao Xu Dblpadxieaf}; Pasi Liljeberg {Pasi Liljeberg Dblpccxgga}; Juha Plosila {Juha Plosila Dblpdhxfidb}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Junction based routing: a scalable technique to support source routing in large NoC platforms | Shabnam Badri {Shabnam Badri Dblpbdixjbdj}; Rickard Holsmark {Rickard Holsmark Dblphixdieb}; Shashi Kumar {Shashi Kumar Dblpgixffbj}
+Position-based weighted round-robin arbitration for equality of service in many-core network-on-chips | Hanmin Park {Hanmin Park Dblpbdixjddb}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+Variability-tolerant NoC link design | Eman Kamel Gawish {Eman Kamel Gawish Dblpbdixjccg}; M. Watheq El-Kharashi {M. Watheq El-Kharashi Dblpbhxjbe}; Mohamed Fathy Abu-ElYazeed {Mohamed Fathy Abu-ElYazeed Dblphgxjdbe}
+Low power flitwise routing in an unidirectional torus with minimal buffering | Jörg Mische {Jörg Mische Dblpaexgff}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}

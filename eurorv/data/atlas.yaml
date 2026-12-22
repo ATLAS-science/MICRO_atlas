@@ -1,0 +1,23 @@
+# Settings of the Euro-RV atlas. It has no repository of its own: it lives in the folder eurorv/ of the MICRO atlas,
+# and its page is docs/eurorv/ (build: ATLAS_SUB=eurorv).
+id: eurorv
+short: "Euro-RV"
+name: "European Workshop on Hardware-software Co-Design for Future RISC-V Architectures"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/eurorv/
+intro: >-
+  Every circle is a person who took part in Euro-RV, the European Workshop on Hardware-software Co-Design for Future RISC-V Architectures:
+  a workshop on European processors with RISC-V, an instruction set that anyone may use for free.
+  It met for the first time with MICRO 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://euro-rv.github.io/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,7 @@
+# WNTC 2012 (1st WNTC), held with MICRO 2012
+# source: https://sigarch.org/call-contributions/wntc-2012-workshop-with-micro-2012; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Dynamic acceleration of multithreaded program critical paths in near-threshold systems | Hyoun Kyu Cho {Hyoun Kyu Cho Dblpbbxbbacj}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Low-Latency Mechanisms for Near-Threshold Operation of Private Caches in Shared Memory Multicores | Farrukh Hijaz {Farrukh Hijaz Dblpigxbafae}; Qingchuan Shi {Qingchuan Shi Dblpbdaxdbfd}; Omer Khan {Omer Khan Dblpbaxfaaf}
+Performance and Power Solutions for Caches Using 8T SRAM Cells | Mostafa Farahani {Mostafa Farahani Dblpjexhdda}; Amirali Baniasadi {Amirali Baniasadi Dblpbfxdgfb}

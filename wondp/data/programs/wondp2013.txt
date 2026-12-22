@@ -1,0 +1,16 @@
+# WoNDP 2013 (1st WoNDP), held with MICRO 2013
+# source: https://www-old.cs.utah.edu/wondp/index1.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jaime H. Moreno {Jaime H. Moreno Dblpebxdbgh} [organizer]; Ravi Nair {Ravi Nair Dblpcfxiac} [organizer]; Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi} [organizer]
+@session Programme | 
+@keynote Near-Data Computation: It's Not (Just) About Performance | Steven Swanson {Steven Swanson Dblpjhxdiig}
+@keynote Moore's Law is Dead. Long Live Moore's Law! | Troy A. Manning
+SQRL: Hardware Accelerator for Collecting Software Data Structures | Snehasish Kumar {Snehasish Kumar Dblpbfxjfaj}; Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}; Vijayalakshmi Srinivasan {Vijayalakshmi Srinivasan Dblpafxgcae}; Dan Lin {Dan Lin Dblplxdanlind}; Jordon Phillips {Jordon Phillips Dblpbfbxfead}
+A Processing in Memory Taxonomy and a Case for Studying Fixed-Function PIM | Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}; Mark Nutter {Mark Nutter Dblpifxeecc}; David Roberts {David Roberts Dblpfhxedgd}; Mitesh R. Meswani {Mitesh R. Meswani Dblphjxjjgj}; Dong Ping Zhang {Dong Ping Zhang Dblpejxcaaf}; Mike Ignatowski {Mike Ignatowski Dblpadxcjeb}
+XSD: Accelerating MapReduce by Harnessing GPU inside SSD | Benjamin Y. Cho {Benjamin Y. Cho Dblpbghxhica}; Won Seob Jeong {Won Seob Jeong Dblpbdfxahbc}; Doohwan Oh {Doohwan Oh Dblpbcbxfcbi}; Won Woo Ro {Won Woo Ro Dblprxwonwooro}
+@keynote Nanostores and Beyond: Why near-data processing might be real this time | Jichuan Chang {Jichuan Chang Dblpicxgicf}
+@keynote Everything Old is New Again... or What's Changed Since We Last Considered Near Memory Operations | Richard C. Murphy {Richard C. Murphy Dblpigxfjdc}
+Spatio-Temporal Locality Characterization | Andreea Anghel {Andreea Anghel Dblpfhxbadha}; Gero Dittmann {Gero Dittmann Dblpggxfbff}; Rik Jongerius {Rik Jongerius Dblpbcexcaec}; Ronald P. Luijten {Ronald P. Luijten Dblpadxcedj}
+Data-triggered Multithreading for Near-Data Processing | Hung-Wei Tseng {Hung-Wei Tseng Dblphgxbifhyb}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+High-level Programming Model Abstractions for Processing in Memory | Michael L. Chu {Michael L. Chu Dblpebxficd}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}; Dong Ping Zhang {Dong Ping Zhang Dblpejxcaaf}; Mike Ignatowski {Mike Ignatowski Dblpadxcjeb}

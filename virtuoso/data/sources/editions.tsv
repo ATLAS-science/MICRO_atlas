@@ -1,0 +1,4 @@
+# One row per edition of Virtuoso. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2025	1	micro	October 18-22, 2025	Seoul, Korea	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2	2026	2	micro	October 31 - November 4, 2026	Athens, Greece	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html

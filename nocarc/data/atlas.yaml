@@ -1,0 +1,23 @@
+# Settings of the NoCArc atlas. It has no repository of its own: it lives in the folder nocarc/ of the MICRO atlas,
+# and its page is docs/nocarc/ (build: ATLAS_SUB=nocarc).
+id: nocarc
+short: "NoCArc"
+name: "International Workshop on Network on Chip Architectures"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/nocarc/
+intro: >-
+  Every circle is a person who took part in NoCArc, the International Workshop on Network on Chip Architectures:
+  a workshop on networks on chips: the small roads and crossroads inside a chip that carry data between its many parts.
+  It has met with MICRO every year since 2008.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/micro/), the organizers and keynotes from the pages of the workshop (https://www.nocarc.org/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2008, 2020 and 2022, the papers of 2024, and the organizers of 2016 and 2018.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

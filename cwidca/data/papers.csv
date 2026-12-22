@@ -1,0 +1,43 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,cwidca2022.txt
+1,2022,talk,Organizing committee,Valentina Salapura (organizer); Alan Bivens (organizer); Hyeran Jeon (organizer); Tamara Silbergleit Lehman (organizer); Hoda Naghibijouybari (organizer); Elaheh Sadredini (organizer),Organizers,,cwidca2022.txt
+1,2022,session,Programme,,,,cwidca2022.txt
+1,2022,keynote,Parallel Paths to Inclusion,Kelly A. Shaw,Programme,,cwidca2022.txt
+1,2022,talk,Group mentoring session,Reetuparna Das; Amir Yazdanbakhsh; Mahesh Madhav; Elba Garza,Programme,,cwidca2022.txt
+1,2022,talk,Was I hired because I was a minority? Does that really happen?,Alan Bivens,Programme,,cwidca2022.txt
+1,2022,poster,Toward Rethinking Management Techniques in Emerging Memory Systems,Maryam Babaie,Programme,,cwidca2022.txt
+1,2022,poster,Gearbox: A Case for Supporting Accumulation Dispatching and Hybrid Partitioning in PIM-based Accelerators,Marzieh Lenjani,Programme,,cwidca2022.txt
+1,2022,poster,LILLIPUT: A Lightweight Low-Latency Lookup-Table Decoder for Near-term Quantum Error Correction,Poulami Das,Programme,,cwidca2022.txt
+1,2022,poster,Prefetch-Based Cache Side Channel Attacks,Yanan Guo,Programme,,cwidca2022.txt
+1,2022,poster,A Reinforcement-Learning-Based Framework for Robust Quantum Circuit Design,Narges Alavisamani,Programme,,cwidca2022.txt
+1,2022,poster,Improving the Fidelity of Quantum Annealers by Injecting Controlled Perturbations,Ramin Ayanzadeh,Programme,,cwidca2022.txt
+1,2022,poster,Optimizing a Superscalar Core for Driving ML Accelerators,Jennifer Zhou,Programme,,cwidca2022.txt
+1,2022,poster,Designing Equitable Data Center Scheduling Systems,Sahana Rangarajan,Programme,,cwidca2022.txt
+1,2022,poster,Designing Cloud Applications for Rural Communities,Zefeng Wang,Programme,,cwidca2022.txt
+1,2022,poster,An ASIC implementation of an open-source AES engine,Phaedra Curlin,Programme,,cwidca2022.txt
+1,2022,poster,Betty: Enabling Large-Scale GNN Training with Batch-Level Graph Partitioning,Shuangyan Yang,Programme,,cwidca2022.txt
+2,2023,session,Organizers,,,,cwidca2023.txt
+2,2023,talk,Organizing committee,Valentina Salapura (organizer); Alan Bivens (organizer); Hyeran Jeon (organizer); Tamara Silbergleit Lehman (organizer); Elaheh Sadredini (organizer),Organizers,,cwidca2023.txt
+2,2023,session,Programme,,,,cwidca2023.txt
+2,2023,keynote,Keynote,Daniel A. Jiménez,Programme,,cwidca2023.txt
+2,2023,talk,Seminar,Nandita Vijaykumar,Programme,,cwidca2023.txt
+2,2023,talk,Special session,Alan Bivens,Programme,,cwidca2023.txt
+2,2023,talk,Special presentation,Valentina Salapura,Programme,,cwidca2023.txt
+3,2024,session,Organizers,,,,cwidca2024.txt
+3,2024,talk,Organizing committee,Tamara Silbergleit Lehman (organizer),Organizers,,cwidca2024.txt
+3,2024,session,Programme,,,,cwidca2024.txt
+3,2024,keynote,Keynote,Diana Marculescu,Programme,,cwidca2024.txt
+3,2024,talk,Special session,Alan Bivens,Programme,,cwidca2024.txt
+3,2024,poster,Studying Demographic Bias in Web Scheduling Systems,Sara Mahdizadeh-Shahri; Akshitha Sriraman,Programme,,cwidca2024.txt
+3,2024,poster,Accelerating Iterative Sparse Tensor Computations,Courtney Golden; Joel S. Emer; Daniel Sanchez,Programme,,cwidca2024.txt
+3,2024,poster,Designing Cloud Servers for Lower Carbon,Jaylen Wang; Daniel S. Berger; Fiodar Kazhamiaka; Celine Irvene; Chaojie Zhang; Esha Choukse; Kali Frost; Rodrigo Fonseca; Brijesh Warrier; Chetan Bansal; Jonathan Stern; Ricardo Bianchini; Akshitha Sriraman,Programme,,cwidca2024.txt
+3,2024,poster,Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures,Sahar Ghoflsaz Ghinani; Jingyao Zhang; Elaheh Sadredini,Programme,,cwidca2024.txt
+3,2024,poster,ITHICA: Intra-Thread Instruction Checking Approach for Detection of Silent Data Corruptions,Ioanna Vavelidou; Subho Banerjee; Eric Xue Liu; Mike Fuller; Subhasish Mitra; Caroline Trippel,Programme,,cwidca2024.txt
+3,2024,poster,Synthesis of Axiomatic Models for Coherence Protocol,Yao Hsiao; Nikos Nikoleris; Artem Khyzha; Caroline Trippel,Programme,,cwidca2024.txt
+3,2024,poster,Promatch: Extending the Reach of Real-Time Quantum Error Correction with Adaptive Predecoding,Narges Alavisamani; Suhas Vittal; Ramin Ayanzadeh; Poulami Das; Moinuddin K. Qureshi,Programme,,cwidca2024.txt
+3,2024,poster,NSHEDB: Noise-Sensitive Homomorphic Encrypted Database Query Engine,Boram Jung; Yuliang Li; Hung-Wei Tseng,Programme,,cwidca2024.txt
+3,2024,poster,Exploiting Sparsity to Build An Accelerator for Automata Processing,Xingran Du; Joel S. Emer; Daniel Sanchez,Programme,,cwidca2024.txt
+3,2024,poster,MC3: Memory Contention based Covert Channel Communication on Shared DRAM System-on-Chips,Ismet Dagli; James Crea; Mehmet E. Belviranli,Programme,,cwidca2024.txt
+3,2024,poster,Specializing the Storage System for Genomics and Metagenomics,Nika Mansouri-Ghiasi; Onur Mutlu,Programme,,cwidca2024.txt
+3,2024,poster,A Case for RFM-Aware Memory Scheduling and Memory Mapping,Caroline Huang; Anish Saxena; Hritvik Taneja; Moinuddin K. Qureshi,Programme,,cwidca2024.txt
+3,2024,poster,Beehive: A Flexible Network Stack for Direct-Attached Accelerators,Katie Lim; Matthew Giordano; Theano Stavrinos; Irene Zhang; Jacob Nelson; Baris Kasikci; Thomas E. Anderson,Programme,,cwidca2024.txt

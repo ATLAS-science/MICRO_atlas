@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:adrian-evans-dblpbfxeibh, dblp: "15/4817"}
+  - {id: name:alexis-maras-dblpdidxhhai, dblp: "383/7708"}
+  - {id: name:anastasios-papadopoulos-dblpgexjigg, dblp: "64/9866"}
+  - {id: name:blaise-tine-dblpcahxfdhd, dblp: "207/5373"}
+  - {id: name:cesar-fuguet-dblpbicxdjie, dblp: "182/3984"}
+  - {id: name:chengxuan-wang-dblpbfcxggbj, dblp: "152/6619"}
+  - {id: name:chihyo-ahn-dblpdicxdfff, dblp: "382/3555"}
+  - {id: name:chulhyung-park-dblpeehxdajj, dblp: "447/3099"}
+  - {id: name:davy-million-dblpdhixadhg, dblp: "378/0376"}
+  - {id: name:eric-rufart-dblpeeaxjbij, dblp: "440/9189"}
+  - {id: name:frederic-petrot-dblpebxbaah, dblp: "41/1007"}
+  - {id: name:hyesoon-kim-dblpihxfhed, dblp: "87/5743"}
+  - {id: name:jaewon-lee-dblpebxcdha, dblp: "41/2370"}
+  - {id: name:jannis-wolf-dblpdgaxgdch, dblp: "360/6327"}
+  - {id: name:jeffrey-young-dblpbjixiggb, dblp: "198/8661"}
+  - {id: name:jonathan-balkind-dblpbfhxcibc, dblp: "157/2812"}
+  - {id: name:konstantinos-iliakis-dblpccixdich, dblp: "228/3827"}
+  - {id: name:leonidas-kosmidis-dblpbbixaibi, dblp: "118/0818"}
+  - {id: name:liam-cooper-dblpcgfxbgcc, dblp: "265/1622"}
+  - {id: name:martin-schulz-dblpahxgffj, dblp: "07/6559"}
+  - {id: name:martin-troiber-dblpebexdhhf, dblp: "414/3775"}
+  - {id: name:masaaki-kondo-dblphfxgghe, dblp: "75/6674"}
+  - {id: name:matina-maria-trompouki-dblpbhjxdaij, dblp: "179/3089"}
+  - {id: name:matt-sinclair-dblpcehxhbaf, dblp: "247/7105"}
+  - {id: name:nikhil-rout-dblpecexaaih, dblp: "424/0087"}
+  - {id: name:nikolaos-bellas-dblpabxfidd, dblp: "01/5833"}
+  - {id: name:panagiotis-eleftherios-eleftherakis-dblpdidxdjjc, dblp: "383/3992"}
+  - {id: name:pau-lopez-castillon-dblpdjgxfhdd, dblp: "396/5733"}
+  - {id: name:seonjin-na-dblpcjaxjddh, dblp: "290/9337"}
+  - {id: name:shinnung-jeong-dblpcfjxdhdc, dblp: "259/3732"}
+  - {id: name:shivaram-venkataraman-dblpgfxifgj, dblp: "65/8569"}
+  - {id: name:sotirios-xydis-dblpbjxbdch, dblp: "19/1327"}

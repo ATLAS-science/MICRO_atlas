@@ -1,0 +1,23 @@
+# Settings of the FHPM atlas. It has no repository of its own: it lives in the folder fhpm/ of the MICRO atlas,
+# and its page is docs/fhpm/ (build: ATLAS_SUB=fhpm).
+id: fhpm
+short: "FHPM"
+name: "Workshop on Functionality of Hardware Performance Monitors"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/fhpm/
+intro: >-
+  Every circle is a person who took part in FHPM, the Workshop on Functionality of Hardware Performance Monitors:
+  a workshop on the small counters inside a processor that show what slows a program down.
+  It met with MICRO 2006, and its third edition with MICRO 2010.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (http://www.microarch.org/micro39/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme of 2010, and the place of the second edition.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

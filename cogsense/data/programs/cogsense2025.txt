@@ -1,0 +1,13 @@
+# CogSense 2025 (1st CogSense), held with MICRO 2025
+# source: https://sites.google.com/view/cogsense-micro25/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba} [organizer]; Jaeha Kung {Jaeha Kung Dblpbcxbaageyb} [organizer]; Amit Ranjan Trivedi {Amit Ranjan Trivedi Dblpbbgxhfgb} [organizer]
+@session Programme | 
+@talk Cross-layer Cognitive Sensing for Resilient Edge Intelligence | Minah Lee {Minah Lee Dblpbjgxbijb}
+@talk Adaptive Quantization Techniques for Efficient Edge Intelligence | Jong Hwan Ko {Jong Hwan Ko Dblpbgixgdai}
+@talk Energy-efficient Continual On-device Learning with Brain-inspired Hyperdimensional Computing | Mingu Kang {Mingu Kang Dblpfaxhbjeyb}
+@talk Wear Leveling of Processing Elements in Neural Accelerators | William J. Song {William J. Song Dblpbdbxjhfj}
+@talk Talk | Saibal Mukhopadhyay {Saibal Mukhopadhyay Dblpggxbcba}
+@talk Single-spike-based SNNs and Hardware Architecture for Spike-based Computing | Jaeha Kung {Jaeha Kung Dblpbcxbaageyb}

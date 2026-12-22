@@ -1,0 +1,4 @@
+# One row per edition of ZKArch. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2025	1	micro	October 18-22, 2025	Seoul, Korea	https://wp.nyu.edu/baahl/zkarch-2025/
+2	2026	2	micro	October 31 - November 4, 2026	Athens, Greece	https://baahl-nyu.github.io/zkarch2026

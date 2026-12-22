@@ -1,0 +1,16 @@
+# One row per programme item of FHPM. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	session	Organizers		http://www.microarch.org/micro39/
+2006	talk	Organizing committee	Olaf M. Lubeck [organizer]#47/4430;Robert J. Fowler [organizer]#82/3240;Michael Lang [organizer]#00/1679;Philip Mucci [organizer]#75/7017	http://www.microarch.org/micro39/
+2006	session	Programme		http://www.microarch.org/micro39/
+2006	talk	HPM Futures and Visions	Jim Callister#	http://www.microarch.org/micro39/
+2006	talk	GPU Performance Analysis: A Developer's Perspective	Jeffery Keil#	http://www.microarch.org/micro39/
+2006	talk	Designing a HPM from Scratch - A Thousand Events, Please	Wilson Snyder#05/2424;Philip Mucci#75/7017	http://www.microarch.org/micro39/
+2006	talk	Enhancing Operating System Algorithms through Hardware Performance Monitoring	Reza Azimi#62/2658	http://www.microarch.org/micro39/
+2006	talk	Dynamic Program Stirring on Multiple Cores: How Hardware Performance Monitors Can Help Regulate Performance, Power, and Temperature Simultaneously	Matthew Curtis-Maury#44/1341	http://www.microarch.org/micro39/
+2006	talk	Power Update, Cell HPM and What's Hard About Multi-threading	Alex Mericas#55/2263	http://www.microarch.org/micro39/
+2006	talk	Infiniband HPM, Futures and Visions	Michael Kagan#87/5521	http://www.microarch.org/micro39/
+2006	talk	Design of Xeon/Core 2/Duo HPM, Futures and Visions	Peggy Ireland#	http://www.microarch.org/micro39/
+2006	talk	Performance Monitoring Features in AMD Barcelona	Dave Christie#97/2862;Anoop Iyer#30/5986	http://www.microarch.org/micro39/
+2006	talk	Challenges to a Standard Monitoring Interface	Stéphane Eranian#18/3450	http://www.microarch.org/micro39/
+2006	talk	Tool Infrastructure for Hardware Performance Counters	Adam Leko#52/6158	http://www.microarch.org/micro39/

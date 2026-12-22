@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,zkarch2025.txt
+1,2025,talk,Organizing committee,Alhad Daftardar (organizer); Jianqiao Mo (organizer); Brandon Reagen (organizer); Siddharth Garg (organizer),Organizers,,zkarch2025.txt
+1,2025,session,Programme,,,,zkarch2025.txt
+1,2025,talk,Accelerating Verifiable Computing Revolution,Radi Cojbasic,Programme,,zkarch2025.txt
+1,2025,talk,LegoZK: a Dynamically Reconfigurable Accelerator for Zero Knowledge Proofs,Lutan Zhao,Programme,,zkarch2025.txt
+1,2025,talk,Accelerating Zero-Knowledge Proofs with Multi-GPU Systems,Zhuoran Ji,Programme,,zkarch2025.txt
+1,2025,talk,Code Generation for Cryptographic Kernels using Multi-word Modular Arithmetic,Naifeng Zhang,Programme,,zkarch2025.txt
+1,2025,talk,Accelerating the Sumcheck Protocol in Hardware,Shanie Winitz,Programme,,zkarch2025.txt
+1,2025,talk,Accelerating HyperPlonk for Zero-Knowledge Proofs,Alhad Daftardar,Programme,,zkarch2025.txt
+1,2025,talk,AcclMT: A Highly Resource-Efficient and Flexible Poseidon Hash-Based Merkle Tree Architecture,Changxu Liu,Programme,,zkarch2025.txt
+1,2025,talk,Lessons from Building the World's First Verifiable Processing Unit (VPU),Michael Gao,Programme,,zkarch2025.txt
+2,2026,session,Organizers,,,,zkarch2026.txt
+2,2026,talk,Organizing committee,Alhad Daftardar (organizer); Jianqiao Mo (organizer); Brendan Sweezy (organizer); Brandon Reagen (organizer),Organizers,,zkarch2026.txt
+2,2026,session,Programme,,,,zkarch2026.txt
+2,2026,talk,ZKProphet: Understanding Performance of Zero-Knowledge Proofs on GPUs,Tarunesh Verma,Programme,,zkarch2026.txt
+2,2026,talk,Accelerating Zero-Knowledge Proofs with Unified Architectures,Cheng Wang,Programme,,zkarch2026.txt
+2,2026,talk,Scalable NTT and MSM Acceleration for Zero-Knowledge Proofs,Lan Yang,Programme,,zkarch2026.txt
+2,2026,talk,Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware,Naifeng Zhang,Programme,,zkarch2026.txt
+2,2026,talk,Efficient HBM-Based PIM Architecture for Linear Complexity Zero Knowledge Proofs,Sunchae Kim,Programme,,zkarch2026.txt
+2,2026,talk,Locus: A Framework for Exploring and Optimizing Point Addition Hardware for Zero-Knowledge Proofs,Alhad Daftardar,Programme,,zkarch2026.txt
+2,2026,talk,The State of ZKP Security Tools and Verification Efforts,Stefanos Chaliasos,Programme,,zkarch2026.txt
+2,2026,talk,Accelerating ZKP Provers from Algorithm to Hardware Stack,Bowen Duan,Programme,,zkarch2026.txt
+2,2026,talk,Accelerating Plonkish Witness Generation on GPUs,Yueteng Yu,Programme,,zkarch2026.txt
+2,2026,talk,Accelerating Folding-Based ZKPs for Low-Memory Proving,Brendan Sweezy,Programme,,zkarch2026.txt

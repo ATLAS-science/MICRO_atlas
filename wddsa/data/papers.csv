@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,wddsa2022.txt
+1,2022,talk,Organizing committee,Yufei Ding (organizer); Christopher Torng (organizer); Po-An Tsai (organizer); Hung-Wei Tseng (organizer),Organizers,,wddsa2022.txt
+1,2022,session,Programme,,,,wddsa2022.txt
+1,2022,paper,FlowGNN: A Dataflow Architecture for Real-Time Workload-Agnostic Graph Neural Network Inference,Rishov Sarkar; Stefan Abi-Karam; Yuqi He; Lakshmi Sathidevi; Cong Hao,Programme,,wddsa2022.txt
+1,2022,paper,Kobold: Simplified Cache Coherence for Cache-Attached Accelerators,Jennifer Brana; Brian C. Schwedock; Yatin A. Manerkar; Nathan Beckmann,Programme,,wddsa2022.txt
+1,2022,paper,Hardware Abstractions and Hardware Mechanisms to Support Multi-Task Execution on Coarse-Grained Reconfigurable Arrays,Taeyoung Kong; Kalhan Koul; Priyanka Raina; Mark Horowitz; Christopher Torng,Programme,,wddsa2022.txt
+1,2022,paper,"GNNBuilder: An Automated Framework for Generic Graph Neural Network Accelerator Generation, Simulation, and Optimization",Stefan Abi-Karam; Cong Hao,Programme,,wddsa2022.txt
+1,2022,paper,Canal: A Flexible Interconnect Generator for Coarse-Grained Reconfigurable Arrays,Jackson Melchert; Keyi Zhang; Yuchen Mei; Mark Horowitz; Christopher Torng; Priyanka Raina,Programme,,wddsa2022.txt
+1,2022,paper,RTNN: Accelerating Neighbor Search Using Hardware Ray Tracing,Yuhao Zhu,Programme,,wddsa2022.txt
+1,2022,paper,Accelerating Applications using Edge Tensor Processing Units,Kuan-Chieh Hsu; Hung-Wei Tseng,Programme,,wddsa2022.txt
+1,2022,panel,When: is it the right time for DDSA?,Hung-Wei Tseng (moderator); Derek Chiou (panelist); Po-An Tsai (panelist); Ren Wang (panelist),Programme,,wddsa2022.txt
+2,2023,session,Organizers,,,,wddsa2023.txt
+2,2023,talk,Organizing committee,Yufei Ding (organizer); Christopher Torng (organizer); Po-An Tsai (organizer); Hung-Wei Tseng (organizer),Organizers,,wddsa2023.txt
+2,2023,session,Programme,,,,wddsa2023.txt
+2,2023,talk,Architectural support for more efficient robotics tasks on resource-constrained devices,Nandita Vijaykumar,Programme,,wddsa2023.txt
+2,2023,paper,Supporting a Virtual Vector Instruction Set on a Commercial Compute-in-SRAM Accelerator,Courtney Golden; Dan Ilan; Caroline Huang; Niansong Zhang; Zhiru Zhang; Christopher Batten,Programme,,wddsa2023.txt
+2,2023,paper,UDIR: Towards a Unified Compiler Framework for Reconfigurable Dataflow Architectures,Nikhil Agarwal; Mitchell Fream; Souradip Ghosh; Brian C. Schwedock; Nathan Beckmann,Programme,,wddsa2023.txt
+2,2023,paper,The Case for a Cross-Layer Architecture-VLSI Energy Abstraction,Sabrina Yarzada; Matthew Conn; Christopher Torng,Programme,,wddsa2023.txt
+2,2023,paper,System Virtualization for Neural Processing Units,Yuqi Xue; Yiqi Liu; Jian Huang,Programme,,wddsa2023.txt
+2,2023,talk,Symphony: Democratizing Accelerators via Hierarchical Heterogeneous Processing,Michael Pellauer,Programme,,wddsa2023.txt
+2,2023,paper,Towards an Accelerator for Differential and Algebraic Equations Useful to Scientists,Jonathan Garcia-Mallen; Shuohao Ping; Alex Miralles-Cordal; Ian Martin; Mukund Ramakrishnan; Yipeng Huang,Programme,,wddsa2023.txt
+2,2023,paper,TCUDB: Accelerating Database with Tensor Processors,Yu-Ching Hu; Yuliang Li; Hung-Wei Tseng,Programme,,wddsa2023.txt
+2,2023,paper,TensorCV: Accelerating Non-AI/ML Stages in Computing Vision Pipelines using Tensor Processors,Dongho Ha; Won Woo Ro; Hung-Wei Tseng,Programme,,wddsa2023.txt
+3,2024,session,Organizers,,,,wddsa2024.txt
+3,2024,talk,Organizing committee,Yufei Ding (organizer); Harisankar Sadasivan (organizer); Christopher Torng (organizer); Po-An Tsai (organizer); Hung-Wei Tseng (organizer),Organizers,,wddsa2024.txt
+3,2024,session,Programme,,,,wddsa2024.txt
+3,2024,keynote,Innovation Amidst Challenges: Deep Learning Hardware,Karthikeyan Sankaralingam,Programme,,wddsa2024.txt
+3,2024,talk,FEATHER: A Reconfigurable Accelerator with Data Reordering Support for Low-Cost On-Chip Dataflow Switching,Jianming Tong; Anirudh Itagi; Prasanth Chatarasi; Tushar Krishna,Programme,,wddsa2024.txt
+3,2024,talk,In-Memory Data Processing Optimization with Domain-Specific Accelerators for Scientific Computing,Vijayalakshmi Saravanan; Sai Karthik Navuluru; Khaled Z. Ibrahim,Programme,,wddsa2024.txt
+3,2024,talk,AuRORA: Virtualized Accelerator Orchestration for Multi-Tenant Workloads,Seah Kim; Jerry Zhao; Krste Asanović; Borivoje Nikolić; Yakun Sophia Shao,Programme,,wddsa2024.txt
+3,2024,talk,AMD's MI300 APU and GPU; Domain specific architectures targeted to accelerate HPC and AI,Vamsi Krishna; Anup Suggula,Programme,,wddsa2024.txt

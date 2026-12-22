@@ -1,0 +1,43 @@
+# One row per programme item of CAMS. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://sarchlab.github.io/cams2023/
+2023	talk	Organizing committee	Yifan Sun [organizer]#99/10261-2;Trevor E. Carlson [organizer]#37/10441;Ying Li [organizer]#22/1805-49	https://sarchlab.github.io/cams2023/
+2023	session	Programme		https://sarchlab.github.io/cams2023/
+2023	keynote	Putting Trust in Simulation-based Research	John Kim#39/6945-1	https://sarchlab.github.io/cams2023/
+2023	paper	ROIperf: A Framework to Rapidly Validate Workload Sampling Methodologies	Alen Sabu#233/0571;Harish Patil#p/HarishPatil;Wim Heirman#21/5544;Trevor E. Carlson#37/10441	https://sarchlab.github.io/cams2023/
+2023	paper	A functional validation framework for the Unlimited Vector Extension	Ana Beatriz Fernandes#;Nuno Neves#26/2819;Luís Crespo#;Pedro Tomás#81/5137;Nuno Roma#35/8006;Gabriel Falcao#03/1355	https://sarchlab.github.io/cams2023/
+2023	paper	Analyzing and Improving Hardware Modeling of Accel-Sim	Rodrigo Huerta#131/0893;Mojtaba Abaie Shoushtary#359/6135;Antonio González#g/AntonioGonzalez1	https://sarchlab.github.io/cams2023/
+2023	paper	Looking into the Black Box: Monitoring Computer Architecture Simulations in Real-Time with AkitaRTM	Ali Mosallaei#289/5516;Katherine Isaacs#120/5258;Yifan Sun#99/10261-2	https://sarchlab.github.io/cams2023/
+2023	paper	Revisiting Fairness and Throughput Metrics for Cache-Partitioning Policy Assessment: Insights and Recommendations	Carlos Bilbao#323/9565;Juan Carlos Saez#01/6254;Manuel Prieto-Matias#p/ManuelPrietoMatias	https://sarchlab.github.io/cams2023/
+2023	paper	Accelerating Computer Architecture Simulation through Machine Learning	Wajid Ali#32/1747;Ayaz Akram#190/5161	https://sarchlab.github.io/cams2023/
+2023	paper	TraceSim: a Lightweight Simulator for Large-Scale DNN Workloads on Multi-GPU Systems	Ying Li#22/1805-49;Yuhui Bao#230/3766;Pranav Vaid#238/5426;Gongyu Wang#06/7554;Adwait Jog#64/11467;Darius Bunandar#265/0978;Ajay Joshi#23/3290;Yifan Sun#99/10261-2	https://sarchlab.github.io/cams2023/
+2023	panel	Panel discussion	Ajay Joshi [panelist]#23/3290;Nandita Vijaykumar [panelist]#163/0027;Kaustubh Shivdikar [panelist]#254/2627;Wenjie Xiong [panelist]#177/2257	https://sarchlab.github.io/cams2023/
+2023	keynote	RISC-V GPU modeling and simulation	Hyesoon Kim#87/5743	https://sarchlab.github.io/cams2023/
+2024	session	Organizers		https://sarchlab.org/cams24
+2024	talk	Organizing committee	Yifan Sun [organizer]#99/10261-2;Trevor E. Carlson [organizer]#37/10441;Sabila Al Jannat [organizer]#326/1561	https://sarchlab.org/cams24
+2024	session	Programme		https://sarchlab.org/cams24
+2024	keynote	Reducing the GAP: Improving the Fidelity and Scalability of gem5's GPU Models	Matt Sinclair#247/7105	https://sarchlab.org/cams24
+2024	paper	Demystifying Platform Requirements for Diverse LLM Inference Use Cases	Abhimanyu Bambhaniya#312/5472;Ritik Raj#315/7662;Geonhwa Jeong#219/9712;Souvik Kundu#349/5507;Sudarshan Srinivasan#76/9547;Midhilesh Elavazhagan#344/5795;Madhu Kumar#182/9251;Tushar Krishna#50/2421	https://sarchlab.org/cams24
+2024	paper	BottleneckAI: Harnessing Machine Learning and Knowledge Transfer for Detecting Architectural Bottlenecks	Jihyun Ryoo#142/0276;Gulsum Gudukbay Akbulut#263/7638;Huaipan Jiang#147/1565;Xulong Tang#66/10956;Suat Akbulut#;Jack Sampson#11/2192;Vijaykrishnan Narayanan#v/NarayananVijaykrishnan;Mahmut Taylan Kandemir#k/MahmutTKandemir	https://sarchlab.org/cams24
+2024	paper	How Accurate is Accurate Enough for Simulators? A Review of Simulation Validation	Shiyuan Li#;Yifan Sun#99/10261-2	https://sarchlab.org/cams24
+2024	paper	Parallelizing a Modern GPU Simulator	Rodrigo Huerta#131/0893;Antonio González#g/AntonioGonzalez1	https://sarchlab.org/cams24
+2024	talk	What's new in gem5 24.0	Jason Lowe-Power#138/4166	https://sarchlab.org/cams24
+2024	talk	Release of Sniper v8.1 and Guide on Common Simulation Practices	Alen Sabu#233/0571;Trevor E. Carlson#37/10441	https://sarchlab.org/cams24
+2024	talk	User-Friendly Tools in Akita	Yifan Sun#99/10261-2	https://sarchlab.org/cams24
+2024	talk	SST 14.1 Highlights	Patrick Lavin#224/1577	https://sarchlab.org/cams24
+2025	session	Organizers		https://sarchlab.org/cams25
+2025	talk	Organizing committee	Yifan Sun [organizer]#99/10261-2;Trevor E. Carlson [organizer]#37/10441;Enze Xu [organizer]#248/2634	https://sarchlab.org/cams25
+2025	session	Programme		https://sarchlab.org/cams25
+2025	keynote	Accelerating Accelerator Research: The ONNXim and PyTorchSim Story	Gwangsun Kim#81/10063	https://sarchlab.org/cams25
+2025	paper	NetTLMSim: A Virtual Prototype Simulator for Large-Scale Accelerator Networks	Junsu Heo#348/7588;Shinyoung Kim#97/5523;Hyeseong Shin#430/5306;Jaesuk Lee#291/9597;Sungkyung Park#37/10891-1;Chester Sungchung Park#74/8604	https://sarchlab.org/cams25
+2025	paper	A comprehensive analysis and modeling of spill operations in vector processing units	Hossein Mokhtarnia#259/8583;Osman Unsal#79/1809;Adrian Cristal Kestelman#41/1128	https://sarchlab.org/cams25
+2025	paper	gem5 Co-Pilot: AI Assistant Agent for Architectural Design Space Acceleration	Zuoming Fu#288/2044;Alexander Manley#;Mohammad Alian#181/8776	https://sarchlab.org/cams25
+2025	paper	DaisenBot: Human-AI Collaboration in GPU Performance Analysis with Multi-Modal AI Assistant	Enze Xu#248/2634;Jeremy Coonley#;Daoxuan Xu#383/3032;Yifan Sun#99/10261-2	https://sarchlab.org/cams25
+2025	talk	ML-accelerated microarchitecture simulation: Insights, Challenges, and Opportunities	Santosh Pandey#	https://sarchlab.org/cams25
+2025	keynote	Reflections on Building a High-Performance Microarchitectural Simulation Framework	Heiner Litz#89/5432	https://sarchlab.org/cams25
+2025	paper	An End-to-End Evaluation Framework for NoC IP: Performance Analysis to Verification Support	Chanwoo Song#;Hyun-Gyu Kim#16/5497	https://sarchlab.org/cams25
+2025	paper	Latency-Aware QoS Optimization of XY-YX Routing in NoCs via Analytical Latency Estimation	Jongwon Oh#370/1267;Seongmo An#;Jinyoung Shin#284/0724;Seung Eun Lee#22/4846-1	https://sarchlab.org/cams25
+2025	paper	Enabling Realistic Virtualized Cloud Workload Evaluation in RISC-V	Nikos Karystinos#379/4300;George-Marios Fragkoulis#295/9037;Dimitris Gizopoulos#79/1691	https://sarchlab.org/cams25
+2025	paper	Phalanx: A Processor Simulator Based on the Entity Component System Architecture	Toshiki Maekawa#444/2712;Akihiko Odaki#;Toru Koizumi#196/1934-1;Tomoaki Tsumura#64/2918;Ryota Shioya#96/4041	https://sarchlab.org/cams25
+2025	talk	Mess Simulator: New Capabilities in the Latest Release	Pouya Esmaili-Dokht#225/5277;Ashkan Asgharzadeh#321/3713;Petar Radojkovic#48/7638;Eduard Ayguadé#62/6835	https://sarchlab.org/cams25
+2025	talk	Sniper 9.0 Faster Automated Sampling and Virtuoso Integration	Trevor E. Carlson#37/10441	https://sarchlab.org/cams25

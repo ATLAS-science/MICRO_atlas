@@ -1,0 +1,14 @@
+# NoCArc 2023 (16th NoCArc), held with MICRO 2023
+# source: https://sites.google.com/view/nocarc2023/; https://dblp.org/db/conf/micro/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Poona Bahrebar {Poona Bahrebar Dblpbixjcfj} [organizer]; Abhijit Das {Abhijit Das Dblphdxbihbyc} [organizer]; Md Farhadur Reza {Md Farhadur Reza Dblpbhjxhjcb} [organizer]
+@session Papers | 
+Disintegrating Manycores: Which Applications Lose and Why? | Isidor R. Brkic {Isidor R. Brkic Dblpdfjxcfbg}; Mark C. Jeffrey {Mark C. Jeffrey Dblpdixhjbe}
+Network-On-Chip Performance Evaluation by Synchronous Circuit Simulation | Leon Werner {Leon Werner Dblpdfjxcfbh}; Julius Roob {Julius Roob Dblpdccxebie}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+TRINE: A Tree-Based Silicon Photonic Interposer Network for Energy-Efficient 2.5D Machine Learning Acceleration | Ebadollah Taheri {Ebadollah Taheri Dblpbiixfdeh}; Mohammad Amin Mahdian {Mohammad Amin Mahdian Dblpdfjxcfbf}; Sudeep Pasricha {Sudeep Pasricha Dblpgixcdej}; Mahdi Nikdast {Mahdi Nikdast Dblpahxidbe}
+NoxyGen: A Network-On-Chip RTL Generator and Validation Tool | Madhur Kumar {Madhur Kumar Dblpdcjxjhdc}; Deepank Grover {Deepank Grover Dblpdfjxcfbe}; Tarun Sharma {Tarun Sharma Dblpcixgbag}; Sujay Deb {Sujay Deb Dblpgbxifhc}
+OpenPiton Optimizations Towards High Performance Manycores | Neiel Leyva {Neiel Leyva Dblpciaxcdif}; Alireza Monemi {Alireza Monemi Dblpbdcxcjia}; Noelia Oliete-Escuín {Noelia Oliete-Escuín Dblpdfjxcfbi}; Guillem López-Paradís {Guillem López-Paradís Dblpciaxcbae}; Xabier Abancens {Xabier Abancens Dblpdffxcbci}; Jonathan Balkind {Jonathan Balkind Dblpbfhxcibc}; Enrique Vallejo {Enrique Vallejo Dblpgdxgjbfyb}; Miquel Moretó {Miquel Moretó Dblpiaxbjae}; Lluc Alvarez {Lluc Alvarez Dblpagxcjii}
+Interconnect Fabrics for Multi-Core Quantum Processors: A Context Analysis | Pau Escofet {Pau Escofet Dblpdfgxjjeg}; Sahar Ben Rached {Sahar Ben Rached Dblpdfhxabii}; Santiago Rodrigo {Santiago Rodrigo Dblpchexhdhf}; Carmen G. Almudéver {Carmen G. Almudéver Dblpbbixhgia}; Eduard Alarcón {Eduard Alarcón Dblpcixgbhc}; Sergi Abadal {Sergi Abadal Dblpcdxbaiab}
+OCRA: An Oblivious Congested Region Avoiding Routing Algorithm for 3D NoCs | Maede Safari {Maede Safari Dblpccixjaag}; Nezam Rohbani {Nezam Rohbani Dblpbgexiaeb}; Mohammad Arman Soleimani {Mohammad Arman Soleimani Dblpdchxcbbd}; Hamid Sarbazi-Azad {Hamid Sarbazi-Azad Dblpdgxbdj}
+ASDR: An Application-Specific Deadlock-Free Routing for Chiplet-Based Systems | Yaoyao Ye {Yaoyao Ye Dblpffxhjga}; Zixuan Liu {Zixuan Liu Dblpcfexddeg}; Jungan Liu {Jungan Liu Dblpdfdxcjdb}; Li Jiang {Li Jiang Dblpefxejfeyc}

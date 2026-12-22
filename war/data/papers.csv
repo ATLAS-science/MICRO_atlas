@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Organizers,,,,war2006.txt
+1,2006,talk,Organizing committee,Oguz Ergin (organizer); Osman S. Unsal (organizer),Organizers,,war2006.txt
+1,2006,session,Programme,,,,war2006.txt
+1,2006,paper,Non-Uniform Fault Tolerance,Jonathan Chang; George A. Reis; Neil Vachharajani; Ram Rangan; David I. August,Programme,,war2006.txt
+1,2006,paper,Configurable Transient Fault Detection via Dynamic Binary Translation,George A. Reis; Jonathan Chang; David I. August; Robert Cohn; Shubhendu S. Mukherjee,Programme,,war2006.txt
+1,2006,paper,Exploiting Eager Register Release in a Redundantly Multi-Threaded Processor,Niti Madan; Rajeev Balasubramonian,Programme,,war2006.txt
+1,2006,paper,Locality-Based Information Redundancy for Processor Reliability,Martin Dimitrov; Huiyang Zhou,Programme,,war2006.txt
+1,2006,paper,Online Timing Analysis for Wearout Detection,Jason A. Blome; Shuguang Feng; Shantanu Gupta; Scott A. Mahlke,Programme,,war2006.txt
+1,2006,paper,Quantifying the Impact of Process Variability on Microprocessor Behavior,Bogdan F. Romanescu; Sule Ozev; Daniel J. Sorin,Programme,,war2006.txt

@@ -1,0 +1,37 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:aqeel-mahesri-dblpbbxcdda,Aqeel Mahesri,,1,0,0,0,0,0,0,2006,2006,2006,2,3,high,one spelling of the name
+name:cesare-ferri-dblpjbxgffb,Cesare Ferri,,1,0,0,0,0,0,0,2006,2006,2006,4,1,high,one spelling of the name
+name:christos-kozyrakis-dblpkxchristoforosekozyrakis,Christos Kozyrakis,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:donald-newell-dblpfhxcibd,Donald Newell,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:fei-guo-dblpifxdgdj,Fei Guo,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:feiqi-su-dblpeixgdib,Feiqi Su,,1,0,0,0,0,0,0,2006,2006,2006,4,2,high,one spelling of the name
+name:hans-vandierendonck-dblpdexbdfa,Hans Vandierendonck,,1,0,0,0,0,0,0,2006,2006,2006,2,5,high,one spelling of the name
+name:hari-kannan-dblphcxgejd,Hari Kannan,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:hiroshi-nakamura-dblpjexffje,Hiroshi Nakamura,,1,0,0,0,0,0,0,2006,2006,2006,2,4,high,one spelling of the name
+name:hiroshi-sasaki-dblpghxciagyb,Hiroshi Sasaki,,1,0,0,0,0,0,0,2006,2006,2006,2,4,high,one spelling of the name
+name:jih-kwon-peir-dblpdgxegi,Jih-Kwon Peir,,1,0,0,0,0,0,0,2006,2006,2006,4,2,high,one spelling of the name
+name:koen-de-bosschere-dblpbxkoenraaddebosschere,Koen De Bosschere,,1,0,0,0,0,0,0,2006,2006,2006,2,5,high,one spelling of the name
+name:li-zhao-dblpjhxehaiyc,Li Zhao,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:luca-benini-dblpbxlucabenini,Luca Benini,,1,0,0,0,0,0,0,2006,2006,2006,4,1,high,one spelling of the name
+name:m-m-waliullah-dblpwxmmwaliullah,M. M. Waliullah,,1,0,0,0,0,0,0,2006,2006,2006,1,6,high,one spelling of the name
+name:masaaki-kondo-dblphfxgghe,Masaaki Kondo,,1,0,0,0,0,0,0,2006,2006,2006,2,4,high,one spelling of the name
+name:maurice-herlihy-dblphxmauriceherlihy,Maurice Herlihy,,1,0,0,0,0,0,0,2006,2006,2006,4,1,high,one spelling of the name
+name:nicholas-j-wang-dblpdixbecd,Nicholas J. Wang,,1,0,0,0,0,0,0,2006,2006,2006,2,3,high,one spelling of the name
+name:per-stenstrom-dblpeixcjaf,Per Stenström,,1,0,0,0,0,0,0,2006,2006,2006,1,6,high,one spelling of the name
+name:r-iris-bahar-dblpgixdici,R. Iris Bahar,,1,0,0,0,0,0,0,2006,2006,2006,4,1,high,one spelling of the name
+name:ramesh-illikkal-dblpjdxdjj,Ramesh Illikkal,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:ravi-r-iyer-dblpixraviriyer,Ravi R. Iyer,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:sanjay-j-patel-dblpafxgcad,Sanjay J. Patel,,1,0,0,0,0,0,0,2006,2006,2006,2,3,high,one spelling of the name
+name:sean-rul-dblpicxfjej,Sean Rul,,1,0,0,0,0,0,0,2006,2006,2006,2,5,high,one spelling of the name
+name:tali-moreshet-dblpfcxeeai,Tali Moreshet,,1,0,0,0,0,0,0,2006,2006,2006,4,1,high,one spelling of the name
+name:xudong-shi-dblpjexfeihyd,Xudong Shi,,1,0,0,0,0,0,0,2006,2006,2006,4,2,high,one spelling of the name
+name:yan-solihin-dblpbbxcgce,Yan Solihin,,1,0,0,0,0,0,0,2006,2006,2006,7,0,high,one spelling of the name
+name:ye-xia-dblpaexegdhyb,Ye Xia,,1,0,0,0,0,0,0,2006,2006,2006,4,2,high,one spelling of the name
+name:zhen-yang-dblphaxcfdj,Zhen Yang,,1,0,0,0,0,0,0,2006,2006,2006,4,2,high,one spelling of the name
+name:james-laudon-dblpgfxddg,James Laudon,,0,0,0,0,0,2,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:norman-p-jouppi-dblpjxnormanpjouppi,Norman P. Jouppi,,0,0,0,0,0,2,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:david-christie-dblpjhxcigc,David Christie,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:dean-m-tullsen-dblptxdeanmtullsen,Dean M. Tullsen,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:konrad-lai-dblplxkonradlai,Konrad Lai,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:pradip-bose-dblpcbxegbc,Pradip Bose,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:rakesh-kumar-dblpjixedhbyc,Rakesh Kumar,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"

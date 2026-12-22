@@ -1,0 +1,22 @@
+# One row per programme item of Virtuoso. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	Organizing committee	Konstantinos Kanellopoulos [organizer]#250/8887;Onur Mutlu [organizer]#m/OnurMutlu	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	session	Programme		https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	Intro to HW/OS Co-design	Konstantinos Kanellopoulos#250/8887;Onur Mutlu#m/OnurMutlu	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	A Case for Hardware-based Demand Paging	Jinkyu Jeong#57/1613	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	The One Abstraction to Outlast Them All	Dimitrios Skarlatos#191/7793-2	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	Interaction Between Virtual Memory and Hardware Prefetching	Georgios Vavouliotis#298/8514	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	Toward Cloud-Native Architectures	Jovan Stojkovic#252/3245	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	High-performance Virtual Memory Design for Modern Throughput Processors	Rachata Ausavarungnirun#117/0573	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2025	talk	Virtuoso: Enabling Fast and Accurate Virtual Memory Research via an Imitation-based Operating System Simulation Methodology	Konstantinos Sgouras#372/0470	https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/
+2026	session	Organizers		https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Organizing committee	Konstantinos Kanellopoulos [organizer]#250/8887;Konstantinos Sgouras [organizer]#372/0470;Onur Mutlu [organizer]#m/OnurMutlu	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	session	Programme		https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Introduction	Konstantinos Kanellopoulos#250/8887	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	The Renaissance of Distributed Shared Memory Systems	Chloe Alverti#263/5580	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Characterizing Synonyms and TLB Invalidations for Virtually-Indexed Virtually-Tagged Caches	Sotiris Totomis#437/9656	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Revisiting Dynamic Memory Management in the Era of Heterogeneous Memory Systems	Manolis Katsaragakis#241/0910	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Secure Integration of Third-party Design in AI SoCs	Faiz Alam#362/8738	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	Virtuoso key concepts	Konstantinos Sgouras#372/0470	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html
+2026	talk	What's new in Virtuoso	Konstantinos Kanellopoulos#250/8887	https://cmu-safari.github.io/Virtuoso/workshop/micro2026.html

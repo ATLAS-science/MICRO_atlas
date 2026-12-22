@@ -1,0 +1,15 @@
+# One row per programme item of VISA. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://visaworkshop.github.io/2026/
+2026	talk	Organizing committee	Heng Liao [organizer]#49/6267;Luca Benini [organizer]#b/LucaBenini;Youhui Zhang [organizer]#00/5995-1;Bingsheng He [organizer]#h/BingshengHe;Minyi Guo [organizer]#99/6797;Wei Shi [organizer]#	https://visaworkshop.github.io/2026/
+2026	session	Programme		https://visaworkshop.github.io/2026/
+2026	invited	The Contract for Nested Parallel Computers - Taking Another Look at Instruction Set Architecture	Heng Liao#49/6267	https://visaworkshop.github.io/2026/
+2026	invited	Leveraging an open ISA from Handcrafted to agentic Design	Luca Benini#b/LucaBenini	https://visaworkshop.github.io/2026/
+2026	invited	The next few years of co-architecting systems with AI	Borivoje Nikolic#40/6998	https://visaworkshop.github.io/2026/
+2026	paper	SEPIDE: Spatial Execution & Partitioning ISA for Dynamics Evaluation	Nima Sahraneshinsamani#389/5278	https://visaworkshop.github.io/2026/
+2026	paper	From Specification to Critical Path: Actor Networks as a Cost-Aware Virtual ISA	Endri Bezati#56/9202	https://visaworkshop.github.io/2026/
+2026	invited	Cross-layer Abstractions for Efficient AI Computing: From Chip Virtualization to Tile-Based Programming	Jian Huang#51/494-6	https://visaworkshop.github.io/2026/
+2026	invited	Beyond Compute Offload: What Homomorphic Encryption Teaches Us About Virtual ISA for Heterogeneous Systems	Mingzhe Zhang#118/5481-5	https://visaworkshop.github.io/2026/
+2026	paper	Dynamic Storage Allocation with Reuse Penalties	Toni Böhnlein#184/8326	https://visaworkshop.github.io/2026/
+2026	paper	TileMoE: Stage-Adaptive Load-Aware Scheduling for Communication-Computation Fused MoE	Yuan Zhang#;Wenquan Xu#64/3114;Lei Liu#21/2715-37;Tianran Leng#;Chenyi Wen#331/1729;Chunyi Zhou#219/2190-1;Ruoyu Zhou#164/1821;Wenbo Sun#68/10080;Xuan Zhong#51/4940	https://visaworkshop.github.io/2026/
+2026	invited	Memory-Centric Computing: Solving Computing's Memory Problem	Onur Mutlu#m/OnurMutlu	https://visaworkshop.github.io/2026/

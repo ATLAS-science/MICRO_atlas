@@ -1,0 +1,15 @@
+# dasCMP 2006 (2nd dasCMP), held with MICRO 2006
+# source: http://www.microarch.org/micro39/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi} [organizer]; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc} [organizer]; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen} [organizer]
+@session Programme | 
+@keynote Opportunities and Challenges of the 1000-thread CMP | James Laudon {James Laudon Dblpgfxddg}
+Providing Hardware Support for Software Controlled Multithreading | Aqeel Mahesri {Aqeel Mahesri Dblpbbxcdda}; Nicholas J. Wang {Nicholas J. Wang Dblpdixbecd}; Sanjay J. Patel {Sanjay J. Patel Dblpafxgcad}
+CMP Cache Performance Projection: Accessibility vs. Capacity | Xudong Shi {Xudong Shi Dblpjexfeihyd}; Feiqi Su {Feiqi Su Dblpeixgdib}; Jih-Kwon Peir {Jih-Kwon Peir Dblpdgxegi}; Ye Xia {Ye Xia Dblpaexegdhyb}; Zhen Yang {Zhen Yang Dblphaxcfdj}
+From Chaos to QoS: Case Studies in CMP Resource Management | Hari Kannan {Hari Kannan Dblphcxgejd}; Fei Guo {Fei Guo Dblpifxdgdj}; Li Zhao {Li Zhao Dblpjhxehaiyc}; Ramesh Illikkal {Ramesh Illikkal Dblpjdxdjj}; Ravi R. Iyer {Ravi R. Iyer Dblpixraviriyer}; Donald Newell {Donald Newell Dblpfhxcibd}; Yan Solihin {Yan Solihin Dblpbbxcgce}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
+Improving Fairness, Throughput and Energy-Efficiency on a Chip Multiprocessor through DVFS | Masaaki Kondo {Masaaki Kondo Dblphfxgghe}; Hiroshi Sasaki {Hiroshi Sasaki Dblpghxciagyb}; Hiroshi Nakamura {Hiroshi Nakamura Dblpjexffje}
+Starvation-Free Commit Arbitration Policies for Transactional Memory Systems | M. M. Waliullah {M. M. Waliullah Dblpwxmmwaliullah}; Per Stenström {Per Stenström Dblpeixcjaf}
+A hardware/software framework for supporting Transactional Memory in a MPSoC environment | Cesare Ferri {Cesare Ferri Dblpjbxgffb}; Tali Moreshet {Tali Moreshet Dblpfcxeeai}; R. Iris Bahar {R. Iris Bahar Dblpgixdici}; Luca Benini {Luca Benini Dblpbxlucabenini}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Function Level Parallelism Driven by Data Dependencies | Sean Rul {Sean Rul Dblpicxfjej}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+@panel Top CMP Research Problems: An Industrial Perspective | Konrad Lai {Konrad Lai Dblplxkonradlai} [panelist]; David Christie {David Christie Dblpjhxcigc} [panelist]; Pradip Bose {Pradip Bose Dblpcbxegbc} [panelist]; James Laudon {James Laudon Dblpgfxddg} [panelist]; Norman P. Jouppi {Norman P. Jouppi Dblpjxnormanpjouppi} [panelist]

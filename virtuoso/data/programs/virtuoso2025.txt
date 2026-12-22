@@ -1,0 +1,14 @@
+# Virtuoso 2025 (1st Virtuoso), held with MICRO 2025
+# source: https://cmu-safari.github.io/Virtuoso-Workshop-MICRO25/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Konstantinos Kanellopoulos {Konstantinos Kanellopoulos Dblpcfaxiiih} [organizer]; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu} [organizer]
+@session Programme | 
+@talk Intro to HW/OS Co-design | Konstantinos Kanellopoulos {Konstantinos Kanellopoulos Dblpcfaxiiih}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk A Case for Hardware-based Demand Paging | Jinkyu Jeong {Jinkyu Jeong Dblpfhxbgbd}
+@talk The One Abstraction to Outlast Them All | Dimitrios Skarlatos {Dimitrios Skarlatos Dblpbjbxhhjdyc}
+@talk Interaction Between Virtual Memory and Hardware Prefetching | Georgios Vavouliotis {Georgios Vavouliotis Dblpcjixifbe}
+@talk Toward Cloud-Native Architectures | Jovan Stojkovic {Jovan Stojkovic Dblpcfcxdcef}
+@talk High-performance Virtual Memory Design for Modern Throughput Processors | Rachata Ausavarungnirun {Rachata Ausavarungnirun Dblpbbhxafhd}
+@talk Virtuoso: Enabling Fast and Accurate Virtual Memory Research via an Imitation-based Operating System Simulation Methodology | Konstantinos Sgouras {Konstantinos Sgouras Dblpdhcxaeha}

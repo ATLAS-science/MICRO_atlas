@@ -1,0 +1,16 @@
+# CAMS 2023 (1st CAMS), held with MICRO 2023
+# source: https://sarchlab.github.io/cams2023/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yifan Sun {Yifan Sun Dblpjjxbacgbyc} [organizer]; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb} [organizer]; Ying Li {Ying Li Dblpccxbiafyej} [organizer]
+@session Programme | 
+@keynote Putting Trust in Simulation-based Research | John Kim {John Kim Dblpdjxgjefyb}
+ROIperf: A Framework to Rapidly Validate Workload Sampling Methodologies | Alen Sabu {Alen Sabu Dblpcddxafhb}; Harish Patil {Harish Patil Dblppxharishpatil}; Wim Heirman {Wim Heirman Dblpcbxffee}; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}
+A functional validation framework for the Unlimited Vector Extension | Ana Beatriz Fernandes; Nuno Neves {Nuno Neves Dblpcgxcibj}; Luís Crespo; Pedro Tomás {Pedro Tomás Dblpibxfbdh}; Nuno Roma {Nuno Roma Dblpdfxiaag}; Gabriel Falcao {Gabriel Falcao Dblpadxbdff}
+Analyzing and Improving Hardware Modeling of Accel-Sim | Rodrigo Huerta {Rodrigo Huerta Dblpbdbxaijd}; Mojtaba Abaie Shoushtary {Mojtaba Abaie Shoushtary Dblpdfjxgbdf}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Looking into the Black Box: Monitoring Computer Architecture Simulations in Real-Time with AkitaRTM | Ali Mosallaei {Ali Mosallaei Dblpcijxffbg}; Katherine Isaacs {Katherine Isaacs Dblpbcaxfcfi}; Yifan Sun {Yifan Sun Dblpjjxbacgbyc}
+Revisiting Fairness and Throughput Metrics for Cache-Partitioning Policy Assessment: Insights and Recommendations | Carlos Bilbao {Carlos Bilbao Dblpdcdxjfgf}; Juan Carlos Saez {Juan Carlos Saez Dblpabxgcfe}; Manuel Prieto-Matias {Manuel Prieto-Matias Dblppxmanuelprietomatias}
+Accelerating Computer Architecture Simulation through Machine Learning | Wajid Ali {Wajid Ali Dblpdcxbheh}; Ayaz Akram {Ayaz Akram Dblpbjaxfbgb}
+TraceSim: a Lightweight Simulator for Large-Scale DNN Workloads on Multi-GPU Systems | Ying Li {Ying Li Dblpccxbiafyej}; Yuhui Bao {Yuhui Bao Dblpcdaxdhgg}; Pranav Vaid {Pranav Vaid Dblpcdixfecg}; Gongyu Wang {Gongyu Wang Dblpagxhffe}; Adwait Jog {Adwait Jog Dblpgexbbegh}; Darius Bunandar {Darius Bunandar Dblpcgfxajhi}; Ajay Joshi {Ajay Joshi Dblpcdxdcja}; Yifan Sun {Yifan Sun Dblpjjxbacgbyc}
+@panel Panel discussion | Ajay Joshi {Ajay Joshi Dblpcdxdcja} [panelist]; Nandita Vijaykumar {Nandita Vijaykumar Dblpbgdxaach} [panelist]; Kaustubh Shivdikar {Kaustubh Shivdikar Dblpcfexcgch} [panelist]; Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh} [panelist]
+@keynote RISC-V GPU modeling and simulation | Hyesoon Kim {Hyesoon Kim Dblpihxfhed}

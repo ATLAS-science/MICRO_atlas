@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,eurorv2026.txt
+1,2026,talk,Organizing committee,Julian Pavon (organizer); Nitesh Narayana GS (organizer); Negin Mahani (organizer); Sourav Sengupta (organizer); Arindam Mallik (organizer); Pablo Balbi (organizer),Organizers,,eurorv2026.txt
+1,2026,session,Programme,,,,eurorv2026.txt
+1,2026,talk,Opening remarks,Dimitris Gizopoulos,Programme,,eurorv2026.txt
+1,2026,keynote,"Towards efficient, virtualized, multi tenant reconfigurable accelerator deployment",Dionisios N. Pnevmatikatos,Programme,,eurorv2026.txt
+1,2026,demo,Pre-silicon GPP development on emulators and simulators,Carl Shaw,Programme,,eurorv2026.txt
+1,2026,talk,SystemCXL: Enabling CXL Architecture Exploration with Functional and Timing Models,Shvan Haji Karim; Konstantinos Tovletoglou; Kalliopi Tzimi; Vinay Kumar Baapanapalli Yadaiah,Programme,,eurorv2026.txt
+1,2026,talk,When Long Vectors Are Not Enough: RVV Lessons from Atmospheric Physics Kernels,Carlos Peña,Programme,,eurorv2026.txt
+1,2026,talk,Making Heterogeneous Parallel Error Detection Practical in RISC-V Systems: Lessons from MEEK and PEEK,Tinglue Wang; Zhenghui Guo; Bing Guo; Jiapeng Guan; Renshuang Jiang; Jie Zhang; Jing Li; Xin Si; Sam Ainsworth; Zhe Jiang,Programme,,eurorv2026.txt
+1,2026,talk,Lockstep RTL Co-Simulation for a Linux-capable RISC-V SoC: An Environment for ISS Evaluation,Iasonas Georgakas; Nikolaos Dimou; Sotiris Totomis; Vassilis Papaefstathiou,Programme,,eurorv2026.txt
+1,2026,demo,TURBO: Tuning Utilities for Risc-V Benchmarking and Optimization,Harry van Haaren,Programme,,eurorv2026.txt
+1,2026,demo,How Well Does Your Code Run On Hardware That Doesn't Exist (Yet)?,Andrew Beggs; Ioan Hadade; Olivier Marsden,Programme,,eurorv2026.txt
+1,2026,demo,Automated Cross-Layer Analysis for AI and HPC Architectural Simulation,Baha Eddine Ouni; Subhomoy Bhattacharyya; Uras Tos; Timon Evenblij,Programme,,eurorv2026.txt
+1,2026,panel,Panel discussion,Osman Unsal (moderator); Babak Falsafi (panelist); Georgios Goumas (panelist); Manu Perumkunnil (panelist),Programme,,eurorv2026.txt
+1,2026,poster,Semi-Automated Workload Abstraction with a Static Analyzer,Hadi Sadeghi Taheri,Programme,,eurorv2026.txt

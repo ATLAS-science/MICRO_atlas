@@ -1,0 +1,7 @@
+# One row per programme item of A3. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://agentic-arch.org/
+2026	talk	Organizing committee	Abraham Gonzalez [organizer]#271/3378;Qijing Huang [organizer]#131/4868;Akanksha Jain [organizer]#138/4187;Sagar Karandikar [organizer]#145/2275;Dimitrios Skarlatos [organizer]#191/7793-2;Amir Yazdanbakhsh [organizer]#44/8745	https://agentic-arch.org/
+2026	session	Programme		https://agentic-arch.org/
+2026	keynote	Architecture 2.0: Foundations for AI Agents in Computer System Design	Vijay Janapa Reddi#88/2610	https://agentic-arch.org/
+2026	paper	Synthesizing Fast and Accurate Immediate-Response DRAM Simulator with Agents	Haocong Luo#266/1450;F. Nisa Bostanci#293/6888;Ataberk Olgun#285/5355;Jikun Wang#205/0858;Harsh Songara#440/0920;Konstantinos Sgouras#372/0470;Onur Mutlu#m/OnurMutlu	https://agentic-arch.org/

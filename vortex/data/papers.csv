@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,vortex2024.txt
+1,2024,talk,Organizing committee,Hyesoon Kim (organizer); Blaise Tine (organizer); Jeffrey Young (organizer); Jaewon Lee (organizer); Seonjin Na (organizer); Liam Cooper (organizer); Chihyo Ahn (organizer),Organizers,,vortex2024.txt
+1,2024,session,Programme,,,,vortex2024.txt
+1,2024,talk,Preliminary Integration of Vortex within the OpenPiton Platform,Davy Million; César Fuguet; Adrian Evans; Jonathan Balkind; Frédéric Pétrot,Programme,,vortex2024.txt
+1,2024,talk,Prototyping Mechanisms to Co-design Power Management and Performance in Accelerator-Rich Systems,Matt Sinclair; Shivaram Venkataraman,Programme,,vortex2024.txt
+1,2024,talk,Analysis of the RISC-V Vector Extension for Vulkan Graphics Kernels on the Vortex GPU,Martin Troiber; Hyesoon Kim; Blaise Tine; Martin Schulz,Programme,,vortex2024.txt
+2,2026,session,Organizers,,,,vortex2026.txt
+2,2026,talk,Organizing committee,Hyesoon Kim (organizer); Blaise Tine (organizer); Jeffrey Young (organizer); Shinnung Jeong (organizer),Organizers,,vortex2026.txt
+2,2026,session,Programme,,,,vortex2026.txt
+2,2026,talk,Intro and GPU background (tutorial),Hyesoon Kim,Programme,,vortex2026.txt
+2,2026,talk,Vortex Microarchitecture and Software Stack (tutorial),Blaise Tine,Programme,,vortex2026.txt
+2,2026,talk,VOLT Compiler Pipeline (tutorial),Shinnung Jeong,Programme,,vortex2026.txt
+2,2026,talk,TinyGPT on Vortex: End-to-End Transformer Inference on an FPGA-Based Open-Source GPGPU,Anastasios Papadopoulos; Andreas Chrysafopoulos; Nikolaos Bellas,Programme,,vortex2026.txt
+2,2026,talk,A Safety-Critical Ecosystem Around the Vortex GPU Infrastructure,Marc Solé i Bonet; Jannis Wolf; Eric Rufart; Josue Pedrajas; Xavier Carrichio Hernández; Pau Adell Raventos; Pau Lopez Castillon; Guillermo Vidal; Matina Maria Trompouki; Leonidas Kosmidis,Programme,,vortex2026.txt
+2,2026,talk,SIMT Cores near Memory: Caching Outlives Proximity,Yuan He; Yusuke Kuragaki; Masaaki Kondo,Programme,,vortex2026.txt
+2,2026,poster,OuterWeaver: Co-Design of Tensor Core and Microarchitectural Adaptations for Unstructured Sparsity in RISC-V GPUs,Giorgos Triantafyllou; Panagiotis-Eleftherios Eleftherakis; Alexis Maras; Konstantinos Iliakis; Yanggon Kim; Chengxuan Wang; Nikhil Rout; Blaise Tine; Sotirios Xydis,Programme,,vortex2026.txt
+2,2026,poster,DTCU: A Cluster-Level Disaggregated Tensor Unit on Vortex,Chulhyung Park; Shinnung Jeong; Hyesoon Kim,Programme,,vortex2026.txt

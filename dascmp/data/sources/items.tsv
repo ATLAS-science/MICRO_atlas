@@ -1,0 +1,14 @@
+# One row per programme item of dasCMP. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	session	Organizers		http://www.microarch.org/micro39/
+2006	talk	Organizing committee	Norman P. Jouppi [organizer]#j/NormanPJouppi;Rakesh Kumar [organizer]#98/4371-2;Dean M. Tullsen [organizer]#t/DeanMTullsen	http://www.microarch.org/micro39/
+2006	session	Programme		http://www.microarch.org/micro39/
+2006	keynote	Opportunities and Challenges of the 1000-thread CMP	James Laudon#65/336	http://www.microarch.org/micro39/
+2006	paper	Providing Hardware Support for Software Controlled Multithreading	Aqeel Mahesri#11/2330;Nicholas J. Wang#38/1423;Sanjay J. Patel#05/6203	http://www.microarch.org/micro39/
+2006	paper	CMP Cache Performance Projection: Accessibility vs. Capacity	Xudong Shi#94/5487-3;Feiqi Su#48/6381;Jih-Kwon Peir#36/468;Ye Xia#04/4637-1;Zhen Yang#70/2539	http://www.microarch.org/micro39/
+2006	paper	From Chaos to QoS: Case Studies in CMP Resource Management	Hari Kannan#72/6493;Fei Guo#85/3639;Li Zhao#97/4708-2;Ramesh Illikkal#93/399;Ravi R. Iyer#i/RaviRIyer;Donald Newell#57/2813;Yan Solihin#11/2624;Christos Kozyrakis#k/ChristoforosEKozyrakis	http://www.microarch.org/micro39/
+2006	paper	Improving Fairness, Throughput and Energy-Efficiency on a Chip Multiprocessor through DVFS	Masaaki Kondo#75/6674;Hiroshi Sasaki#67/2806-1;Hiroshi Nakamura#94/5594	http://www.microarch.org/micro39/
+2006	paper	Starvation-Free Commit Arbitration Policies for Transactional Memory Systems	M. M. Waliullah#w/MMWaliullah;Per Stenström#48/2905	http://www.microarch.org/micro39/
+2006	paper	A hardware/software framework for supporting Transactional Memory in a MPSoC environment	Cesare Ferri#91/6551;Tali Moreshet#52/4408;R. Iris Bahar#68/3828;Luca Benini#b/LucaBenini;Maurice Herlihy#h/MauriceHerlihy	http://www.microarch.org/micro39/
+2006	paper	Function Level Parallelism Driven by Data Dependencies	Sean Rul#82/5949;Hans Vandierendonck#34/1350;Koen De Bosschere#b/KoenraadDeBosschere	http://www.microarch.org/micro39/
+2006	panel	Top CMP Research Problems: An Industrial Perspective	Konrad Lai [panelist]#l/KonradLai;David Christie [panelist]#97/2862;Pradip Bose [panelist]#21/4612;James Laudon [panelist]#65/336;Norman P. Jouppi [panelist]#j/NormanPJouppi	http://www.microarch.org/micro39/

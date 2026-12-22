@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,sage2023.txt
+1,2023,talk,Organizing committee,Hongil Yoon (organizer); Amir Yazdanbakhsh (organizer); Yingyan Celine Lin (organizer); Vijay Janapa Reddi (organizer); Jae W. Lee (organizer),Organizers,,sage2023.txt
+1,2023,session,Programme,,,,sage2023.txt
+1,2023,keynote,Efficient Generative AI for the Metaverse,Vikas Chandra,Programme,,sage2023.txt
+1,2023,keynote,Abstractions for Machine Learning Compilation,Tianqi Chen,Programme,,sage2023.txt

@@ -1,0 +1,15 @@
+# PIM2 2022 (1st PIM2), held with MICRO 2022
+# source: https://sites.coecis.cornell.edu/micro55pimtwo/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Programme | 
+@keynote Keynote 1 | Ameen Akel {Ameen Akel Dblphixjbde}
+@talk Historical perspective: Why PIM now and what happened in the past | Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+@talk Processing Using Memory | Saugata Ghose {Saugata Ghose Dblpjexhdfh}
+@talk Rethinking control, access, communication, and partitioning techniques for PIM-based accelerators | Marzieh Lenjani {Marzieh Lenjani Dblpbefxfdjg}
+@panel Panel I: Industry Perspectives | Samira Khan {Samira Khan Dblpeafxeafh} [moderator]; Ameen Akel {Ameen Akel Dblphixjbde} [panelist]; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc} [panelist]; Byeongho Kim {Byeongho Kim Dblpccdxecdj} [panelist]
+@keynote Keynote 2 | Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}
+@talk Bank-level in-memory processing | Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+@talk Accelerating visual analytics across the memory and storage stack | Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}
+@talk Spectrum of in-memory computing | Reetuparna Das {Reetuparna Das Dblpebxbcdb}
+@panel Panel II: Academic Perspectives | Ameen Akel {Ameen Akel Dblphixjbde} [moderator]; Samira Khan {Samira Khan Dblpeafxeafh} [panelist]; Reetuparna Das {Reetuparna Das Dblpebxbcdb} [panelist]; Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas} [panelist]; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea} [panelist]

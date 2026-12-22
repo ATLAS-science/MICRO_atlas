@@ -1,0 +1,11 @@
+# One row per programme item of EmergingBench. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Programme		https://adacenter.org/micro-workshop-2022/
+2022	talk	ML Metrics: The Past, Present, and Future of Benchmarking ML Systems, Datasets, and Use Cases	Vijay Janapa Reddi#88/2610	https://adacenter.org/micro-workshop-2022/
+2022	talk	Genomics Bench: A benchmark suite of modern genomics workloads	Reetuparna Das#41/1231	https://adacenter.org/micro-workshop-2022/
+2022	talk	DeepRecSys: A System for Optimizing End-To-End At-scale Neural Recommendation Inference	Udit Gupta#79/8759-1	https://adacenter.org/micro-workshop-2022/
+2022	talk	VIP-Bench: A Benchmark Suite for Evaluating Privacy-Enhanced Computation Frameworks	Todd Austin#a/ToddMAustin	https://adacenter.org/micro-workshop-2022/
+2022	talk	Datacenter Applications: Past, Present, Future	Baris Kasikci#31/11029	https://adacenter.org/micro-workshop-2022/
+2022	talk	DyGraph: A Dynamic Graph Generator and Benchmark Suite	Andrew McCrabb#241/4312	https://adacenter.org/micro-workshop-2022/
+2022	talk	Benchmarking HPC systems for Mixed-Analytic Workloads	Antonino Tumeo#53/3654	https://adacenter.org/micro-workshop-2022/
+2022	panel	Benchmarks Panel	Sharad Malik [moderator]#79/6934;Todd Austin [panelist]#a/ToddMAustin;Reetuparna Das [panelist]#41/1231;Udit Gupta [panelist]#79/8759-1;Baris Kasikci [panelist]#31/11029;Andrew McCrabb [panelist]#241/4312;Antonino Tumeo [panelist]#53/3654;Vijay Janapa Reddi [panelist]#88/2610	https://adacenter.org/micro-workshop-2022/

@@ -1,0 +1,11 @@
+# RAAW 2006 (1st RAAW), held with MICRO 2006
+# source: http://www.microarch.org/micro39/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic} [organizer]; Pradip Bose {Pradip Bose Dblpcbxegbc} [organizer]; Mohamed Zahran {Mohamed Zahran Dblpzxmmzahran} [organizer]
+@session Programme | 
+@keynote Adaptive Multi-threaded Microprocessors | David H. Albonesi {David H. Albonesi Dblpeexbgej}
+Mapping Streaming Architectures on Reconfigurable Platforms | Nikolaos Bellas {Nikolaos Bellas Dblpabxfidd}; Sek M. Chai {Sek M. Chai Dblpaaxcfh}; Malcolm Dwyer {Malcolm Dwyer Dblphcxgcib}; Dan Linzmeier {Dan Linzmeier Dblpfjxfdgg}
+Custom Code Generation for Soft Processors | Martin Labrecque {Martin Labrecque Dblpjexejfe}; Peter Yiannacouras {Peter Yiannacouras Dblpgbxdifc}; J. Gregory Steffan {J. Gregory Steffan Dblpsxjgregorysteffan}
+Improving Instruction Level Parallelism through Reconfigurable Units in Superscalar Processors | Tameesh Suri {Tameesh Suri Dblpgixbdhg}
+Architectural Contesting: Exposing and Exploiting Temperamental Behavior | Hashem Hashemi Najaf-abadi {Hashem Hashemi Najaf-abadi Dblphbxfaej}; Eric Rotenberg {Eric Rotenberg Dblpihxgadg}

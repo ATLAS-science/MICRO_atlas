@@ -1,0 +1,15 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:dan-linzmeier-dblpfjxfdgg,Dan Linzmeier,,1,0,0,0,0,0,0,2006,2006,2006,3,0,high,one spelling of the name
+name:eric-rotenberg-dblpihxgadg,Eric Rotenberg,,1,0,0,0,0,0,0,2006,2006,2006,1,2,high,one spelling of the name
+name:hashem-hashemi-najaf-abadi-dblphbxfaej,Hashem Hashemi Najaf-abadi,,1,0,0,0,0,0,0,2006,2006,2006,1,2,high,one spelling of the name
+name:j-gregory-steffan-dblpsxjgregorysteffan,J. Gregory Steffan,,1,0,0,0,0,0,0,2006,2006,2006,2,1,high,one spelling of the name
+name:malcolm-dwyer-dblphcxgcib,Malcolm Dwyer,,1,0,0,0,0,0,0,2006,2006,2006,3,0,high,one spelling of the name
+name:martin-labrecque-dblpjexejfe,Martin Labrecque,,1,0,0,0,0,0,0,2006,2006,2006,2,1,high,one spelling of the name
+name:nikolaos-bellas-dblpabxfidd,Nikolaos Bellas,,1,0,0,0,0,0,0,2006,2006,2006,3,0,high,one spelling of the name
+name:peter-yiannacouras-dblpgbxdifc,Peter Yiannacouras,,1,0,0,0,0,0,0,2006,2006,2006,2,1,high,one spelling of the name
+name:sek-m-chai-dblpaaxcfh,Sek M. Chai,,1,0,0,0,0,0,0,2006,2006,2006,3,0,high,one spelling of the name
+name:tameesh-suri-dblpgixbdhg,Tameesh Suri,,1,0,0,0,0,0,0,2006,2006,2006,0,3,high,one spelling of the name
+name:aneesh-aggarwal-dblphcxebic,Aneesh Aggarwal,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:david-h-albonesi-dblpeexbgej,David H. Albonesi,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:mohamed-zahran-dblpzxmmzahran,Mohamed Zahran,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"
+name:pradip-bose-dblpcbxegbc,Pradip Bose,,0,0,0,0,0,1,0,2006,2006,2006,0,-1,medium,"speaker or session chair only, known by name"

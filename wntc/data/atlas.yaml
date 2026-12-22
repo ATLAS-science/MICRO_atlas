@@ -1,0 +1,23 @@
+# Settings of the WNTC atlas. It has no repository of its own: it lives in the folder wntc/ of the MICRO atlas,
+# and its page is docs/wntc/ (build: ATLAS_SUB=wntc).
+id: wntc
+short: "WNTC"
+name: "Workshop on Near-Threshold Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MICRO_atlas
+site: https://atlas-science.github.io/MICRO_atlas/wntc/
+intro: >-
+  Every circle is a person who took part in WNTC, the Workshop on Near-Threshold Computing:
+  a workshop on chips that run at a voltage so low that they barely switch, and so save much energy.
+  It met with MICRO 2012.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/micro/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper in the proceedings.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

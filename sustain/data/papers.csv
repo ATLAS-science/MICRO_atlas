@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,sustain2026.txt
+1,2026,talk,Organizing committee,Timon Evenblij (organizer); Udit Gupta (organizer); Arindam Mallik (organizer),Organizers,,sustain2026.txt
+1,2026,session,Programme,,,,sustain2026.txt
+1,2026,talk,Overview of the Workshop,Arindam Mallik,Programme,,sustain2026.txt
+1,2026,talk,Embrace the Chaos: Harnessing Variability for Large-Scale System Efficiency,Rutwik Jain,Programme,,sustain2026.txt
+1,2026,talk,"Devices, Metrics, and Optimization Techniques for Future CO2-Efficient Computing Systems",Mariam Elgamal,Programme,,sustain2026.txt
+1,2026,talk,Metrics for Energy-Efficient Server Design and Operation,August Ning,Programme,,sustain2026.txt
+1,2026,talk,Energy efficiency and Power management for AI accelerators - Tackling the MW rack challenge,Luca Benini,Programme,,sustain2026.txt
+1,2026,talk,Brain Computing Interfacing and the Life(time) Argument for Sustainable Computing,Abdulrahman Mahmoud,Programme,,sustain2026.txt
+1,2026,talk,Flexible Electronics for Sustainable Computing,Vijay Janapa Reddi,Programme,,sustain2026.txt
+1,2026,talk,Designing Data Foundations for Sustainability at Scale,Alex Bruefach,Programme,,sustain2026.txt
+1,2026,talk,"Out of sight, but no longer out of mind: tackling stored data's emissions footprint",Sara McAllister,Programme,,sustain2026.txt
+1,2026,talk,The impact of IC manufacturing on the sustainability of AI,Timon Evenblij,Programme,,sustain2026.txt

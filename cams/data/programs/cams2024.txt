@@ -1,0 +1,15 @@
+# CAMS 2024 (2nd CAMS), held with MICRO 2024
+# source: https://sarchlab.org/cams24 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yifan Sun {Yifan Sun Dblpjjxbacgbyc} [organizer]; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb} [organizer]; Sabila Al Jannat {Sabila Al Jannat Dblpdcgxbfgb} [organizer]
+@session Programme | 
+@keynote Reducing the GAP: Improving the Fidelity and Scalability of gem5's GPU Models | Matt Sinclair {Matt Sinclair Dblpcehxhbaf}
+Demystifying Platform Requirements for Diverse LLM Inference Use Cases | Abhimanyu Bambhaniya {Abhimanyu Bambhaniya Dblpdbcxfehc}; Ritik Raj {Ritik Raj Dblpdbfxhggc}; Geonhwa Jeong {Geonhwa Jeong Dblpcbjxjhbc}; Souvik Kundu {Souvik Kundu Dblpdejxffah}; Sudarshan Srinivasan {Sudarshan Srinivasan Dblphgxjfeh}; Midhilesh Elavazhagan {Midhilesh Elavazhagan Dblpdeexfhjf}; Madhu Kumar {Madhu Kumar Dblpbicxjcfb}; Tushar Krishna {Tushar Krishna Dblpfaxcecb}
+BottleneckAI: Harnessing Machine Learning and Knowledge Transfer for Detecting Architectural Bottlenecks | Jihyun Ryoo {Jihyun Ryoo Dblpbecxachg}; Gulsum Gudukbay Akbulut {Gulsum Gudukbay Akbulut Dblpcgdxhgdi}; Huaipan Jiang {Huaipan Jiang Dblpbehxbfgf}; Xulong Tang {Xulong Tang Dblpggxbajfg}; Suat Akbulut; Jack Sampson {Jack Sampson Dblpbbxcbjc}; Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}; Mahmut Taylan Kandemir {Mahmut Taylan Kandemir Dblpkxmahmuttkandemir}
+How Accurate is Accurate Enough for Simulators? A Review of Simulation Validation | Shiyuan Li; Yifan Sun {Yifan Sun Dblpjjxbacgbyc}
+Parallelizing a Modern GPU Simulator | Rodrigo Huerta {Rodrigo Huerta Dblpbdbxaijd}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+@talk What's new in gem5 24.0 | Jason Lowe-Power {Jason Lowe-Power Dblpbdixebgg}
+@talk Release of Sniper v8.1 and Guide on Common Simulation Practices | Alen Sabu {Alen Sabu Dblpcddxafhb}; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}
+@talk User-Friendly Tools in Akita | Yifan Sun {Yifan Sun Dblpjjxbacgbyc}
+@talk SST 14.1 Highlights | Patrick Lavin {Patrick Lavin Dblpccexbfhh}

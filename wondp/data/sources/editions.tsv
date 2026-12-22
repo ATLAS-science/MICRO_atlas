@@ -1,0 +1,5 @@
+# One row per edition of WoNDP. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2013	1	micro	December 8, 2013	Davis, CA, USA	https://www-old.cs.utah.edu/wondp/index1.html
+2	2014	2	micro	December 14, 2014	Cambridge, UK	https://www-old.cs.utah.edu/wondp/program14.html
+3	2015	3	micro	December 5, 2015	Waikiki, HI, USA	https://www-old.cs.utah.edu/wondp/tentative.html

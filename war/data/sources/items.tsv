@@ -1,0 +1,11 @@
+# One row per programme item of WAR. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	session	Organizers		http://www.microarch.org/micro39/
+2006	talk	Organizing committee	Oguz Ergin [organizer]#48/389;Osman S. Unsal [organizer]#79/1809	http://www.microarch.org/micro39/
+2006	session	Programme		http://www.microarch.org/micro39/
+2006	paper	Non-Uniform Fault Tolerance	Jonathan Chang#58/4475-2;George A. Reis#69/4214;Neil Vachharajani#40/1197;Ram Rangan#67/394;David I. August#19/5025	http://www.microarch.org/micro39/
+2006	paper	Configurable Transient Fault Detection via Dynamic Binary Translation	George A. Reis#69/4214;Jonathan Chang#58/4475-2;David I. August#19/5025;Robert Cohn#c/RobertSCohn;Shubhendu S. Mukherjee#65/1049	http://www.microarch.org/micro39/
+2006	paper	Exploiting Eager Register Release in a Redundantly Multi-Threaded Processor	Niti Madan#17/5729;Rajeev Balasubramonian#20/6518	http://www.microarch.org/micro39/
+2006	paper	Locality-Based Information Redundancy for Processor Reliability	Martin Dimitrov#07/3549;Huiyang Zhou#91/3111	http://www.microarch.org/micro39/
+2006	paper	Online Timing Analysis for Wearout Detection	Jason A. Blome#69/2405;Shuguang Feng#21/2673;Shantanu Gupta#97/1854;Scott A. Mahlke#m/SAMahlke	http://www.microarch.org/micro39/
+2006	paper	Quantifying the Impact of Process Variability on Microprocessor Behavior	Bogdan F. Romanescu#95/1896;Sule Ozev#05/85;Daniel J. Sorin#27/2064	http://www.microarch.org/micro39/

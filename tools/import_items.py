@@ -5,7 +5,10 @@ A workshop with a repository of its own keeps them in data/sources/; a workshop 
 atlas of its host conference keeps them in <folder>/data/sources/ (run with ATLAS_SUB=<folder>).
 
   data/sources/editions.tsv  one row per edition: n, year, own number, host conference, dates, place, web
-  data/sources/items.tsv     one row per programme item: year, kind, title, people, source
+  data/sources/items.tsv     one row per programme item: edition, kind, title, people, source
+
+edition: the year (2019); when two editions met in the same year, the second is 2019b, the third 2019c
+         (in the order of editions.tsv).
 
 kind: paper, keynote, invited, panel, talk or session (a session line lists its chairs).
 people: "Name#dblp-id" separated by ";" ("Name#" when dblp has no single person of that name);
@@ -52,7 +55,14 @@ def main():
     eds = rows(DATA / "sources" / "editions.tsv")
     items = collections.defaultdict(list)
     for r in rows(DATA / "sources" / "items.tsv"):
-        items[int(r[0])].append(r)
+        items[r[0]].append(r)
+    seen, keys = collections.Counter(), []
+    for e in eds:
+        seen[e[1]] += 1
+        keys.append(e[1] + ("" if seen[e[1]] == 1 else "abcdefgh"[seen[e[1]] - 1]))
+    unknown = sorted(set(items) - set(keys))
+    if unknown:
+        raise SystemExit("items.tsv names editions that are not in editions.tsv: " + ", ".join(unknown))
     spell = collections.defaultdict(collections.Counter)
     for its in items.values():
         for r in its:
@@ -77,12 +87,12 @@ def main():
     for old in progs.glob("*.txt"):
         old.unlink()
     out = []
-    for n, year, num, host, dates, place, web in eds:
+    for key, (n, year, num, host, dates, place, web) in zip(keys, eds):
         year, num = int(year), int(num)
-        its = items.get(year, [])
+        its = items.get(key, [])
         prog = ""
         if its:
-            prog = f"{wid}{year}.txt"
+            prog = f"{wid}{key}.txt"
             read = list(dict.fromkeys(r[4] for r in its))
             head = [f"# {short} {year} ({ordinal(num)} {short})" + (f", held with {host.upper()} {year}" if host else ""),
                     "# source: " + "; ".join(read) + " (read 2026-12-22)",
@@ -120,7 +130,7 @@ def main():
         "# info:      extra facts for one person\n\nsame: []\ndifferent: []\ninfo:\n")
     body = [f"  - {{id: {name_key(full)}, dblp: \"{pid}\"}}" for full, pid in sorted(pid_of.items(), key=lambda x: name_key(x[0]))]
     path.write_text(text.split(MARK)[0].rstrip() + "\n" + MARK + "\n" + "\n".join(body) + "\n", encoding="utf-8")
-    print(f"{wid}: {sum(1 for e in eds if items.get(int(e[1])))} of {len(eds)} editions with a programme, "
+    print(f"{wid}: {sum(1 for k in keys if items.get(k))} of {len(eds)} editions with a programme, "
           f"{sum(len(v) for v in items.values())} items, {len(pid_of)} dblp people")
 
 

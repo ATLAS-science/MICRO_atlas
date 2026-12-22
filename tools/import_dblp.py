@@ -47,6 +47,11 @@ def code(pid):
     return "Dblp" + "".join(c if c.isalpha() else table.get(c, "y") for c in pid.lower())
 
 
+# dblp lost the first word of this title; the ACM record (DOI 10.1145/3466752.3480108) has it
+TITLES = {": Near-Storage Accelerator for High-Performance Log Analytics":
+          "MithriLog: Near-Storage Accelerator for High-Performance Log Analytics"}
+
+
 def clean_title(t):
     t = re.sub(r"<[^>]+>", "", html.unescape(t)).strip().replace("|", "/")
     t = ABSTRACT.sub("", re.sub(r"\s+", " ", t)).strip()
@@ -54,6 +59,7 @@ def clean_title(t):
         t = t[:-1]
     if t[:1] in ("@", "#"):
         t = "\u200b" + t     # a title may not start like a command or a comment
+    t = TITLES.get(t.strip().rstrip("."), t)
     return t
 
 

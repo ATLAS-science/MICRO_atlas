@@ -124186,7 +124186,7 @@
    "edition": 54,
    "year": 2021,
    "kind": "paper",
-   "title": ": Near-Storage Accelerator for High-Performance Log Analytics",
+   "title": "MithriLog: Near-Storage Accelerator for High-Performance Log Analytics",
    "session": "Session 4B: Accelerators I",
    "people": [
     {
